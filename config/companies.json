@@ -1,0 +1,28 @@
+{
+  "_note": "各壽險公司資訊公開入口。pdfUrl 有值就直接下載；沒有就從 home → 資訊公開 頁面自動找「預定附加費用率」連結。",
+  "companies": [
+    { "id": "nanshan",   "short": "南山",   "name": "南山人壽",     "home": "https://www.nanshanlife.com.tw/nanshanlife/about/public-info" },
+    { "id": "cathay",    "short": "國泰",   "name": "國泰人壽",     "home": "https://www.cathaylife.com.tw/cathaylife/" },
+    { "id": "fubon",     "short": "富邦",   "name": "富邦人壽",     "home": "https://www.fubon.com/life/" },
+    { "id": "taiwanlife","short": "台灣",   "name": "台灣人壽",     "home": "https://www.taiwanlife.com/" },
+    { "id": "kgi",       "short": "凱基",   "name": "凱基人壽",     "home": "https://www.kgilife.com.tw/" },
+    { "id": "shinkong",  "short": "新光",   "name": "新光人壽",     "home": "https://www.skl.com.tw/" },
+    { "id": "allianz",   "short": "安聯",   "name": "安聯人壽",     "home": "https://www.allianz.com.tw/" },
+    { "id": "mli",       "short": "三商美邦","name": "三商美邦人壽", "home": "https://www.mli.com.tw/" },
+    { "id": "transglobe","short": "全球",   "name": "全球人壽",     "home": "https://www.transglobe.com.tw/" },
+    { "id": "fglife",    "short": "遠雄",   "name": "遠雄人壽",     "home": "https://www.fglife.com.tw/" },
+    { "id": "hontai",    "short": "宏泰",   "name": "宏泰人壽",     "home": "https://www.hontai.com.tw/" },
+    { "id": "yuanta",    "short": "元大",   "name": "元大人壽",     "home": "https://www.yuantalife.com.tw/" },
+    { "id": "taishin",   "short": "台新",   "name": "台新人壽",     "home": "https://www.taishinlife.com.tw/" },
+    { "id": "aia",       "short": "友邦",   "name": "友邦人壽",     "home": "https://www.aia.com.tw/" },
+    { "id": "cardif",    "short": "法巴",   "name": "法國巴黎人壽", "home": "https://life.cardif.com.tw/" },
+    { "id": "chubb",     "short": "安達",   "name": "安達人壽",     "home": "https://life.chubb.com/tw-zh/",
+      "pdfUrl": "https://life.chubb.com/tw-zh/_assets/documents/5.12預定附加費用率.pdf" },
+    { "id": "pcalife",   "short": "保誠",   "name": "保誠人壽",     "home": "https://www.pcalife.com.tw/" },
+    { "id": "twfhc",     "short": "臺銀",   "name": "臺銀人壽",     "home": "https://www.twfhclife.com.tw/" },
+    { "id": "firstlife", "short": "第一金", "name": "第一金人壽",   "home": "https://www.firstlife.com.tw/" },
+    { "id": "tcblife",   "short": "合庫",   "name": "合作金庫人壽", "home": "https://www.tcb-life.com.tw/" },
+    { "id": "post",      "short": "郵政",   "name": "中華郵政壽險", "home": "https://www.post.gov.tw/post/internet/Insurance/" },
+    { "id": "prudential","short": "保德信", "name": "保德信國際人壽","home": "https://www.prudential-life.com.tw/" }
+  ]
+}
