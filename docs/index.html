@@ -91,9 +91,9 @@ async function load(){
     S.data = {companies:[], products:[]};
   }
   S.coMap = Object.fromEntries(S.data.companies.map(c => [c.id, c]));
-  const onSale = S.data.products.filter(p => !p.stoppedAt).length;
+  const onSale = S.data.products.filter(p => !p.stoppedAt && p.src !== "tii").length;
   const cos = S.data.companies.filter(c => c.count).length;
-  if (S.data.updated) $("meta").textContent = `${onSale.toLocaleString()} 個現售商品 · ${cos} 家公司 · 資料 ${S.data.updated.replaceAll("-","/")}`;
+  if (S.data.updated) $("meta").textContent = `${onSale.toLocaleString()} 個現售商品${S.histCount?` · 歷史 ${S.histCount.toLocaleString()} 張`:""} · 資料 ${S.data.updated.replaceAll("-","/")}`;
   render();
 }
 
@@ -101,7 +101,7 @@ function filtered(){
   let ps = S.data.products;
   if (S.tab === "new") ps = ps.filter(p => isNew(p) || (p.stoppedAt && daysAgo(p.stoppedAt) <= NEW_DAYS));
   else if (S.tab === "fav") ps = ps.filter(p => S.fav.has(p.id));
-  else if (!S.showStopped) ps = ps.filter(p => !p.stoppedAt);
+  else if (!S.showStopped) ps = ps.filter(p => !p.stoppedAt && p.src !== "tii");
   if (S.co) ps = ps.filter(p => p.company === S.co);
   if (S.tag) ps = ps.filter(p => p.tags.includes(S.tag));
   const q = S.q.trim().toUpperCase();
@@ -112,13 +112,15 @@ function filtered(){
 function card(p){
   const c = S.coMap[p.company] || {short:p.company};
   const badges = [];
+  if (p.src === "tii" && p.firstSeen > "1900") badges.push(`<span class="tag">${p.firstSeen.slice(0,7).replace("-","/")} 起售</span>`);
+  if (p.versions > 1) badges.push(`<span class="tag">${p.versions - 1} 次變更</span>`);
   if (p.stoppedAt) badges.push(`<span class="tag stop">停售 ${p.stoppedAt.length>7 && daysAgo(p.stoppedAt)>365 ? p.stoppedAt.slice(0,7).replace("-","/") : md(p.stoppedAt)}</span>`);
   else if (isNew(p)) badges.push(`<span class="tag new">新 ${md(p.firstSeen)}</span>`);
   const tags = p.tags.slice(0,5).map((t,i) => `<span class="tag${i===0&&/重大|癌|長照|傷害/.test(t)?" hl":""}">${esc(t)}</span>`).join("");
   return `<div class="card${p.stoppedAt?" stopped":""}">
     <div class="ch"><span class="co">${esc(c.short)}</span><span>${md(p.firstSeen).length&&!p.isBaseline?p.firstSeen.slice(0,7).replace("-","/"):""}<button class="heart" data-id="${esc(p.id)}" aria-label="加入最愛">${S.fav.has(p.id)?"♥":"♡"}</button></span></div>
     <div class="cb"><div class="name">${esc(p.name)}</div><div class="tags">${badges.join("")}${tags}</div>
-    <div class="foot"><span>${esc(p.code||"—")}</span>${p.doc?`<a class="doc" href="${esc(p.doc)}" target="_blank" rel="noopener">條款 ›</a>`:""}</div></div></div>`;
+    <div class="foot"><span>${esc(p.code||"—")}</span>${p.src==="tii"?`<a class="doc tiilink" href="https://insprod.tii.org.tw/Query.aspx" target="_blank" rel="noopener" data-name="${esc(p.name)}">條款 ›</a>`:""}</div></div></div>`;
 }
 
 function render(){
@@ -145,6 +147,8 @@ function render(){
 }
 
 document.addEventListener("click", e => {
+  const tl = e.target.closest(".tiilink");
+  if (tl) { try { navigator.clipboard.writeText(tl.dataset.name); } catch (err) {} toast("已複製商品名稱，請貼到「關鍵字查詢」並輸入驗證碼"); }
   const h = e.target.closest(".heart");
   if (h) { const id = h.dataset.id; S.fav.has(id) ? S.fav.delete(id) : S.fav.add(id); saveFav(); h.textContent = S.fav.has(id)?"♥":"♡"; if (S.tab==="fav") render(); return; }
   const t = e.target.closest("[data-tag]"); if (t) { S.tag = S.tag === t.dataset.tag ? null : t.dataset.tag; render(); return; }
@@ -153,6 +157,7 @@ document.addEventListener("click", e => {
   const n = e.target.closest("nav button"); if (n) { S.tab = n.dataset.tab; if (S.tab!=="all") S.co = S.tab==="co"?null:S.co; render(); window.scrollTo(0,0); }
 });
 document.addEventListener("change", e => { if (e.target.id === "stg") { S.showStopped = e.target.checked; render(); } });
+function toast(msg){ let t=$("toast"); if(!t){t=document.createElement("div");t.id="toast";t.style.cssText="position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:#1d2633;color:#fff;padding:12px 18px;border-radius:12px;font-size:17px;z-index:9;max-width:90%;text-align:center";document.body.appendChild(t);} t.textContent=msg; t.style.display="block"; clearTimeout(t._h); t._h=setTimeout(()=>t.style.display="none",3500); }
 $("q").addEventListener("input", e => { S.q = e.target.value; if (S.tab==="co") S.tab="all"; render(); });
 load();
 </script>
