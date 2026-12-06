@@ -5,7 +5,8 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 const cfg = JSON.parse(readFileSync("config/companies.json", "utf8"));
 const only = process.argv.slice(2);
-const companies = cfg.companies.filter(c => !only.length || only.includes(c.id));
+const group = process.env.RUNNER_GROUP || "cloud";   // cloud：GitHub 雲端；tw：NAS（台灣）
+const companies = cfg.companies.filter(c => only.length ? only.includes(c.id) : (c.runner || "cloud") === group);
 mkdirSync("data/raw", { recursive: true });
 
 const TARGET = /預定附加費用?率/;

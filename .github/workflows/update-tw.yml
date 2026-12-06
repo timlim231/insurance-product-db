@@ -1,0 +1,41 @@
+name: 更新商品資料（NAS／台灣）
+
+on:
+  schedule:
+    - cron: "17 23 * * *"   # 每天台灣時間 07:17，NAS 上的執行器
+  workflow_dispatch:
+    inputs:
+      companies:
+        description: "只跑指定公司 id（空白=台灣那組）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: product-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: [self-hosted, taiwan]
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: 安裝工具
+        run: npm i --no-save playwright@1.47.2
+      - name: 下載各公司揭露檔
+        run: node scripts/fetch.mjs ${{ github.event.inputs.companies }}
+        env: { RUNNER_GROUP: tw }
+      - name: 解析並比對新商品
+        run: python3 scripts/build.py | tee data/build-log-tw.txt
+      - name: 存檔
+        run: |
+          git config user.name "product-bot"
+          git config user.email "product-bot@users.noreply.github.com"
+          git add docs/products.json data/products.json data/build-log-tw.txt
+          git diff --cached --quiet || git commit -m "商品資料更新（NAS）$(date +%F)"
+          git pull --rebase -q && git push
+      - name: 備份條款／DM 到 NAS
+        run: node scripts/backup_docs.mjs /docs

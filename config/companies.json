@@ -23,7 +23,8 @@
     "保險商品",
     "預定附加費用率"
    ],
-   "fallbackPdf": "https://www.fubon.com/life/api/v1/files/13655/open/預定附加費用率.pdf"
+   "fallbackPdf": "https://www.fubon.com/life/api/v1/files/13655/open/預定附加費用率.pdf",
+   "runner": "tw"
   },
   {
    "id": "taiwanlife",
@@ -42,25 +43,29 @@
    "id": "shinkong",
    "short": "新光",
    "name": "新光人壽",
-   "home": "https://www.skl.com.tw/"
+   "home": "https://www.skl.com.tw/",
+   "runner": "tw"
   },
   {
    "id": "allianz",
    "short": "安聯",
    "name": "安聯人壽",
-   "home": "https://www.allianz.com.tw/"
+   "home": "https://www.allianz.com.tw/",
+   "runner": "tw"
   },
   {
    "id": "mli",
    "short": "三商美邦",
    "name": "三商美邦人壽",
-   "home": "https://www.mli.com.tw/"
+   "home": "https://www.mli.com.tw/",
+   "runner": "tw"
   },
   {
    "id": "transglobe",
    "short": "全球",
    "name": "全球人壽",
-   "home": "https://www.transglobe.com.tw/"
+   "home": "https://www.transglobe.com.tw/",
+   "runner": "tw"
   },
   {
    "id": "fglife",
@@ -73,7 +78,8 @@
    "id": "hontai",
    "short": "宏泰",
    "name": "宏泰人壽",
-   "home": "https://www.hontai.com.tw/"
+   "home": "https://www.hontai.com.tw/",
+   "runner": "tw"
   },
   {
    "id": "yuanta",
@@ -86,7 +92,8 @@
    "id": "aia",
    "short": "友邦",
    "name": "友邦人壽",
-   "home": "https://www.aia.com.tw/"
+   "home": "https://www.aia.com.tw/",
+   "runner": "tw"
   },
   {
    "id": "cardif",
@@ -127,7 +134,8 @@
    "home": "https://my.tcb-life.com.tw/public-info",
    "clicks": [
     "保險商品"
-   ]
+   ],
+   "runner": "tw"
   },
   {
    "id": "post",

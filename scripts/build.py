@@ -140,6 +140,20 @@ def main():
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n")
 
+    # 併入官網商品頁資料（一句話介紹、投保年齡、保障項目、DM／條款連結）
+    DETAIL = ("summary", "age", "payMethod", "payPeriod", "currency", "kind", "cover", "url", "dm", "terms", "notice")
+    for f in (ROOT / "data" / "docs").glob("*.json"):
+        co = f.stem
+        docs = json.loads(f.read_text())["products"]
+        by_code = {d["code"].upper(): d for d in docs if d.get("code")}
+        by_name = {clean(d["name"]): d for d in docs}
+        for p in prods.values():
+            if p["company"] != co:
+                continue
+            d = by_code.get((p.get("code") or "").upper()) or by_name.get(clean(p["name"]))
+            if d:
+                p["detail"] = {k: d[k] for k in DETAIL if d.get(k)}
+
     on_sale = [p for p in prods.values() if not p["stoppedAt"]]
     recently_stopped = [p for p in prods.values() if p["stoppedAt"] and
                         (datetime.date.today() - datetime.date.fromisoformat(p["stoppedAt"])).days <= 90]
