@@ -34,7 +34,9 @@ header .meta{opacity:.85;font-size:15px;margin-top:4px}
 .tag.new{border-color:#f3b6b6;background:var(--redbg);color:var(--red)}
 .tag.stop{border-color:#ccc;background:#f2f2f2;color:#666}
 .tag.hl{border-color:#f0d58a;background:var(--goldbg);color:var(--gold)}
-.foot{margin-top:auto;display:flex;justify-content:space-between;color:var(--sub);font-size:15px;font-family:ui-monospace,Menlo,monospace}
+.doc{font-family:inherit;color:var(--blue);text-decoration:none;font-weight:600}
+.stoggle{flex:none;display:flex;align-items:center;gap:6px;font-size:16px;color:var(--sub);padding:7px 4px}
+.foot{margin-top:auto;align-items:center;display:flex;justify-content:space-between;color:var(--sub);font-size:15px;font-family:ui-monospace,Menlo,monospace}
 .empty{text-align:center;color:var(--sub);padding:60px 20px;font-size:18px;line-height:1.7}
 .colist{padding:8px 12px;display:grid;gap:10px;max-width:800px;margin:0 auto}
 .corow{background:#fff;border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-size:19px}
@@ -62,9 +64,10 @@ nav button.on{color:var(--navy);font-weight:600}
 </nav>
 <script>
 const DATA_URL = "products.json";
+const HISTORY_URL = "history.json";
 const NEW_DAYS = 30;
 const TAG_FILTERS = ["重大傷病","重大疾病","癌症","實支實付","住院","手術","長照","傷害","壽險","年金","利變","外幣","投資型","終身","一年期","附約"];
-const S = {data:null, tab:"all", q:"", tag:null, co:null, fav:new Set()};
+const S = {data:null, tab:"all", q:"", tag:null, co:null, fav:new Set(), showStopped:false};
 try { S.fav = new Set(JSON.parse(localStorage.getItem("fav")||"[]")); } catch(e) {}
 const saveFav = () => { try { localStorage.setItem("fav", JSON.stringify([...S.fav])); } catch(e) {} };
 const $ = id => document.getElementById(id);
@@ -77,6 +80,12 @@ async function load(){
   try {
     const r = await fetch(DATA_URL, {cache:"no-cache"});
     S.data = await r.json();
+    try {
+      const h = await (await fetch(HISTORY_URL, {cache:"no-cache"})).json();
+      const have = new Set(S.data.products.map(p => p.company + "|" + p.name));
+      for (const p of h.products) if (!have.has(p.company + "|" + p.name)) S.data.products.push(p);
+      S.histCount = h.products.length;
+    } catch(e) {}
   } catch(e) {
     $("meta").textContent = "資料尚未產生，第一次自動更新完成後就會出現。";
     S.data = {companies:[], products:[]};
@@ -92,7 +101,7 @@ function filtered(){
   let ps = S.data.products;
   if (S.tab === "new") ps = ps.filter(p => isNew(p) || (p.stoppedAt && daysAgo(p.stoppedAt) <= NEW_DAYS));
   else if (S.tab === "fav") ps = ps.filter(p => S.fav.has(p.id));
-  else ps = ps.filter(p => !p.stoppedAt);
+  else if (!S.showStopped) ps = ps.filter(p => !p.stoppedAt);
   if (S.co) ps = ps.filter(p => p.company === S.co);
   if (S.tag) ps = ps.filter(p => p.tags.includes(S.tag));
   const q = S.q.trim().toUpperCase();
@@ -103,19 +112,20 @@ function filtered(){
 function card(p){
   const c = S.coMap[p.company] || {short:p.company};
   const badges = [];
-  if (p.stoppedAt) badges.push(`<span class="tag stop">停售 ${md(p.stoppedAt)}</span>`);
+  if (p.stoppedAt) badges.push(`<span class="tag stop">停售 ${p.stoppedAt.length>7 && daysAgo(p.stoppedAt)>365 ? p.stoppedAt.slice(0,7).replace("-","/") : md(p.stoppedAt)}</span>`);
   else if (isNew(p)) badges.push(`<span class="tag new">新 ${md(p.firstSeen)}</span>`);
   const tags = p.tags.slice(0,5).map((t,i) => `<span class="tag${i===0&&/重大|癌|長照|傷害/.test(t)?" hl":""}">${esc(t)}</span>`).join("");
   return `<div class="card${p.stoppedAt?" stopped":""}">
     <div class="ch"><span class="co">${esc(c.short)}</span><span>${md(p.firstSeen).length&&!p.isBaseline?p.firstSeen.slice(0,7).replace("-","/"):""}<button class="heart" data-id="${esc(p.id)}" aria-label="加入最愛">${S.fav.has(p.id)?"♥":"♡"}</button></span></div>
     <div class="cb"><div class="name">${esc(p.name)}</div><div class="tags">${badges.join("")}${tags}</div>
-    <div class="foot"><span>${esc(p.code||"—")}</span></div></div></div>`;
+    <div class="foot"><span>${esc(p.code||"—")}</span>${p.doc?`<a class="doc" href="${esc(p.doc)}" target="_blank" rel="noopener">條款 ›</a>`:""}</div></div></div>`;
 }
 
 function render(){
   document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.tab === S.tab));
   const chips = [];
   if (S.co) chips.push(`<span class="chip on" data-co="">${esc(S.coMap[S.co]?.short||S.co)} ✕</span>`);
+  if (S.tab === "all") chips.push(`<label class="stoggle"><input type="checkbox" id="stg" ${S.showStopped?"checked":""}>含停售</label>`);
   chips.push(...TAG_FILTERS.map(t => `<span class="chip${S.tag===t?" on":""}" data-tag="${t}">${t}</span>`));
   $("chips").innerHTML = S.tab === "co" ? "" : chips.join("");
   if (S.tab === "co") {
@@ -142,6 +152,7 @@ document.addEventListener("click", e => {
   const pk = e.target.closest("[data-pick]"); if (pk) { S.co = pk.dataset.pick; S.tab = "all"; render(); return; }
   const n = e.target.closest("nav button"); if (n) { S.tab = n.dataset.tab; if (S.tab!=="all") S.co = S.tab==="co"?null:S.co; render(); window.scrollTo(0,0); }
 });
+document.addEventListener("change", e => { if (e.target.id === "stg") { S.showStopped = e.target.checked; render(); } });
 $("q").addEventListener("input", e => { S.q = e.target.value; if (S.tab==="co") S.tab="all"; render(); });
 load();
 </script>
