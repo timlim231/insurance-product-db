@@ -1,10 +1,4 @@
-nanshan: 213 筆現售
-cathay: 374 筆現售
-kgi: 160 筆現售
-fglife: 253 筆現售
-cardif: 132 筆現售
-chubb: 54 筆現售
-pcalife: 230 筆現售
-firstlife: 141 筆現售
-post: 17 筆現售
-總計現售 1574 筆，9 家
+taiwanlife: 402 筆現售
+yuanta: 120 筆現售
+twfhc: 75 筆現售
+總計現售 2171 筆，12 家

@@ -20879,6 +20879,8059 @@
    "firstSeen": "2026-12-06",
    "isBaseline": true,
    "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新平準型定期壽險附約": {
+   "id": "taiwanlife|台灣人壽新平準型定期壽險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽新平準型定期壽險附約",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽常保幸福定期壽險": {
+   "id": "taiwanlife|台灣人壽常保幸福定期壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽常保幸福定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽珍傳愛小額終身壽險(115)": {
+   "id": "taiwanlife|台灣人壽珍傳愛小額終身壽險(115)",
+   "company": "taiwanlife",
+   "name": "台灣人壽珍傳愛小額終身壽險(115)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新e點愛小額終身壽險(115)": {
+   "id": "taiwanlife|台灣人壽新e點愛小額終身壽險(115)",
+   "company": "taiwanlife",
+   "name": "台灣人壽新e點愛小額終身壽險(115)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新愛肝人生終身保險(弱體型)": {
+   "id": "taiwanlife|台灣人壽新愛肝人生終身保險(弱體型)",
+   "company": "taiwanlife",
+   "name": "台灣人壽新愛肝人生終身保險(弱體型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新好易保一年定期壽險": {
+   "id": "taiwanlife|台灣人壽新好易保一年定期壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新好易保一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新意享人生終身保險": {
+   "id": "taiwanlife|台灣人壽新意享人生終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新意享人生終身保險",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新金滿意利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽新金滿意利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新金滿意利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽e定保一年定期壽險(111)": {
+   "id": "taiwanlife|台灣人壽e定保一年定期壽險(111)",
+   "company": "taiwanlife",
+   "name": "台灣人壽e定保一年定期壽險(111)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新保富通定期壽險": {
+   "id": "taiwanlife|台灣人壽新保富通定期壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新保富通定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽珍多寶利率變動型增額終身壽險": {
+   "id": "taiwanlife|台灣人壽珍多寶利率變動型增額終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽珍多寶利率變動型增額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽15一實一年定期壽險": {
+   "id": "taiwanlife|台灣人壽15一實一年定期壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽15一實一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽16平安歲滿期定期壽險": {
+   "id": "taiwanlife|台灣人壽16平安歲滿期定期壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽16平安歲滿期定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽年年添利利率變動型還本終身保險": {
+   "id": "taiwanlife|台灣人壽年年添利利率變動型還本終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽年年添利利率變動型還本終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽吉美富美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽吉美富美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽吉美富美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽超美利美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽超美利美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽超美利美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新傳承富利利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽新傳承富利利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新傳承富利利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽傳承富足利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽傳承富足利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽傳承富足利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美月有鑫美元利率變動型還本終身保險": {
+   "id": "taiwanlife|台灣人壽美月有鑫美元利率變動型還本終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美月有鑫美元利率變動型還本終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金福利利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽金福利利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金福利利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽吉美得美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽吉美得美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽吉美得美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金得利利率變動型增額終身壽險": {
+   "id": "taiwanlife|台灣人壽金得利利率變動型增額終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金得利利率變動型增額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽e微保微型一年定期壽險": {
+   "id": "taiwanlife|台灣人壽e微保微型一年定期壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽e微保微型一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "微型",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽四海飛揚人民幣利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽四海飛揚人民幣利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽四海飛揚人民幣利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽超享利利率變動型還本終身保險": {
+   "id": "taiwanlife|台灣人壽超享利利率變動型還本終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽超享利利率變動型還本終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽保利美美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽保利美美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽保利美美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美鑫美利美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽美鑫美利美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美鑫美利美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽智庫鑫美美元利率變動型終身保險": {
+   "id": "taiwanlife|台灣人壽智庫鑫美美元利率變動型終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽智庫鑫美美元利率變動型終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽澳利樂澳幣利率變動型養老保險": {
+   "id": "taiwanlife|台灣人壽澳利樂澳幣利率變動型養老保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽澳利樂澳幣利率變動型養老保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美鑫富利美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽美鑫富利美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美鑫富利美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽旺美勝美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽旺美勝美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽旺美勝美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金美勝美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽金美勝美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金美勝美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻美滿美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽臻美滿美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻美滿美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金多利利率變動型增額終身壽險": {
+   "id": "taiwanlife|台灣人壽金多利利率變動型增額終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金多利利率變動型增額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美年有鑫美元利率變動型還本終身保險": {
+   "id": "taiwanlife|台灣人壽美年有鑫美元利率變動型還本終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美年有鑫美元利率變動型還本終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻豐盛美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽臻豐盛美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻豐盛美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美世多美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽美世多美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美世多美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金多沛還本終身保險": {
+   "id": "taiwanlife|台灣人壽金多沛還本終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金多沛還本終身保險",
+   "code": "",
+   "tags": [
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美鑫優退美元利率變動型還本終身保險": {
+   "id": "taiwanlife|台灣人壽美鑫優退美元利率變動型還本終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美鑫優退美元利率變動型還本終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽吉美世美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽吉美世美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽吉美世美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金滿利利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽金滿利利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金滿利利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽多享利利率變動型還本終身保險": {
+   "id": "taiwanlife|台灣人壽多享利利率變動型還本終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽多享利利率變動型還本終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻心美美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽臻心美美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻心美美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美溢發美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽美溢發美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美溢發美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美利富美元養老保險": {
+   "id": "taiwanlife|台灣人壽美利富美元養老保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美利富美元養老保險",
+   "code": "",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美紅旺美元分紅終身壽險": {
+   "id": "taiwanlife|台灣人壽美紅旺美元分紅終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美紅旺美元分紅終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|美元利率變動型終身壽險": {
+   "id": "taiwanlife|美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽吉享紅分紅終身還本保險": {
+   "id": "taiwanlife|台灣人壽吉享紅分紅終身還本保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽吉享紅分紅終身還本保險",
+   "code": "",
+   "tags": [
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金利樂利率變動型養老保險": {
+   "id": "taiwanlife|台灣人壽金利樂利率變動型養老保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金利樂利率變動型養老保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美鑫樂退美元利率變動型還本終身保險": {
+   "id": "taiwanlife|台灣人壽美鑫樂退美元利率變動型還本終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美鑫樂退美元利率變動型還本終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美鑫利旺美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽美鑫利旺美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美鑫利旺美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽樂活美利美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽樂活美利美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽樂活美利美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽紅利旺分紅終身壽險": {
+   "id": "taiwanlife|台灣人壽紅利旺分紅終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽紅利旺分紅終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻美福美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽臻美福美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻美福美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽吉安心定期壽險": {
+   "id": "taiwanlife|台灣人壽吉安心定期壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽吉安心定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美利增鑫美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽美利增鑫美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美利增鑫美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美世長紅美元分紅終身壽險": {
+   "id": "taiwanlife|台灣人壽美世長紅美元分紅終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美世長紅美元分紅終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美紅齊旺美元分紅終身壽險": {
+   "id": "taiwanlife|台灣人壽美紅齊旺美元分紅終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美紅齊旺美元分紅終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美紅勝利美元分紅終身壽險": {
+   "id": "taiwanlife|台灣人壽美紅勝利美元分紅終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美紅勝利美元分紅終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻威豐美元分紅終身壽險": {
+   "id": "taiwanlife|台灣人壽臻威豐美元分紅終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻威豐美元分紅終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽珍豐收美元分紅終身壽險": {
+   "id": "taiwanlife|台灣人壽珍豐收美元分紅終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽珍豐收美元分紅終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美紅鑽美元分紅終身還本保險": {
+   "id": "taiwanlife|台灣人壽美紅鑽美元分紅終身還本保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美紅鑽美元分紅終身還本保險",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽耀鑽享富美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽耀鑽享富美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽耀鑽享富美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美鑫永旺美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽美鑫永旺美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美鑫永旺美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽多美富美元養老保險": {
+   "id": "taiwanlife|台灣人壽多美富美元養老保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽多美富美元養老保險",
+   "code": "",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽耀鑽傳世美元利率變動型終身保險": {
+   "id": "taiwanlife|台灣人壽耀鑽傳世美元利率變動型終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽耀鑽傳世美元利率變動型終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽要保人豁免保險費一年定期壽險附約": {
+   "id": "taiwanlife|台灣人壽要保人豁免保險費一年定期壽險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽要保人豁免保險費一年定期壽險附約",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美紅富利美元分紅終身壽險": {
+   "id": "taiwanlife|台灣人壽美紅富利美元分紅終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美紅富利美元分紅終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽福氣成家定期壽險": {
+   "id": "taiwanlife|台灣人壽福氣成家定期壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽福氣成家定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽龍愛一生終身保險(實物給付型)": {
+   "id": "taiwanlife|台灣人壽龍愛一生終身保險(實物給付型)",
+   "company": "taiwanlife",
+   "name": "台灣人壽龍愛一生終身保險(實物給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美好60美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽美好60美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美好60美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽多美好美元養老保險": {
+   "id": "taiwanlife|台灣人壽多美好美元養老保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽多美好美元養老保險",
+   "code": "",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美利33美元終身壽險": {
+   "id": "taiwanlife|台灣人壽美利33美元終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美利33美元終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻美傳愛美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽臻美傳愛美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻美傳愛美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻得美美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽臻得美美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻得美美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽旺美勝利美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽旺美勝利美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽旺美勝利美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美紅吉利美元分紅終身壽險": {
+   "id": "taiwanlife|台灣人壽美紅吉利美元分紅終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美紅吉利美元分紅終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽鑫金美勝美元利率變動型終身壽險": {
+   "id": "taiwanlife|台灣人壽鑫金美勝美元利率變動型終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽鑫金美勝美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美盛長紅美元分紅終身壽險": {
+   "id": "taiwanlife|台灣人壽美盛長紅美元分紅終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美盛長紅美元分紅終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽超享紅分紅終身還本保險": {
+   "id": "taiwanlife|台灣人壽超享紅分紅終身還本保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽超享紅分紅終身還本保險",
+   "code": "",
+   "tags": [
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽樂活安鑫美元利率變動型終身保險": {
+   "id": "taiwanlife|台灣人壽樂活安鑫美元利率變動型終身保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽樂活安鑫美元利率變動型終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽多美旺美元養老保險": {
+   "id": "taiwanlife|台灣人壽多美旺美元養老保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽多美旺美元養老保險",
+   "code": "",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽指向贏家指數連結型美元萬能終身壽險": {
+   "id": "taiwanlife|台灣人壽指向贏家指數連結型美元萬能終身壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽指向贏家指數連結型美元萬能終身壽險",
+   "code": "OIU",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽歲歲平安傷害保險附約": {
+   "id": "taiwanlife|台灣人壽歲歲平安傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽歲歲平安傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽歲歲平安傷害醫療保險附約": {
+   "id": "taiwanlife|台灣人壽歲歲平安傷害醫療保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽歲歲平安傷害醫療保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽長安傷害保險附約": {
+   "id": "taiwanlife|台灣人壽長安傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽長安傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽彩意傷害保險附約": {
+   "id": "taiwanlife|台灣人壽彩意傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽彩意傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽意外傷害保險附約": {
+   "id": "taiwanlife|台灣人壽意外傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽長安傷害保險": {
+   "id": "taiwanlife|台灣人壽長安傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽長安傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽人身意外傷害保險": {
+   "id": "taiwanlife|台灣人壽人身意外傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽人身意外傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽意外傷害保險": {
+   "id": "taiwanlife|台灣人壽意外傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽意外傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新扶愛微型傷害保險": {
+   "id": "taiwanlife|台灣人壽新扶愛微型傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新扶愛微型傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心守護傷害保險附約": {
+   "id": "taiwanlife|台灣人壽安心守護傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心守護傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心守護傷害醫療日額保險附約": {
+   "id": "taiwanlife|台灣人壽安心守護傷害醫療日額保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心守護傷害醫療日額保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心守護傷害保險": {
+   "id": "taiwanlife|台灣人壽安心守護傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心守護傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新全家保傷害保險": {
+   "id": "taiwanlife|台灣人壽新全家保傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新全家保傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽傷害醫療保險金日額附約": {
+   "id": "taiwanlife|台灣人壽傷害醫療保險金日額附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽傷害醫療保險金日額附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽平安保險": {
+   "id": "taiwanlife|台灣人壽平安保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新長安傷害保險附約": {
+   "id": "taiwanlife|台灣人壽新長安傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽新長安傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新傷害醫療保險金日額附約": {
+   "id": "taiwanlife|台灣人壽新傷害醫療保險金日額附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽新傷害醫療保險金日額附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽萬全123傷害保險附約": {
+   "id": "taiwanlife|台灣人壽萬全123傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽萬全123傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽龍平安傷害保險附約": {
+   "id": "taiwanlife|台灣人壽龍平安傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽龍平安傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽好扶氣一年定期重大傷害失能扶助保險給付附加條款": {
+   "id": "taiwanlife|台灣人壽好扶氣一年定期重大傷害失能扶助保險給付附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽好扶氣一年定期重大傷害失能扶助保險給付附加條款",
+   "code": "",
+   "tags": [
+    "失能",
+    "傷害",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽實支實付傷害醫療保險金附約": {
+   "id": "taiwanlife|台灣人壽實支實付傷害醫療保險金附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽實支實付傷害醫療保險金附約",
+   "code": "",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新實支實付傷害醫療保險金附約": {
+   "id": "taiwanlife|台灣人壽新實支實付傷害醫療保險金附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽新實支實付傷害醫療保險金附約",
+   "code": "",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期帳戶型傷害醫療保險附約": {
+   "id": "taiwanlife|台灣人壽一年期帳戶型傷害醫療保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期帳戶型傷害醫療保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期帳戶型意外傷害保險附約": {
+   "id": "taiwanlife|台灣人壽一年期帳戶型意外傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期帳戶型意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽內扣式特定意外傷害保險附約": {
+   "id": "taiwanlife|台灣人壽內扣式特定意外傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽內扣式特定意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽樂遊保旅行平安保險": {
+   "id": "taiwanlife|台灣人壽樂遊保旅行平安保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽樂遊保旅行平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽樂遊保傷害醫療保險給付附加條款": {
+   "id": "taiwanlife|台灣人壽樂遊保傷害醫療保險給付附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽樂遊保傷害醫療保險給付附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽旅行平安保險(網路投保型)": {
+   "id": "taiwanlife|台灣人壽旅行平安保險(網路投保型)",
+   "company": "taiwanlife",
+   "name": "台灣人壽旅行平安保險(網路投保型)",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽e路保旅行平安保險": {
+   "id": "taiwanlife|台灣人壽e路保旅行平安保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽e路保旅行平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽平安福旅行平安保險": {
+   "id": "taiwanlife|台灣人壽平安福旅行平安保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽平安福旅行平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新平安福海外突發疾病醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽新平安福海外突發疾病醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽新平安福海外突發疾病醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽寶貝旅行平安傷害醫療保險": {
+   "id": "taiwanlife|台灣人壽寶貝旅行平安傷害醫療保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽寶貝旅行平安傷害醫療保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|保一年定期傷害保險附約": {
+   "id": "taiwanlife|保一年定期傷害保險附約",
+   "company": "taiwanlife",
+   "name": "保一年定期傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽好易保傷害失能給付附加條款": {
+   "id": "taiwanlife|台灣人壽好易保傷害失能給付附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽好易保傷害失能給付附加條款",
+   "code": "",
+   "tags": [
+    "失能",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽好易保一年定期傷害保險": {
+   "id": "taiwanlife|台灣人壽好易保一年定期傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽好易保一年定期傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽e點愛小額傷害保險附約": {
+   "id": "taiwanlife|台灣人壽e點愛小額傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽e點愛小額傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "小額終老",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽特定意外事故傷害保險附約": {
+   "id": "taiwanlife|台灣人壽特定意外事故傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽特定意外事故傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽Fun心保傷害保險附約": {
+   "id": "taiwanlife|台灣人壽Fun心保傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽Fun心保傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽唯e守護傷害保險": {
+   "id": "taiwanlife|台灣人壽唯e守護傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽唯e守護傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽Fun心生活燒燙傷傷害保險附約": {
+   "id": "taiwanlife|台灣人壽Fun心生活燒燙傷傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽Fun心生活燒燙傷傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽Fun心生活骨折傷害保險附約": {
+   "id": "taiwanlife|台灣人壽Fun心生活骨折傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽Fun心生活骨折傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽Fun心生活特定意外身故傷害保險附約": {
+   "id": "taiwanlife|台灣人壽Fun心生活特定意外身故傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽Fun心生活特定意外身故傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新彩意傷害保險附約": {
+   "id": "taiwanlife|台灣人壽新彩意傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽新彩意傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽龍好意實支實付型傷害醫療保險附約": {
+   "id": "taiwanlife|台灣人壽龍好意實支實付型傷害醫療保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽龍好意實支實付型傷害醫療保險附約",
+   "code": "",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心意保一年定期傷害保險": {
+   "id": "taiwanlife|台灣人壽安心意保一年定期傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心意保一年定期傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽慈愛微型一年定期傷害保險": {
+   "id": "taiwanlife|台灣人壽慈愛微型一年定期傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽慈愛微型一年定期傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽e微保微型一年定期傷害保險": {
+   "id": "taiwanlife|台灣人壽e微保微型一年定期傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽e微保微型一年定期傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽e微保微型一年定期傷害醫療保險附約": {
+   "id": "taiwanlife|台灣人壽e微保微型一年定期傷害醫療保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽e微保微型一年定期傷害醫療保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "微型",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽龍好意日額型傷害醫療保險附約": {
+   "id": "taiwanlife|台灣人壽龍好意日額型傷害醫療保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽龍好意日額型傷害醫療保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全方位一年定期傷害保險附約": {
+   "id": "taiwanlife|台灣人壽全方位一年定期傷害保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽全方位一年定期傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽e起趣旅行平安保險": {
+   "id": "taiwanlife|台灣人壽e起趣旅行平安保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽e起趣旅行平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽意本正經實支實付型傷害醫療保險附約": {
+   "id": "taiwanlife|台灣人壽意本正經實支實付型傷害醫療保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽意本正經實支實付型傷害醫療保險附約",
+   "code": "",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽意生平安一年定期傷害暨兒童傷害失能保險附約": {
+   "id": "taiwanlife|台灣人壽意生平安一年定期傷害暨兒童傷害失能保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽意生平安一年定期傷害暨兒童傷害失能保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "傷害",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|平安日額型傷害醫療保險給付附加條款": {
+   "id": "taiwanlife|平安日額型傷害醫療保險給付附加條款",
+   "company": "taiwanlife",
+   "name": "平安日額型傷害醫療保險給付附加條款",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽意生平安實支實付型傷害醫療保險給付附加條款": {
+   "id": "taiwanlife|台灣人壽意生平安實支實付型傷害醫療保險給付附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽意生平安實支實付型傷害醫療保險給付附加條款",
+   "code": "",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽i安心終身傷害暨兒童傷害失能保險": {
+   "id": "taiwanlife|台灣人壽i安心終身傷害暨兒童傷害失能保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽i安心終身傷害暨兒童傷害失能保險",
+   "code": "",
+   "tags": [
+    "失能",
+    "傷害",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽樂齡心安定期傷害保險": {
+   "id": "taiwanlife|台灣人壽樂齡心安定期傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽樂齡心安定期傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新住院醫療保險附約(85)": {
+   "id": "taiwanlife|台灣人壽新住院醫療保險附約(85)",
+   "company": "taiwanlife",
+   "name": "台灣人壽新住院醫療保險附約(85)",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽實實在在住院醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽實實在在住院醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽實實在在住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽龍實在住院醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽龍實在住院醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽龍實在住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽失能保險附約": {
+   "id": "taiwanlife|台灣人壽失能保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽失能保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新世紀醫療保險附約": {
+   "id": "taiwanlife|台灣人壽新世紀醫療保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽新世紀醫療保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|額健康保險附約(新)": {
+   "id": "taiwanlife|額健康保險附約(新)",
+   "company": "taiwanlife",
+   "name": "額健康保險附約(新)",
+   "code": "",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期癌症健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期癌症健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期癌症健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期特定傷病健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期特定傷病健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期特定傷病健康保險附約",
+   "code": "",
+   "tags": [
+    "特定傷病",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期一至六級失能扶助金健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期一至六級失能扶助金健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期一至六級失能扶助金健康保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期手術醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期手術醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期手術醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "手術",
+    "醫療",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期新住院日額型健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期新住院日額型健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期新住院日額型健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽珍安心一年期日額型住院醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽珍安心一年期日額型住院醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽珍安心一年期日額型住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽實支實付醫療健康保險": {
+   "id": "taiwanlife|台灣人壽實支實付醫療健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽實支實付醫療健康保險",
+   "code": "",
+   "tags": [
+    "實支實付",
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽五年定期123重大疾病保險": {
+   "id": "taiwanlife|台灣人壽五年定期123重大疾病保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽五年定期123重大疾病保險",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽住院醫療日額給付健康保險附約": {
+   "id": "taiwanlife|台灣人壽住院醫療日額給付健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽住院醫療日額給付健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新住院醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽新住院醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽新住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|期二至十一級失能健康保險附約": {
+   "id": "taiwanlife|期二至十一級失能健康保險附約",
+   "company": "taiwanlife",
+   "name": "期二至十一級失能健康保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新防癌健康保險": {
+   "id": "taiwanlife|台灣人壽新防癌健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新防癌健康保險",
+   "code": "",
+   "tags": [
+    "癌症"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期防癌健康保險": {
+   "id": "taiwanlife|台灣人壽一年期防癌健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期防癌健康保險",
+   "code": "",
+   "tags": [
+    "癌症",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽防癌保險": {
+   "id": "taiwanlife|台灣人壽防癌保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽防癌保險",
+   "code": "",
+   "tags": [
+    "癌症"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽溫心住院醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽溫心住院醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽溫心住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽真勇健醫療健康保險附約B型(0501)": {
+   "id": "taiwanlife|台灣人壽真勇健醫療健康保險附約B型(0501)",
+   "company": "taiwanlife",
+   "name": "台灣人壽真勇健醫療健康保險附約B型(0501)",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新健康龍101終身醫療健康保險": {
+   "id": "taiwanlife|台灣人壽新健康龍101終身醫療健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新健康龍101終身醫療健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽真勇健醫療健康保險附約A型(0501)": {
+   "id": "taiwanlife|台灣人壽真勇健醫療健康保險附約A型(0501)",
+   "company": "taiwanlife",
+   "name": "台灣人壽真勇健醫療健康保險附約A型(0501)",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽永健住院醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽永健住院醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽永健住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽長康住院醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽長康住院醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽長康住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年定期失能健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年定期失能健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年定期失能健康保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期豁免保險費帳戶型健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期豁免保險費帳戶型健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期豁免保險費帳戶型健康保險附約",
+   "code": "",
+   "tags": [
+    "一年期",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心首護一年期帳戶型癌症健康保險附約(108)": {
+   "id": "taiwanlife|台灣人壽安心首護一年期帳戶型癌症健康保險附約(108)",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心首護一年期帳戶型癌症健康保險附約(108)",
+   "code": "",
+   "tags": [
+    "癌症",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期住院醫療日額帳戶型健康保險附約(新)": {
+   "id": "taiwanlife|台灣人壽一年期住院醫療日額帳戶型健康保險附約(新)",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期住院醫療日額帳戶型健康保險附約(新)",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期帳戶型癌症健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期帳戶型癌症健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期帳戶型癌症健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期帳戶型特定傷病健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期帳戶型特定傷病健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期帳戶型特定傷病健康保險附約",
+   "code": "",
+   "tags": [
+    "特定傷病",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期二至六級失能豁免保險費健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期二至六級失能豁免保險費健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期二至六級失能豁免保險費健康保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "一年期",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期帳戶型一至六級失能扶助金健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期帳戶型一至六級失能扶助金健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期帳戶型一至六級失能扶助金健康保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽內扣式住院醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽內扣式住院醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽內扣式住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|保住院醫療健康保險": {
+   "id": "taiwanlife|保住院醫療健康保險",
+   "company": "taiwanlife",
+   "name": "保住院醫療健康保險",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽卡安心一年定期重大傷病健康保險附約": {
+   "id": "taiwanlife|台灣人壽卡安心一年定期重大傷病健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽卡安心一年定期重大傷病健康保險附約",
+   "code": "",
+   "tags": [
+    "重大傷病",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金卡安心一年定期重大傷病健康保險附約": {
+   "id": "taiwanlife|台灣人壽金卡安心一年定期重大傷病健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽金卡安心一年定期重大傷病健康保險附約",
+   "code": "",
+   "tags": [
+    "重大傷病",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年定期防癌健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年定期防癌健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年定期防癌健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽愛無慮A型一年定期癌症健康保險附約": {
+   "id": "taiwanlife|台灣人壽愛無慮A型一年定期癌症健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽愛無慮A型一年定期癌症健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽愛無慮B型一年定期癌症健康保險附約": {
+   "id": "taiwanlife|台灣人壽愛無慮B型一年定期癌症健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽愛無慮B型一年定期癌症健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一年期帳戶型失能健康保險附約": {
+   "id": "taiwanlife|台灣人壽一年期帳戶型失能健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽一年期帳戶型失能健康保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽享健康特定傷病定期健康保險": {
+   "id": "taiwanlife|台灣人壽享健康特定傷病定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽享健康特定傷病定期健康保險",
+   "code": "",
+   "tags": [
+    "特定傷病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|無礙住院醫療終身健康保險": {
+   "id": "taiwanlife|無礙住院醫療終身健康保險",
+   "company": "taiwanlife",
+   "name": "無礙住院醫療終身健康保險",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽珍愛守護防癌終身健康保險附約": {
+   "id": "taiwanlife|台灣人壽珍愛守護防癌終身健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽珍愛守護防癌終身健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "終身",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽與糖同行定期健康保險": {
+   "id": "taiwanlife|台灣人壽與糖同行定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽與糖同行定期健康保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新愛無憂85防癌定期健康保險": {
+   "id": "taiwanlife|台灣人壽新愛無憂85防癌定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新愛無憂85防癌定期健康保險",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金全愛守護防癌終身健康保險": {
+   "id": "taiwanlife|台灣人壽金全愛守護防癌終身健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金全愛守護防癌終身健康保險",
+   "code": "",
+   "tags": [
+    "癌症",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽祝安心自負額住院醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽祝安心自負額住院醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽祝安心自負額住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽保富通一年定期重大疾病健康保險(甲型)": {
+   "id": "taiwanlife|台灣人壽保富通一年定期重大疾病健康保險(甲型)",
+   "company": "taiwanlife",
+   "name": "台灣人壽保富通一年定期重大疾病健康保險(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新保富通二十年定期重大疾病健康保險(甲型)": {
+   "id": "taiwanlife|台灣人壽新保富通二十年定期重大疾病健康保險(甲型)",
+   "company": "taiwanlife",
+   "name": "台灣人壽新保富通二十年定期重大疾病健康保險(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金放心85長期照顧定期健康保險": {
+   "id": "taiwanlife|台灣人壽金放心85長期照顧定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金放心85長期照顧定期健康保險",
+   "code": "",
+   "tags": [
+    "長照",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽守護85長期照顧定期健康保險": {
+   "id": "taiwanlife|台灣人壽守護85長期照顧定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽守護85長期照顧定期健康保險",
+   "code": "",
+   "tags": [
+    "長照",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全心全憶一年定期健康保險": {
+   "id": "taiwanlife|台灣人壽全心全憶一年定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽全心全憶一年定期健康保險",
+   "code": "",
+   "tags": [
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽好滿溢一年定期重大疾病健康保險附約(甲型)": {
+   "id": "taiwanlife|台灣人壽好滿溢一年定期重大疾病健康保險附約(甲型)",
+   "company": "taiwanlife",
+   "name": "台灣人壽好滿溢一年定期重大疾病健康保險附約(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽好滿溢一年定期癌症醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽好滿溢一年定期癌症醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽好滿溢一年定期癌症醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "醫療",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽憶心溢意一年定期健康保險": {
+   "id": "taiwanlife|台灣人壽憶心溢意一年定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽憶心溢意一年定期健康保險",
+   "code": "",
+   "tags": [
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽好滿溢一年定期住院日額健康保險附約": {
+   "id": "taiwanlife|台灣人壽好滿溢一年定期住院日額健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽好滿溢一年定期住院日額健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽百分百守護長期照顧終身健康保險": {
+   "id": "taiwanlife|台灣人壽百分百守護長期照顧終身健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽百分百守護長期照顧終身健康保險",
+   "code": "",
+   "tags": [
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽大大安心100重大疾病(甲型)暨特定傷病終身健康保險": {
+   "id": "taiwanlife|台灣人壽大大安心100重大疾病(甲型)暨特定傷病終身健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽大大安心100重大疾病(甲型)暨特定傷病終身健康保險",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "特定傷病",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽閣卡安心100重大傷病終身健康保險": {
+   "id": "taiwanlife|台灣人壽閣卡安心100重大傷病終身健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽閣卡安心100重大傷病終身健康保險",
+   "code": "",
+   "tags": [
+    "重大傷病",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金窩心100長期照顧終身健康保險": {
+   "id": "taiwanlife|台灣人壽金窩心100長期照顧終身健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金窩心100長期照顧終身健康保險",
+   "code": "",
+   "tags": [
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽e樂活一年定期住院日額健康保險": {
+   "id": "taiwanlife|台灣人壽e樂活一年定期住院日額健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽e樂活一年定期住院日額健康保險",
+   "code": "",
+   "tags": [
+    "住院",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心醫療100終身健康保險": {
+   "id": "taiwanlife|台灣人壽安心醫療100終身健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心醫療100終身健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽心動溢生醫療定期健康保險": {
+   "id": "taiwanlife|台灣人壽心動溢生醫療定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽心動溢生醫療定期健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽守愛溢生防癌定期健康保險": {
+   "id": "taiwanlife|台灣人壽守愛溢生防癌定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽守愛溢生防癌定期健康保險",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽保重溢生重大傷病定期健康保險": {
+   "id": "taiwanlife|台灣人壽保重溢生重大傷病定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽保重溢生重大傷病定期健康保險",
+   "code": "",
+   "tags": [
+    "重大傷病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽愛滿溢一年定期癌症健康保險附約": {
+   "id": "taiwanlife|台灣人壽愛滿溢一年定期癌症健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽愛滿溢一年定期癌症健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽真滿溢一年定期日額型住院手術健康保險附約": {
+   "id": "taiwanlife|台灣人壽真滿溢一年定期日額型住院手術健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽真滿溢一年定期日額型住院手術健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "手術",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽加倍實在醫療95終身健康保險": {
+   "id": "taiwanlife|台灣人壽加倍實在醫療95終身健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽加倍實在醫療95終身健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽12強護溢生長期照顧定期健康保險": {
+   "id": "taiwanlife|台灣人壽12強護溢生長期照顧定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽12強護溢生長期照顧定期健康保險",
+   "code": "",
+   "tags": [
+    "長照",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽保實在住院醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽保實在住院醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽保實在住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽藥安心一年定期癌症精準醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽藥安心一年定期癌症精準醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽藥安心一年定期癌症精準醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "醫療",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|人豁免保險費一年定期健康保險附約": {
+   "id": "taiwanlife|人豁免保險費一年定期健康保險附約",
+   "company": "taiwanlife",
+   "name": "人豁免保險費一年定期健康保險附約",
+   "code": "",
+   "tags": [
+    "定期",
+    "一年期",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽鳳守愛防癌定期健康保險": {
+   "id": "taiwanlife|台灣人壽鳳守愛防癌定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽鳳守愛防癌定期健康保險",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽e起趣海外突發疾病醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽e起趣海外突發疾病醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽e起趣海外突發疾病醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽珍海外突發疾病醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽珍海外突發疾病醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽珍海外突發疾病醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽超實在醫療99終身健康保險": {
+   "id": "taiwanlife|台灣人壽超實在醫療99終身健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽超實在醫療99終身健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽超順心手術醫療終身健康保險": {
+   "id": "taiwanlife|台灣人壽超順心手術醫療終身健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽超順心手術醫療終身健康保險",
+   "code": "",
+   "tags": [
+    "手術",
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽龍守愛防癌定期健康保險": {
+   "id": "taiwanlife|台灣人壽龍守愛防癌定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽龍守愛防癌定期健康保險",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽超寬心醫療99終身健康保險": {
+   "id": "taiwanlife|台灣人壽超寬心醫療99終身健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽超寬心醫療99終身健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽平安遊海外突發疾病醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽平安遊海外突發疾病醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽平安遊海外突發疾病醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新溢起健智特定傷病定期健康保險": {
+   "id": "taiwanlife|台灣人壽新溢起健智特定傷病定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新溢起健智特定傷病定期健康保險",
+   "code": "",
+   "tags": [
+    "特定傷病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|病終身健康保險": {
+   "id": "taiwanlife|病終身健康保險",
+   "company": "taiwanlife",
+   "name": "病終身健康保險",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽豁免保險成本一年定期健康保險附約": {
+   "id": "taiwanlife|台灣人壽豁免保險成本一年定期健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽豁免保險成本一年定期健康保險附約",
+   "code": "",
+   "tags": [
+    "定期",
+    "一年期",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新e起趣海外突發疾病醫療健康保險附約": {
+   "id": "taiwanlife|台灣人壽新e起趣海外突發疾病醫療健康保險附約",
+   "company": "taiwanlife",
+   "name": "台灣人壽新e起趣海外突發疾病醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽信福員滿長期照顧定期健康保險": {
+   "id": "taiwanlife|台灣人壽信福員滿長期照顧定期健康保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽信福員滿長期照顧定期健康保險",
+   "code": "",
+   "tags": [
+    "長照",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一陸發人民幣利率變動型年金保險": {
+   "id": "taiwanlife|台灣人壽一陸發人民幣利率變動型年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽一陸發人民幣利率變動型年金保險",
+   "code": "OIU",
+   "tags": [
+    "年金",
+    "利變",
+    "外幣"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽一陸旺美元利率變動型年金保險": {
+   "id": "taiwanlife|台灣人壽一陸旺美元利率變動型年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽一陸旺美元利率變動型年金保險",
+   "code": "OIU",
+   "tags": [
+    "年金",
+    "利變",
+    "外幣"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽好美利美元利率變動型年金保險": {
+   "id": "taiwanlife|台灣人壽好美利美元利率變動型年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽好美利美元利率變動型年金保險",
+   "code": "OIU",
+   "tags": [
+    "年金",
+    "利變",
+    "外幣"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金利High利率變動型年金保險": {
+   "id": "taiwanlife|台灣人壽金利High利率變動型年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金利High利率變動型年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽e富保利率變動型年金保險": {
+   "id": "taiwanlife|台灣人壽e富保利率變動型年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽e富保利率變動型年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金安享利率變動型年金保險": {
+   "id": "taiwanlife|台灣人壽金安享利率變動型年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金安享利率變動型年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽美樂遞美元利率變動型年金保險": {
+   "id": "taiwanlife|台灣人壽美樂遞美元利率變動型年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽美樂遞美元利率變動型年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變",
+    "外幣"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金穩年利率變動型年金保險": {
+   "id": "taiwanlife|台灣人壽金穩年利率變動型年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金穩年利率變動型年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新金采100外幣變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽新金采100外幣變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新金采100外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新金采100變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽新金采100變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新金采100變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻滿億2變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻滿億2變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻滿億2變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻滿億2外幣變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻滿億2外幣變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻滿億2外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽發發變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻鑽發發變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽發發變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽發發外幣變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻鑽發發外幣變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽發發外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽旺旺外幣變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻鑽旺旺外幣變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽旺旺外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽旺旺變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻鑽旺旺變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽旺旺變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽鑫采100變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽鑫采100變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽鑫采100變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽鑫采100外幣變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽鑫采100外幣變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽鑫采100外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽盈盈外幣變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻鑽盈盈外幣變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽盈盈外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽盈盈變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻鑽盈盈變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽盈盈變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽75變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻鑽75變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽75變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽滿滿外幣變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻鑽滿滿外幣變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽滿滿外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽滿滿變額萬能壽險": {
+   "id": "taiwanlife|台灣人壽臻鑽滿滿變額萬能壽險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽滿滿變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新金采100變額年金保險": {
+   "id": "taiwanlife|台灣人壽新金采100變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新金采100變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新金采100外幣變額年金保險": {
+   "id": "taiwanlife|台灣人壽新金采100外幣變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新金采100外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新鑫樂活變額年金保險": {
+   "id": "taiwanlife|台灣人壽新鑫樂活變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新鑫樂活變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新鑫樂活外幣變額年金保險": {
+   "id": "taiwanlife|台灣人壽新鑫樂活外幣變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽新鑫樂活外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽年年好鑫2變額年金保險": {
+   "id": "taiwanlife|台灣人壽年年好鑫2變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽年年好鑫2變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽年年好鑫2外幣變額年金保險": {
+   "id": "taiwanlife|台灣人壽年年好鑫2外幣變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽年年好鑫2外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻滿億2變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻滿億2變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻滿億2變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻滿億2外幣變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻滿億2外幣變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻滿億2外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽年年變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻鑽年年變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽年年變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽年年外幣變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻鑽年年外幣變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽年年外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽發發變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻鑽發發變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽發發變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽發發外幣變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻鑽發發外幣變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽發發外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽旺旺外幣變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻鑽旺旺外幣變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽旺旺外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽旺旺變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻鑽旺旺變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽旺旺變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽鑫采100變額年金保險": {
+   "id": "taiwanlife|台灣人壽鑫采100變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽鑫采100變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽鑫采100外幣變額年金保險": {
+   "id": "taiwanlife|台灣人壽鑫采100外幣變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽鑫采100外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽盈盈外幣變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻鑽盈盈外幣變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽盈盈外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽盈盈變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻鑽盈盈變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽盈盈變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽滿滿外幣變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻鑽滿滿外幣變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽滿滿外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽臻鑽滿滿變額年金保險": {
+   "id": "taiwanlife|台灣人壽臻鑽滿滿變額年金保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽臻鑽滿滿變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金福企利率變動型團體年金保險(A型)": {
+   "id": "taiwanlife|台灣人壽金福企利率變動型團體年金保險(A型)",
+   "company": "taiwanlife",
+   "name": "台灣人壽金福企利率變動型團體年金保險(A型)",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|利率變動型團體年金保險(B型)": {
+   "id": "taiwanlife|利率變動型團體年金保險(B型)",
+   "company": "taiwanlife",
+   "name": "利率變動型團體年金保險(B型)",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽役男輸送期間團體保險": {
+   "id": "taiwanlife|台灣人壽役男輸送期間團體保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽役男輸送期間團體保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金平安團體一年定期傷害保險": {
+   "id": "taiwanlife|台灣人壽金平安團體一年定期傷害保險",
+   "company": "taiwanlife",
+   "name": "台灣人壽金平安團體一年定期傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽團體被保險人異動批註條款": {
+   "id": "taiwanlife|台灣人壽團體被保險人異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽團體被保險人異動批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽團體保險退休人員批註條款": {
+   "id": "taiwanlife|台灣人壽團體保險退休人員批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽團體保險退休人員批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心幸福團體健康保險無疾病等待期批註條款": {
+   "id": "taiwanlife|台灣人壽安心幸福團體健康保險無疾病等待期批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心幸福團體健康保險無疾病等待期批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心幸福團體保險身故保險金或喪葬費用保險金受益人指定及變更批註條款": {
+   "id": "taiwanlife|台灣人壽安心幸福團體保險身故保險金或喪葬費用保險金受益人指定及變更批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心幸福團體保險身故保險金或喪葬費用保險金受益人指定及變更批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心幸福團體保險被保險人異動加退保方式批註條款": {
+   "id": "taiwanlife|台灣人壽安心幸福團體保險被保險人異動加退保方式批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心幸福團體保險被保險人異動加退保方式批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心幸福團體保險成員父母批註條款": {
+   "id": "taiwanlife|台灣人壽安心幸福團體保險成員父母批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心幸福團體保險成員父母批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心幸福團體被保險人異動加退保新批註條款": {
+   "id": "taiwanlife|台灣人壽安心幸福團體被保險人異動加退保新批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心幸福團體被保險人異動加退保新批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心幸福團體保險經驗分紅批註條款": {
+   "id": "taiwanlife|台灣人壽安心幸福團體保險經驗分紅批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心幸福團體保險經驗分紅批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽團體保險健康管理回饋金批註條款": {
+   "id": "taiwanlife|台灣人壽團體保險健康管理回饋金批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽團體保險健康管理回饋金批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽團體眷屬身故前未給付保險金受益人指定批註條款": {
+   "id": "taiwanlife|台灣人壽團體眷屬身故前未給付保險金受益人指定批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽團體眷屬身故前未給付保險金受益人指定批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽傷害保險免費擴增海外傷害身故保險給付及搭乘國內大眾運輸工具傷害身故保險給付附加條款": {
+   "id": "taiwanlife|台灣人壽傷害保險免費擴增海外傷害身故保險給付及搭乘國內大眾運輸工具傷害身故保險給付附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽傷害保險免費擴增海外傷害身故保險給付及搭乘國內大眾運輸工具傷害身故保險給付附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽意外傷害醫療保險給付附加條款(日額型)": {
+   "id": "taiwanlife|台灣人壽意外傷害醫療保險給付附加條款(日額型)",
+   "company": "taiwanlife",
+   "name": "台灣人壽意外傷害醫療保險給付附加條款(日額型)",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽債權債務範圍內受益人指定及其處分權批註條款": {
+   "id": "taiwanlife|台灣人壽債權債務範圍內受益人指定及其處分權批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽債權債務範圍內受益人指定及其處分權批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽守護之愛提前給付批註條款": {
+   "id": "taiwanlife|台灣人壽守護之愛提前給付批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽守護之愛提前給付批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽重大燒燙傷保險金批註條款": {
+   "id": "taiwanlife|台灣人壽重大燒燙傷保險金批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽重大燒燙傷保險金批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽生命尊嚴批註條款": {
+   "id": "taiwanlife|台灣人壽生命尊嚴批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽生命尊嚴批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽年年平安傷害醫療保險金附加條款": {
+   "id": "taiwanlife|台灣人壽年年平安傷害醫療保險金附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽年年平安傷害醫療保險金附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽保險金年金給付(甲型)批註條款": {
+   "id": "taiwanlife|台灣人壽保險金年金給付(甲型)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽保險金年金給付(甲型)批註條款",
+   "code": "",
+   "tags": [
+    "年金",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽增值回饋分享金批註條款": {
+   "id": "taiwanlife|台灣人壽增值回饋分享金批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽增值回饋分享金批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安心失能扶助保險金提前給付批註條款": {
+   "id": "taiwanlife|台灣人壽安心失能扶助保險金提前給付批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽安心失能扶助保險金提前給付批註條款",
+   "code": "",
+   "tags": [
+    "失能",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新重大燒燙傷保險給付附加條款": {
+   "id": "taiwanlife|台灣人壽新重大燒燙傷保險給付附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽新重大燒燙傷保險給付附加條款",
+   "code": "",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽意外傷害二至十一級傷害失能保險金附加條款": {
+   "id": "taiwanlife|台灣人壽意外傷害二至十一級傷害失能保險金附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽意外傷害二至十一級傷害失能保險金附加條款",
+   "code": "",
+   "tags": [
+    "失能",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽附約延續批註條款": {
+   "id": "taiwanlife|台灣人壽附約延續批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽附約延續批註條款",
+   "code": "",
+   "tags": [
+    "附約",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽利率變動型保險商品增值回饋分享金月給付批註條款": {
+   "id": "taiwanlife|台灣人壽利率變動型保險商品增值回饋分享金月給付批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽利率變動型保險商品增值回饋分享金月給付批註條款",
+   "code": "",
+   "tags": [
+    "利變",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽傷害骨折及關節整復手術保險金附加條款": {
+   "id": "taiwanlife|台灣人壽傷害骨折及關節整復手術保險金附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽傷害骨折及關節整復手術保險金附加條款",
+   "code": "",
+   "tags": [
+    "手術",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽外幣保險單借款成數變更批註條款": {
+   "id": "taiwanlife|台灣人壽外幣保險單借款成數變更批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽外幣保險單借款成數變更批註條款",
+   "code": "",
+   "tags": [
+    "外幣",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽老年住院醫療提前給付批註條款": {
+   "id": "taiwanlife|台灣人壽老年住院醫療提前給付批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽老年住院醫療提前給付批註條款",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽特定事故傷害保險附加條款B型": {
+   "id": "taiwanlife|台灣人壽特定事故傷害保險附加條款B型",
+   "company": "taiwanlife",
+   "name": "台灣人壽特定事故傷害保險附加條款B型",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽意外傷害一至六級傷害失能補償保險金附加條款": {
+   "id": "taiwanlife|台灣人壽意外傷害一至六級傷害失能補償保險金附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽意外傷害一至六級傷害失能補償保險金附加條款",
+   "code": "",
+   "tags": [
+    "失能",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新傷害骨折及關節整復手術保險金附加條款": {
+   "id": "taiwanlife|台灣人壽新傷害骨折及關節整復手術保險金附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽新傷害骨折及關節整復手術保險金附加條款",
+   "code": "",
+   "tags": [
+    "手術",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽利率變動型保險商品增值回饋分享金批註條款": {
+   "id": "taiwanlife|台灣人壽利率變動型保險商品增值回饋分享金批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽利率變動型保險商品增值回饋分享金批註條款",
+   "code": "",
+   "tags": [
+    "利變",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽安寧保險金批註條款": {
+   "id": "taiwanlife|台灣人壽安寧保險金批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽安寧保險金批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新特定意外傷害保險金附加條款": {
+   "id": "taiwanlife|台灣人壽新特定意外傷害保險金附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽新特定意外傷害保險金附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新變額萬能壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽新變額萬能壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽新變額萬能壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽變額萬能壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽變額萬能壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽變額萬能壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險定期提領批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險定期提領批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險定期提領批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "定期",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的自動平衡批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的自動平衡批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的自動平衡批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的自動停利(二)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的自動停利(二)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的自動停利(二)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽變額萬能壽險定期定額提領批註條款": {
+   "id": "taiwanlife|台灣人壽變額萬能壽險定期定額提領批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽變額萬能壽險定期定額提領批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "定期",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽珍愛一生變額萬能壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽珍愛一生變額萬能壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽珍愛一生變額萬能壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽金鑽一生變額萬能壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽金鑽一生變額萬能壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽金鑽一生變額萬能壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽逍遙人生變額萬能壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽逍遙人生變額萬能壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽逍遙人生變額萬能壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽富足變額年金保險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽富足變額年金保險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽富足變額年金保險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽大發鴻利變額年金保險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽大發鴻利變額年金保險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽大發鴻利變額年金保險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽創富變額壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽創富變額壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽創富變額壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽享樂人生變額萬能壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽享樂人生變額萬能壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽享樂人生變額萬能壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新享樂人生變額萬能壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽新享樂人生變額萬能壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽新享樂人生變額萬能壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險商品指定投資標的扣除每月費用批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險商品指定投資標的扣除每月費用批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險商品指定投資標的扣除每月費用批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(一)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(一)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(一)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(三)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(三)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(三)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險商品指定投資標的扣取每月扣除額批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險商品指定投資標的扣取每月扣除額批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險商品指定投資標的扣取每月扣除額批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險指定標的再投入批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險指定標的再投入批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險指定標的再投入批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險資產撥回投資標的批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險資產撥回投資標的批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險資產撥回投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(二)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(三)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(三)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(三)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(四)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(四)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(四)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(五)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(五)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(五)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(七)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(七)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(七)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(四)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(四)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(四)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(五)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(五)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(五)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽掌握人生變額萬能壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽掌握人生變額萬能壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽掌握人生變額萬能壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽指數股票型基金投資標的批註條款": {
+   "id": "taiwanlife|台灣人壽指數股票型基金投資標的批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽指數股票型基金投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的轉換指定交易日批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的轉換指定交易日批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的轉換指定交易日批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託管理帳戶投資標的批註條款(106)": {
+   "id": "taiwanlife|台灣人壽全權委託管理帳戶投資標的批註條款(106)",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託管理帳戶投資標的批註條款(106)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽匯率參考機構批註條款": {
+   "id": "taiwanlife|台灣人壽匯率參考機構批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽匯率參考機構批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新配息型投資標的批註條款(106)": {
+   "id": "taiwanlife|台灣人壽新配息型投資標的批註條款(106)",
+   "company": "taiwanlife",
+   "name": "台灣人壽新配息型投資標的批註條款(106)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽貨幣型基金投資標的批註條款": {
+   "id": "taiwanlife|台灣人壽貨幣型基金投資標的批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽貨幣型基金投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽共同基金投資標的批註條款": {
+   "id": "taiwanlife|台灣人壽共同基金投資標的批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽共同基金投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全鑫全利變額萬能壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽全鑫全利變額萬能壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全鑫全利變額萬能壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽守富人生變額萬能壽險投資標的異動批註條款": {
+   "id": "taiwanlife|台灣人壽守富人生變額萬能壽險投資標的異動批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽守富人生變額萬能壽險投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險指定交易計價日批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險指定交易計價日批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險指定交易計價日批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(六)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(六)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(六)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(八)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(八)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(八)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(九)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(九)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(九)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(十)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十一)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十一)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(十一)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十二)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十二)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(十二)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十三)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十三)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(十三)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型投資標的目標到期基金(一)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型投資標的目標到期基金(一)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型投資標的目標到期基金(一)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型投資標的目標到期基金(二)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型投資標的目標到期基金(二)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型投資標的目標到期基金(二)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型投資標的目標到期基金(三)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型投資標的目標到期基金(三)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型投資標的目標到期基金(三)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的收益分配方式附加條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的收益分配方式附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的收益分配方式附加條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽內扣式傷害保險醫療給付附加條款": {
+   "id": "taiwanlife|台灣人壽內扣式傷害保險醫療給付附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽內扣式傷害保險醫療給付附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽新傷害特定保險附加條款": {
+   "id": "taiwanlife|台灣人壽新傷害特定保險附加條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽新傷害特定保險附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(七)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(七)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(七)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型投資標的保本型基金(一)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型投資標的保本型基金(一)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型投資標的保本型基金(一)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的定期買回批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的定期買回批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的定期買回批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "定期",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十五)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十五)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(十五)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資標的運用期屆滿之金額處理方式批註條款": {
+   "id": "taiwanlife|台灣人壽投資標的運用期屆滿之金額處理方式批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資標的運用期屆滿之金額處理方式批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十六)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十六)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(十六)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽因應全民健康保險醫療服務給付項目及支付標準修正批註條款": {
+   "id": "taiwanlife|台灣人壽因應全民健康保險醫療服務給付項目及支付標準修正批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽因應全民健康保險醫療服務給付項目及支付標準修正批註條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十七)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十七)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(十七)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十八)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十八)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(十八)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十九)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(十九)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(十九)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(二十)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|投資標的(二十一)批註條款": {
+   "id": "taiwanlife|投資標的(二十一)批註條款",
+   "company": "taiwanlife",
+   "name": "投資標的(二十一)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十二)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十二)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(二十二)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十三)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十三)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(二十三)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十四)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十四)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(二十四)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十五)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十五)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(二十五)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十六)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十六)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(二十六)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十七)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十七)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(二十七)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十八)批註條款": {
+   "id": "taiwanlife|台灣人壽全權委託帳戶資產撥回投資標的(二十八)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽全權委託帳戶資產撥回投資標的(二十八)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險指定標的再投入(二)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險指定標的再投入(二)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險指定標的再投入(二)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|本保額批註條款": {
+   "id": "taiwanlife|本保額批註條款",
+   "company": "taiwanlife",
+   "name": "本保額批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險自動調整基本保額(二)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險自動調整基本保額(二)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險自動調整基本保額(二)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽癌症標靶治療費用保險金給付項目效力延續批註條款": {
+   "id": "taiwanlife|台灣人壽癌症標靶治療費用保險金給付項目效力延續批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽癌症標靶治療費用保險金給付項目效力延續批註條款",
+   "code": "",
+   "tags": [
+    "癌症",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽癌症初期或輕度標靶治療費用保險金效力延續批註條款": {
+   "id": "taiwanlife|台灣人壽癌症初期或輕度標靶治療費用保險金效力延續批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽癌症初期或輕度標靶治療費用保險金效力延續批註條款",
+   "code": "",
+   "tags": [
+    "癌症",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型投資標的國際債券(一)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型投資標的國際債券(一)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型投資標的國際債券(一)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(八)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(八)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(八)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(九)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(九)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(九)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(十)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(十)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(十)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(十一)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(十一)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(十一)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(十二)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(十二)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(十二)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險投資標的(十四)批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險投資標的(十四)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險投資標的(十四)批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|(十三)批註條款": {
+   "id": "taiwanlife|(十三)批註條款",
+   "company": "taiwanlife",
+   "name": "(十三)批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽投資型保險型別轉換批註條款": {
+   "id": "taiwanlife|台灣人壽投資型保險型別轉換批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽投資型保險型別轉換批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽對被保險人之通知義務批註條款": {
+   "id": "taiwanlife|台灣人壽對被保險人之通知義務批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽對被保險人之通知義務批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽實支實付醫療定額給付年齡錯誤溢繳保險費處理批註條款": {
+   "id": "taiwanlife|台灣人壽實支實付醫療定額給付年齡錯誤溢繳保險費處理批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽實支實付醫療定額給付年齡錯誤溢繳保險費處理批註條款",
+   "code": "",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽健康促進擴增癌症篩檢適用範圍批註條款": {
+   "id": "taiwanlife|台灣人壽健康促進擴增癌症篩檢適用範圍批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽健康促進擴增癌症篩檢適用範圍批註條款",
+   "code": "",
+   "tags": [
+    "癌症",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽實支實付傷害醫療其醫療費用未經健保給付處理批註條款": {
+   "id": "taiwanlife|台灣人壽實支實付傷害醫療其醫療費用未經健保給付處理批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽實支實付傷害醫療其醫療費用未經健保給付處理批註條款",
+   "code": "",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "傷害",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽保費融資批註條款": {
+   "id": "taiwanlife|台灣人壽保費融資批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽保費融資批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽主契約減額繳清其附約效力處理方式修正批註條款": {
+   "id": "taiwanlife|台灣人壽主契約減額繳清其附約效力處理方式修正批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽主契約減額繳清其附約效力處理方式修正批註條款",
+   "code": "",
+   "tags": [
+    "附約",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽保單融資批註條款": {
+   "id": "taiwanlife|台灣人壽保單融資批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽保單融資批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽保費融資(二)批註條款": {
+   "id": "taiwanlife|台灣人壽保費融資(二)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽保費融資(二)批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽債權債務範圍內受益人指定及其處分權(二)批註條款": {
+   "id": "taiwanlife|台灣人壽債權債務範圍內受益人指定及其處分權(二)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽債權債務範圍內受益人指定及其處分權(二)批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|資(三)批註條款": {
+   "id": "taiwanlife|資(三)批註條款",
+   "company": "taiwanlife",
+   "name": "資(三)批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "taiwanlife|台灣人壽保費融資(四)批註條款": {
+   "id": "taiwanlife|台灣人壽保費融資(四)批註條款",
+   "company": "taiwanlife",
+   "name": "台灣人壽保費融資(四)批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽意外傷害住院日額保險附約": {
+   "id": "yuanta|元大人壽意外傷害住院日額保險附約",
+   "company": "yuanta",
+   "name": "元大人壽意外傷害住院日額保險附約",
+   "code": "MI",
+   "tags": [
+    "住院",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽人身傷害保險附約(III)": {
+   "id": "yuanta|元大人壽人身傷害保險附約(III)",
+   "company": "yuanta",
+   "name": "元大人壽人身傷害保險附約(III)",
+   "code": "PR",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽重大疾病暨特定傷病健康保險附約(II)": {
+   "id": "yuanta|元大人壽重大疾病暨特定傷病健康保險附約(II)",
+   "company": "yuanta",
+   "name": "元大人壽重大疾病暨特定傷病健康保險附約(II)",
+   "code": "DD",
+   "tags": [
+    "重大疾病",
+    "特定傷病",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新終身醫療還本保險": {
+   "id": "yuanta|元大人壽新終身醫療還本保險",
+   "company": "yuanta",
+   "name": "元大人壽新終身醫療還本保險",
+   "code": "H1",
+   "tags": [
+    "醫療",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽變額萬能壽險投資標的異動批註條款": {
+   "id": "yuanta|元大人壽變額萬能壽險投資標的異動批註條款",
+   "company": "yuanta",
+   "name": "元大人壽變額萬能壽險投資標的異動批註條款",
+   "code": "VX",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新帳戶醫療終身健康保險": {
+   "id": "yuanta|元大人壽新帳戶醫療終身健康保險",
+   "company": "yuanta",
+   "name": "元大人壽新帳戶醫療終身健康保險",
+   "code": "A1",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽真安心保本防癌保險": {
+   "id": "yuanta|元大人壽真安心保本防癌保險",
+   "company": "yuanta",
+   "name": "元大人壽真安心保本防癌保險",
+   "code": "C2",
+   "tags": [
+    "癌症"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽微型傷害保險": {
+   "id": "yuanta|元大人壽微型傷害保險",
+   "company": "yuanta",
+   "name": "元大人壽微型傷害保險",
+   "code": "MC",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽傳家之愛批註條款": {
+   "id": "yuanta|元大人壽傳家之愛批註條款",
+   "company": "yuanta",
+   "name": "元大人壽傳家之愛批註條款",
+   "code": "TI",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元滿多利生存保險金(月給付型)批註條款": {
+   "id": "yuanta|元大人壽元滿多利生存保險金(月給付型)批註條款",
+   "company": "yuanta",
+   "name": "元大人壽元滿多利生存保險金(月給付型)批註條款",
+   "code": "MP",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽健康人生終身醫療健康保險": {
+   "id": "yuanta|元大人壽健康人生終身醫療健康保險",
+   "company": "yuanta",
+   "name": "元大人壽健康人生終身醫療健康保險",
+   "code": "A2",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新加值定期壽險": {
+   "id": "yuanta|元大人壽新加值定期壽險",
+   "company": "yuanta",
+   "name": "元大人壽新加值定期壽險",
+   "code": "TM",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽重大疾病健康保險附約(㇠型)": {
+   "id": "yuanta|元大人壽重大疾病健康保險附約(㇠型)",
+   "company": "yuanta",
+   "name": "元大人壽重大疾病健康保險附約(㇠型)",
+   "code": "DP",
+   "tags": [
+    "重大疾病",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽終身防癌健康保險": {
+   "id": "yuanta|元大人壽終身防癌健康保險",
+   "company": "yuanta",
+   "name": "元大人壽終身防癌健康保險",
+   "code": "HC",
+   "tags": [
+    "癌症",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽安鑫333終身保險": {
+   "id": "yuanta|元大人壽安鑫333終身保險",
+   "company": "yuanta",
+   "name": "元大人壽安鑫333終身保險",
+   "code": "RB",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽投資型保險商品投資標的批註條款(㇐)": {
+   "id": "yuanta|元大人壽投資型保險商品投資標的批註條款(㇐)",
+   "company": "yuanta",
+   "name": "元大人壽投資型保險商品投資標的批註條款(㇐)",
+   "code": "VI",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽Fun心遊旅行平安保險": {
+   "id": "yuanta|元大人壽Fun心遊旅行平安保險",
+   "company": "yuanta",
+   "name": "元大人壽Fun心遊旅行平安保險",
+   "code": "TAADD",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽Fun心遊傷害醫療保險給付附加條款": {
+   "id": "yuanta|元大人壽Fun心遊傷害醫療保險給付附加條款",
+   "company": "yuanta",
+   "name": "元大人壽Fun心遊傷害醫療保險給付附加條款",
+   "code": "TAMR",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽Good人生㇐年期定期壽險": {
+   "id": "yuanta|元大人壽Good人生㇐年期定期壽險",
+   "company": "yuanta",
+   "name": "元大人壽Good人生㇐年期定期壽險",
+   "code": "ET",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽保險單借款利率批註條款": {
+   "id": "yuanta|元大人壽保險單借款利率批註條款",
+   "company": "yuanta",
+   "name": "元大人壽保險單借款利率批註條款",
+   "code": "PL",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽鑽金利率變動型年金保險(甲型)": {
+   "id": "yuanta|元大人壽鑽金利率變動型年金保險(甲型)",
+   "company": "yuanta",
+   "name": "元大人壽鑽金利率變動型年金保險(甲型)",
+   "code": "EA",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽永傳經典終身壽險": {
+   "id": "yuanta|元大人壽永傳經典終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽永傳經典終身壽險",
+   "code": "LB",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽GO隨行意外傷害保險附約": {
+   "id": "yuanta|元大人壽GO隨行意外傷害保險附約",
+   "company": "yuanta",
+   "name": "元大人壽GO隨行意外傷害保險附約",
+   "code": "EP",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新美意美元豁免保險費附約": {
+   "id": "yuanta|元大人壽新美意美元豁免保險費附約",
+   "company": "yuanta",
+   "name": "元大人壽新美意美元豁免保險費附約",
+   "code": "WM",
+   "tags": [
+    "外幣",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新美心美元豁免保險費附約": {
+   "id": "yuanta|元大人壽新美心美元豁免保險費附約",
+   "company": "yuanta",
+   "name": "元大人壽新美心美元豁免保險費附約",
+   "code": "WN",
+   "tags": [
+    "外幣",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽小額終身壽險": {
+   "id": "yuanta|元大人壽小額終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽小額終身壽險",
+   "code": "LE",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽親愛貝比終身醫療健康保險": {
+   "id": "yuanta|元大人壽親愛貝比終身醫療健康保險",
+   "company": "yuanta",
+   "name": "元大人壽親愛貝比終身醫療健康保險",
+   "code": "JO",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽鑫達利率變動型增額終身壽險": {
+   "id": "yuanta|元大人壽鑫達利率變動型增額終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽鑫達利率變動型增額終身壽險",
+   "code": "LL",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新真意豁免保險費附約": {
+   "id": "yuanta|元大人壽新真意豁免保險費附約",
+   "company": "yuanta",
+   "name": "元大人壽新真意豁免保險費附約",
+   "code": "WO",
+   "tags": [
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新真心豁免保險費附約": {
+   "id": "yuanta|元大人壽新真心豁免保險費附約",
+   "company": "yuanta",
+   "name": "元大人壽新真心豁免保險費附約",
+   "code": "WQ",
+   "tags": [
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽全元得益變額萬能壽險": {
+   "id": "yuanta|元大人壽全元得益變額萬能壽險",
+   "company": "yuanta",
+   "name": "元大人壽全元得益變額萬能壽險",
+   "code": "V5",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽全元得益變額年金保險": {
+   "id": "yuanta|元大人壽全元得益變額年金保險",
+   "company": "yuanta",
+   "name": "元大人壽全元得益變額年金保險",
+   "code": "V6",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽永愛傳家定期壽險": {
+   "id": "yuanta|元大人壽永愛傳家定期壽險",
+   "company": "yuanta",
+   "name": "元大人壽永愛傳家定期壽險",
+   "code": "M7",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽永愛傳家遞減定期壽險": {
+   "id": "yuanta|元大人壽永愛傳家遞減定期壽險",
+   "company": "yuanta",
+   "name": "元大人壽永愛傳家遞減定期壽險",
+   "code": "M8",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽e小額終身壽險": {
+   "id": "yuanta|元大人壽e小額終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽e小額終身壽險",
+   "code": "EL",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽e小額傷害保險附約": {
+   "id": "yuanta|元大人壽e小額傷害保險附約",
+   "company": "yuanta",
+   "name": "元大人壽e小額傷害保險附約",
+   "code": "E2",
+   "tags": [
+    "傷害",
+    "小額終老",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元氣護照⾧期照顧終身健康保險": {
+   "id": "yuanta|元大人壽元氣護照⾧期照顧終身健康保險",
+   "company": "yuanta",
+   "name": "元大人壽元氣護照⾧期照顧終身健康保險",
+   "code": "LF",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽e定罩㇐年期重大疾病健康保險(甲型)": {
+   "id": "yuanta|元大人壽e定罩㇐年期重大疾病健康保險(甲型)",
+   "company": "yuanta",
+   "name": "元大人壽e定罩㇐年期重大疾病健康保險(甲型)",
+   "code": "EM",
+   "tags": [
+    "重大疾病"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽e定罩定期重大疾病健康保險(甲型)": {
+   "id": "yuanta|元大人壽e定罩定期重大疾病健康保險(甲型)",
+   "company": "yuanta",
+   "name": "元大人壽e定罩定期重大疾病健康保險(甲型)",
+   "code": "EN",
+   "tags": [
+    "重大疾病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽e定罩定期壽險": {
+   "id": "yuanta|元大人壽e定罩定期壽險",
+   "company": "yuanta",
+   "name": "元大人壽e定罩定期壽險",
+   "code": "EF",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽大利元滿變額萬能壽險": {
+   "id": "yuanta|元大人壽大利元滿變額萬能壽險",
+   "company": "yuanta",
+   "name": "元大人壽大利元滿變額萬能壽險",
+   "code": "W1",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽大利元滿變額年金保險": {
+   "id": "yuanta|元大人壽大利元滿變額年金保險",
+   "company": "yuanta",
+   "name": "元大人壽大利元滿變額年金保險",
+   "code": "W2",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽享利元元變額萬能壽險": {
+   "id": "yuanta|元大人壽享利元元變額萬能壽險",
+   "company": "yuanta",
+   "name": "元大人壽享利元元變額萬能壽險",
+   "code": "W3",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽享利元元變額年金保險": {
+   "id": "yuanta|元大人壽享利元元變額年金保險",
+   "company": "yuanta",
+   "name": "元大人壽享利元元變額年金保險",
+   "code": "W4",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元夢計畫變額萬能壽險": {
+   "id": "yuanta|元大人壽元夢計畫變額萬能壽險",
+   "company": "yuanta",
+   "name": "元大人壽元夢計畫變額萬能壽險",
+   "code": "W8",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽卡安鑫100重大傷病終身健康保險": {
+   "id": "yuanta|元大人壽卡安鑫100重大傷病終身健康保險",
+   "company": "yuanta",
+   "name": "元大人壽卡安鑫100重大傷病終身健康保險",
+   "code": "RO",
+   "tags": [
+    "重大傷病",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽超安心重大傷病定期健康保險附約": {
+   "id": "yuanta|元大人壽超安心重大傷病定期健康保險附約",
+   "company": "yuanta",
+   "name": "元大人壽超安心重大傷病定期健康保險附約",
+   "code": "RQ",
+   "tags": [
+    "重大傷病",
+    "定期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽橘好世代定期健康保險": {
+   "id": "yuanta|元大人壽橘好世代定期健康保險",
+   "company": "yuanta",
+   "name": "元大人壽橘好世代定期健康保險",
+   "code": "SI",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元滿鑽多利率變動型終身壽險": {
+   "id": "yuanta|元大人壽元滿鑽多利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽元滿鑽多利率變動型終身壽險",
+   "code": "JF",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽鑫優利美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽鑫優利美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽鑫優利美元利率變動型終身壽險",
+   "code": "QZ",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新Fun心遊海外突發疾病健康保險附約": {
+   "id": "yuanta|元大人壽新Fun心遊海外突發疾病健康保險附約",
+   "company": "yuanta",
+   "name": "元大人壽新Fun心遊海外突發疾病健康保險附約",
+   "code": "TAOHS2",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽㇐年期傷害保險附約": {
+   "id": "yuanta|元大人壽㇐年期傷害保險附約",
+   "company": "yuanta",
+   "name": "元大人壽㇐年期傷害保險附約",
+   "code": "UE",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽美旺達美元利率變動型增額終身壽險": {
+   "id": "yuanta|元大人壽美旺達美元利率變動型增額終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽美旺達美元利率變動型增額終身壽險",
+   "code": "QM",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽好視元滿保險": {
+   "id": "yuanta|元大人壽好視元滿保險",
+   "company": "yuanta",
+   "name": "元大人壽好視元滿保險",
+   "code": "IV",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽美利倍傳美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽美利倍傳美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽美利倍傳美元利率變動型終身壽險",
+   "code": "QV",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新膝望保險": {
+   "id": "yuanta|元大人壽新膝望保險",
+   "company": "yuanta",
+   "name": "元大人壽新膝望保險",
+   "code": "HJ",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽真億達利率變動型終身壽險": {
+   "id": "yuanta|元大人壽真億達利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽真億達利率變動型終身壽險",
+   "code": "JY",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽享美年美元利率變動型增額還本終身保險": {
+   "id": "yuanta|元大人壽享美年美元利率變動型增額還本終身保險",
+   "company": "yuanta",
+   "name": "元大人壽享美年美元利率變動型增額還本終身保險",
+   "code": "QU",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽享美溢美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽享美溢美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽享美溢美元利率變動型終身壽險",
+   "code": "QD",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元大金旺利率變動型終身壽險": {
+   "id": "yuanta|元大人壽元大金旺利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽元大金旺利率變動型終身壽險",
+   "code": "JJ",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元美金旺美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽元美金旺美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽元美金旺美元利率變動型終身壽險",
+   "code": "QQ",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元傳富美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽元傳富美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽元傳富美元利率變動型終身壽險",
+   "code": "QF",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽金美寶美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽金美寶美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽金美寶美元利率變動型終身壽險",
+   "code": "QI",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽金元寶利率變動型終身壽險": {
+   "id": "yuanta|元大人壽金元寶利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽金元寶利率變動型終身壽險",
+   "code": "JI",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元滿富利率變動型終身壽險": {
+   "id": "yuanta|元大人壽元滿富利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽元滿富利率變動型終身壽險",
+   "code": "JZ",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽龍億達美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽龍億達美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽龍億達美元利率變動型終身壽險",
+   "code": "KO",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽旺傳富美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽旺傳富美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽旺傳富美元利率變動型終身壽險",
+   "code": "BT",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元享年年利率變動型還本終身保險": {
+   "id": "yuanta|元大人壽元享年年利率變動型還本終身保險",
+   "company": "yuanta",
+   "name": "元大人壽元享年年利率變動型還本終身保險",
+   "code": "ZU",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽金美利美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽金美利美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽金美利美元利率變動型終身壽險",
+   "code": "BY",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽金吉利利率變動型終身壽險": {
+   "id": "yuanta|元大人壽金吉利利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽金吉利利率變動型終身壽險",
+   "code": "ZY",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽㇐年期傷害失能保險附約": {
+   "id": "yuanta|元大人壽㇐年期傷害失能保險附約",
+   "company": "yuanta",
+   "name": "元大人壽㇐年期傷害失能保險附約",
+   "code": "PD",
+   "tags": [
+    "失能",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元心實足住院醫療健康保險附約": {
+   "id": "yuanta|元大人壽元心實足住院醫療健康保險附約",
+   "company": "yuanta",
+   "name": "元大人壽元心實足住院醫療健康保險附約",
+   "code": "ZR",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽金享元元美元利率變動型還本終身保險": {
+   "id": "yuanta|元大人壽金享元元美元利率變動型還本終身保險",
+   "company": "yuanta",
+   "name": "元大人壽金享元元美元利率變動型還本終身保險",
+   "code": "BE",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元承富美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽元承富美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽元承富美元利率變動型終身壽險",
+   "code": "BS",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元元豐收變額萬能壽險": {
+   "id": "yuanta|元大人壽元元豐收變額萬能壽險",
+   "company": "yuanta",
+   "name": "元大人壽元元豐收變額萬能壽險",
+   "code": "U2",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元元豐收變額年金保險": {
+   "id": "yuanta|元大人壽元元豐收變額年金保險",
+   "company": "yuanta",
+   "name": "元大人壽元元豐收變額年金保險",
+   "code": "U3",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽傳富計畫-1美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽傳富計畫-1美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽傳富計畫-1美元利率變動型終身壽險",
+   "code": "XA",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽永元青春保險": {
+   "id": "yuanta|元大人壽永元青春保險",
+   "company": "yuanta",
+   "name": "元大人壽永元青春保險",
+   "code": "YP",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元元致富變額萬能壽險": {
+   "id": "yuanta|元大人壽元元致富變額萬能壽險",
+   "company": "yuanta",
+   "name": "元大人壽元元致富變額萬能壽險",
+   "code": "U5",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元元致富變額年金保險": {
+   "id": "yuanta|元大人壽元元致富變額年金保險",
+   "company": "yuanta",
+   "name": "元大人壽元元致富變額年金保險",
+   "code": "U6",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽日日豐收變額萬能壽險": {
+   "id": "yuanta|元大人壽日日豐收變額萬能壽險",
+   "company": "yuanta",
+   "name": "元大人壽日日豐收變額萬能壽險",
+   "code": "U8",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽日日豐收變額年金保險": {
+   "id": "yuanta|元大人壽日日豐收變額年金保險",
+   "company": "yuanta",
+   "name": "元大人壽日日豐收變額年金保險",
+   "code": "U9",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽美好時刻美元養老保險": {
+   "id": "yuanta|元大人壽美好時刻美元養老保險",
+   "company": "yuanta",
+   "name": "元大人壽美好時刻美元養老保險",
+   "code": "BD",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新㇐年期手術醫療健康保險附約": {
+   "id": "yuanta|元大人壽新㇐年期手術醫療健康保險附約",
+   "company": "yuanta",
+   "name": "元大人壽新㇐年期手術醫療健康保險附約",
+   "code": "ZH",
+   "tags": [
+    "手術",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽保費融資批註條款": {
+   "id": "yuanta|元大人壽保費融資批註條款",
+   "company": "yuanta",
+   "name": "元大人壽保費融資批註條款",
+   "code": "P0",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽保單融資批註條款": {
+   "id": "yuanta|元大人壽保單融資批註條款",
+   "company": "yuanta",
+   "name": "元大人壽保單融資批註條款",
+   "code": "L0",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽利率變動型即期年金保險": {
+   "id": "yuanta|元大人壽利率變動型即期年金保險",
+   "company": "yuanta",
+   "name": "元大人壽利率變動型即期年金保險",
+   "code": "AT",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽美元利率變動型即期年金保險": {
+   "id": "yuanta|元大人壽美元利率變動型即期年金保險",
+   "company": "yuanta",
+   "name": "元大人壽美元利率變動型即期年金保險",
+   "code": "AU",
+   "tags": [
+    "年金",
+    "利變",
+    "外幣"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽百富美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽百富美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽百富美元利率變動型終身壽險",
+   "code": "BF",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽新美利倍傳美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽新美利倍傳美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽新美利倍傳美元利率變動型終身壽險",
+   "code": "BV",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽金好美美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽金好美美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽金好美美元利率變動型終身壽險",
+   "code": "BP",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元傳鑫美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽元傳鑫美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽元傳鑫美元利率變動型終身壽險",
+   "code": "BN",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽享新意外傷害醫療保險附約": {
+   "id": "yuanta|元大人壽享新意外傷害醫療保險附約",
+   "company": "yuanta",
+   "name": "元大人壽享新意外傷害醫療保險附約",
+   "code": "ZQ",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元大臻旺美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽元大臻旺美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽元大臻旺美元利率變動型終身壽險",
+   "code": "BQ",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽⾧期照顧分期保險金申領文件調整批註條款": {
+   "id": "yuanta|元大人壽⾧期照顧分期保險金申領文件調整批註條款",
+   "company": "yuanta",
+   "name": "元大人壽⾧期照顧分期保險金申領文件調整批註條款",
+   "code": "F0",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽日優寶日圓利率變動型終身壽險": {
+   "id": "yuanta|元大人壽日優寶日圓利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽日優寶日圓利率變動型終身壽險",
+   "code": "BJ",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元元致富外幣變額萬能壽險": {
+   "id": "yuanta|元大人壽元元致富外幣變額萬能壽險",
+   "company": "yuanta",
+   "name": "元大人壽元元致富外幣變額萬能壽險",
+   "code": "T5",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元元致富外幣變額年金保險": {
+   "id": "yuanta|元大人壽元元致富外幣變額年金保險",
+   "company": "yuanta",
+   "name": "元大人壽元元致富外幣變額年金保險",
+   "code": "T6",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽日日豐收外幣變額萬能壽險": {
+   "id": "yuanta|元大人壽日日豐收外幣變額萬能壽險",
+   "company": "yuanta",
+   "name": "元大人壽日日豐收外幣變額萬能壽險",
+   "code": "T8",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽日日豐收外幣變額年金保險": {
+   "id": "yuanta|元大人壽日日豐收外幣變額年金保險",
+   "company": "yuanta",
+   "name": "元大人壽日日豐收外幣變額年金保險",
+   "code": "T9",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元元豐收外幣變額萬能壽險": {
+   "id": "yuanta|元大人壽元元豐收外幣變額萬能壽險",
+   "company": "yuanta",
+   "name": "元大人壽元元豐收外幣變額萬能壽險",
+   "code": "T2",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元元豐收外幣變額年金保險": {
+   "id": "yuanta|元大人壽元元豐收外幣變額年金保險",
+   "company": "yuanta",
+   "name": "元大人壽元元豐收外幣變額年金保險",
+   "code": "T3",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽日優員日圓利率變動型終身壽險": {
+   "id": "yuanta|元大人壽日優員日圓利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽日優員日圓利率變動型終身壽險",
+   "code": "YJ",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽旺億昇利率變動型終身壽險": {
+   "id": "yuanta|元大人壽旺億昇利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽旺億昇利率變動型終身壽險",
+   "code": "ZJ",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽優享美利美元利率變動型還本終身保險": {
+   "id": "yuanta|元大人壽優享美利美元利率變動型還本終身保險",
+   "company": "yuanta",
+   "name": "元大人壽優享美利美元利率變動型還本終身保險",
+   "code": "BO",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽傳富6年繳計畫美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽傳富6年繳計畫美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽傳富6年繳計畫美元利率變動型終身壽險",
+   "code": "XB",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽鑫美好美元養老保險": {
+   "id": "yuanta|元大人壽鑫美好美元養老保險",
+   "company": "yuanta",
+   "name": "元大人壽鑫美好美元養老保險",
+   "code": "BU",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽臻鑫旺利率變動型終身壽險": {
+   "id": "yuanta|元大人壽臻鑫旺利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽臻鑫旺利率變動型終身壽險",
+   "code": "ZI",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽神氣實足住院醫療終身健康保險": {
+   "id": "yuanta|元大人壽神氣實足住院醫療終身健康保險",
+   "company": "yuanta",
+   "name": "元大人壽神氣實足住院醫療終身健康保險",
+   "code": "ZA",
+   "tags": [
+    "住院",
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元元美好美元養老保險": {
+   "id": "yuanta|元大人壽元元美好美元養老保險",
+   "company": "yuanta",
+   "name": "元大人壽元元美好美元養老保險",
+   "code": "BX",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽金彩滿利利率變動型終身壽險": {
+   "id": "yuanta|元大人壽金彩滿利利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽金彩滿利利率變動型終身壽險",
+   "code": "ZM",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽富貴美滿美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽富貴美滿美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽富貴美滿美元利率變動型終身壽險",
+   "code": "AM",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽金美富美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽金美富美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽金美富美元利率變動型終身壽險",
+   "code": "AP",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽金泰富美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽金泰富美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽金泰富美元利率變動型終身壽險",
+   "code": "AO",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元傳旺美元利率變動型終身壽險": {
+   "id": "yuanta|元大人壽元傳旺美元利率變動型終身壽險",
+   "company": "yuanta",
+   "name": "元大人壽元傳旺美元利率變動型終身壽險",
+   "code": "AN",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽鑫美滿美元養老保險": {
+   "id": "yuanta|元大人壽鑫美滿美元養老保險",
+   "company": "yuanta",
+   "name": "元大人壽鑫美滿美元養老保險",
+   "code": "AF",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽元滿年年利率變動型還本終身保險": {
+   "id": "yuanta|元大人壽元滿年年利率變動型還本終身保險",
+   "company": "yuanta",
+   "name": "元大人壽元滿年年利率變動型還本終身保險",
+   "code": "ZO",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽鑫美樂美元養老保險": {
+   "id": "yuanta|元大人壽鑫美樂美元養老保險",
+   "company": "yuanta",
+   "name": "元大人壽鑫美樂美元養老保險",
+   "code": "AG",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽團體傷害保險意外㇐至六級傷害失能補償保險金附加條款": {
+   "id": "yuanta|元大人壽團體傷害保險意外㇐至六級傷害失能補償保險金附加條款",
+   "company": "yuanta",
+   "name": "元大人壽團體傷害保險意外㇐至六級傷害失能補償保險金附加條款",
+   "code": "GDI",
+   "tags": [
+    "失能",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "yuanta|元大人壽團體保險身故(死亡)保險金或喪葬費用保險金受益人指定及變更批註條款": {
+   "id": "yuanta|元大人壽團體保險身故(死亡)保險金或喪葬費用保險金受益人指定及變更批註條款",
+   "company": "yuanta",
+   "name": "元大人壽團體保險身故(死亡)保險金或喪葬費用保險金受益人指定及變更批註條款",
+   "code": "GBC",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|不分紅定期壽險(109A)": {
+   "id": "twfhc|不分紅定期壽險(109A)",
+   "company": "twfhc",
+   "name": "不分紅定期壽險(109A)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新一年定期壽險": {
+   "id": "twfhc|新一年定期壽險",
+   "company": "twfhc",
+   "name": "新一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|安心貸減額定期壽險(109A)": {
+   "id": "twfhc|安心貸減額定期壽險(109A)",
+   "company": "twfhc",
+   "name": "安心貸減額定期壽險(109A)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|貸貸幸福定期壽險(平準型)": {
+   "id": "twfhc|貸貸幸福定期壽險(平準型)",
+   "company": "twfhc",
+   "name": "貸貸幸福定期壽險(平準型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|貸貸幸福定期壽險(遞減型)": {
+   "id": "twfhc|貸貸幸福定期壽險(遞減型)",
+   "company": "twfhc",
+   "name": "貸貸幸福定期壽險(遞減型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|富基定五年定期壽險": {
+   "id": "twfhc|富基定五年定期壽險",
+   "company": "twfhc",
+   "name": "富基定五年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|富基定定期壽險": {
+   "id": "twfhc|富基定定期壽險",
+   "company": "twfhc",
+   "name": "富基定定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|富基享小額終身壽險": {
+   "id": "twfhc|富基享小額終身壽險",
+   "company": "twfhc",
+   "name": "富基享小額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|金美旺美元利率變動型終身壽險(定期給付型)": {
+   "id": "twfhc|金美旺美元利率變動型終身壽險(定期給付型)",
+   "company": "twfhc",
+   "name": "金美旺美元利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|金美添美元利率變動型終身壽險(定期給付型)": {
+   "id": "twfhc|金美添美元利率變動型終身壽險(定期給付型)",
+   "company": "twfhc",
+   "name": "金美添美元利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|金美永憶美元利率變動型終身壽險(定期給付型)": {
+   "id": "twfhc|金美永憶美元利率變動型終身壽險(定期給付型)",
+   "company": "twfhc",
+   "name": "金美永憶美元利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|金美永傳美元利率變動型終身壽險(定期給付型)": {
+   "id": "twfhc|金美永傳美元利率變動型終身壽險(定期給付型)",
+   "company": "twfhc",
+   "name": "金美永傳美元利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|金美永富美元利率變動型終身壽險(定期給付型)": {
+   "id": "twfhc|金美永富美元利率變動型終身壽險(定期給付型)",
+   "company": "twfhc",
+   "name": "金美永富美元利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|美添旺美元養老保險(定期給付型)": {
+   "id": "twfhc|美添旺美元養老保險(定期給付型)",
+   "company": "twfhc",
+   "name": "美添旺美元養老保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|美年加鑫美元養老保險(定期給付型)": {
+   "id": "twfhc|美年加鑫美元養老保險(定期給付型)",
+   "company": "twfhc",
+   "name": "美年加鑫美元養老保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|安心傳家利率變動型終身壽險(定期給付型)": {
+   "id": "twfhc|安心傳家利率變動型終身壽險(定期給付型)",
+   "company": "twfhc",
+   "name": "安心傳家利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|金馬旺利率變動型終身壽險(定期給付型)": {
+   "id": "twfhc|金馬旺利率變動型終身壽險(定期給付型)",
+   "company": "twfhc",
+   "name": "金馬旺利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|金福氣小額終身壽險(109)": {
+   "id": "twfhc|金福氣小額終身壽險(109)",
+   "company": "twfhc",
+   "name": "金福氣小額終身壽險(109)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新安心享終身保險": {
+   "id": "twfhc|新安心享終身保險",
+   "company": "twfhc",
+   "name": "新安心享終身保險",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新松柏長青終身醫療健康保險": {
+   "id": "twfhc|新松柏長青終身醫療健康保險",
+   "company": "twfhc",
+   "name": "新松柏長青終身醫療健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新軍人照護終身醫療健康保險": {
+   "id": "twfhc|新軍人照護終身醫療健康保險",
+   "company": "twfhc",
+   "name": "新軍人照護終身醫療健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|全民照護終身醫療健康保險": {
+   "id": "twfhc|全民照護終身醫療健康保險",
+   "company": "twfhc",
+   "name": "全民照護終身醫療健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|軍人軍眷照護終身醫療健康保險": {
+   "id": "twfhc|軍人軍眷照護終身醫療健康保險",
+   "company": "twfhc",
+   "name": "軍人軍眷照護終身醫療健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新樂活人生長期照顧終身保險": {
+   "id": "twfhc|新樂活人生長期照顧終身保險",
+   "company": "twfhc",
+   "name": "新樂活人生長期照顧終身保險",
+   "code": "",
+   "tags": [
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新守護久久手術醫療終身健康保險": {
+   "id": "twfhc|新守護久久手術醫療終身健康保險",
+   "company": "twfhc",
+   "name": "新守護久久手術醫療終身健康保險",
+   "code": "",
+   "tags": [
+    "手術",
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|家倍平安定期壽險(平準型)": {
+   "id": "twfhc|家倍平安定期壽險(平準型)",
+   "company": "twfhc",
+   "name": "家倍平安定期壽險(平準型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|家倍平安定期壽險(遞減型)": {
+   "id": "twfhc|家倍平安定期壽險(遞減型)",
+   "company": "twfhc",
+   "name": "家倍平安定期壽險(遞減型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新安順久久重大疾病終身健康保險(乙型)": {
+   "id": "twfhc|新安順久久重大疾病終身健康保險(乙型)",
+   "company": "twfhc",
+   "name": "新安順久久重大疾病終身健康保險(乙型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新安順人生重大疾病終身保險": {
+   "id": "twfhc|新安順人生重大疾病終身保險",
+   "company": "twfhc",
+   "name": "新安順人生重大疾病終身保險",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|富基安一年定期重大疾病健康保險(甲型)": {
+   "id": "twfhc|富基安一年定期重大疾病健康保險(甲型)",
+   "company": "twfhc",
+   "name": "富基安一年定期重大疾病健康保險(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新優活人生長期照顧健康保險": {
+   "id": "twfhc|新優活人生長期照顧健康保險",
+   "company": "twfhc",
+   "name": "新優活人生長期照顧健康保險",
+   "code": "",
+   "tags": [
+    "長照"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新全心守護長期照顧健康保險": {
+   "id": "twfhc|新全心守護長期照顧健康保險",
+   "company": "twfhc",
+   "name": "新全心守護長期照顧健康保險",
+   "code": "",
+   "tags": [
+    "長照"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新軍人暨榮民安家長期照顧健康保險": {
+   "id": "twfhc|新軍人暨榮民安家長期照顧健康保險",
+   "company": "twfhc",
+   "name": "新軍人暨榮民安家長期照顧健康保險",
+   "code": "",
+   "tags": [
+    "長照"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|智在優活長期照顧健康保險": {
+   "id": "twfhc|智在優活長期照顧健康保險",
+   "company": "twfhc",
+   "name": "智在優活長期照顧健康保險",
+   "code": "",
+   "tags": [
+    "長照"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新真關懷防癌健康保險": {
+   "id": "twfhc|新真關懷防癌健康保險",
+   "company": "twfhc",
+   "name": "新真關懷防癌健康保險",
+   "code": "",
+   "tags": [
+    "癌症"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|永富人生利率變動型年金保險": {
+   "id": "twfhc|永富人生利率變動型年金保險",
+   "company": "twfhc",
+   "name": "永富人生利率變動型年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|美添富美元利率變動型年金保險": {
+   "id": "twfhc|美添富美元利率變動型年金保險",
+   "company": "twfhc",
+   "name": "美添富美元利率變動型年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變",
+    "外幣"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|鑫滿益變額年金保險": {
+   "id": "twfhc|鑫滿益變額年金保險",
+   "company": "twfhc",
+   "name": "鑫滿益變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|鑫富貴變額年金保險": {
+   "id": "twfhc|鑫富貴變額年金保險",
+   "company": "twfhc",
+   "name": "鑫富貴變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|鑫富美外幣變額年金保險": {
+   "id": "twfhc|鑫富美外幣變額年金保險",
+   "company": "twfhc",
+   "name": "鑫富美外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|鑫滿盈變額年金保險": {
+   "id": "twfhc|鑫滿盈變額年金保險",
+   "company": "twfhc",
+   "name": "鑫滿盈變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|軍享利終身保險": {
+   "id": "twfhc|軍享利終身保險",
+   "company": "twfhc",
+   "name": "軍享利終身保險",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|年年加鑫還本終身保險(定期給付型)": {
+   "id": "twfhc|年年加鑫還本終身保險(定期給付型)",
+   "company": "twfhc",
+   "name": "年年加鑫還本終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新人身傷害保險": {
+   "id": "twfhc|新人身傷害保險",
+   "company": "twfhc",
+   "name": "新人身傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|E好保旅行平安保險": {
+   "id": "twfhc|E好保旅行平安保險",
+   "company": "twfhc",
+   "name": "E好保旅行平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新國際技術合作人員保險": {
+   "id": "twfhc|新國際技術合作人員保險",
+   "company": "twfhc",
+   "name": "新國際技術合作人員保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|簡單愛微型傷害保險": {
+   "id": "twfhc|簡單愛微型傷害保險",
+   "company": "twfhc",
+   "name": "簡單愛微型傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新傷害死亡及失能給付附約(110)": {
+   "id": "twfhc|新傷害死亡及失能給付附約(110)",
+   "company": "twfhc",
+   "name": "新傷害死亡及失能給付附約(110)",
+   "code": "",
+   "tags": [
+    "失能",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|富基享小額傷害保險附約": {
+   "id": "twfhc|富基享小額傷害保險附約",
+   "company": "twfhc",
+   "name": "富基享小額傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "小額終老",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|健康人生綜合住院醫療給付保險附約": {
+   "id": "twfhc|健康人生綜合住院醫療給付保險附約",
+   "company": "twfhc",
+   "name": "健康人生綜合住院醫療給付保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新金安心住院醫療健康保險附約": {
+   "id": "twfhc|新金安心住院醫療健康保險附約",
+   "company": "twfhc",
+   "name": "新金安心住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|生命末期提前給付附加條款": {
+   "id": "twfhc|生命末期提前給付附加條款",
+   "company": "twfhc",
+   "name": "生命末期提前給付附加條款",
+   "code": "",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|旅行平安保險海外突發疾病醫療給付附加條款": {
+   "id": "twfhc|旅行平安保險海外突發疾病醫療給付附加條款",
+   "company": "twfhc",
+   "name": "旅行平安保險海外突發疾病醫療給付附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|E好保海外突發疾病醫療健康保險附加條款": {
+   "id": "twfhc|E好保海外突發疾病醫療健康保險附加條款",
+   "company": "twfhc",
+   "name": "E好保海外突發疾病醫療健康保險附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|不分紅定期壽險附約(109A)": {
+   "id": "twfhc|不分紅定期壽險附約(109A)",
+   "company": "twfhc",
+   "name": "不分紅定期壽險附約(109A)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|債權債務範圍內受益人指定及其處分權批註條款": {
+   "id": "twfhc|債權債務範圍內受益人指定及其處分權批註條款",
+   "company": "twfhc",
+   "name": "債權債務範圍內受益人指定及其處分權批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|外幣投資標的批註條款": {
+   "id": "twfhc|外幣投資標的批註條款",
+   "company": "twfhc",
+   "name": "外幣投資標的批註條款",
+   "code": "",
+   "tags": [
+    "外幣",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|投資標的批註條款(一)": {
+   "id": "twfhc|投資標的批註條款(一)",
+   "company": "twfhc",
+   "name": "投資標的批註條款(一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|主契約遭強制執行終止附約延續批註條款": {
+   "id": "twfhc|主契約遭強制執行終止附約延續批註條款",
+   "company": "twfhc",
+   "name": "主契約遭強制執行終止附約延續批註條款",
+   "code": "",
+   "tags": [
+    "附約",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|長期照顧分期(長期看護)保險金連續給付後申領文件調整批註條款": {
+   "id": "twfhc|長期照顧分期(長期看護)保險金連續給付後申領文件調整批註條款",
+   "company": "twfhc",
+   "name": "長期照顧分期(長期看護)保險金連續給付後申領文件調整批註條款",
+   "code": "",
+   "tags": [
+    "長照",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體一年定期人壽保險": {
+   "id": "twfhc|團體一年定期人壽保險",
+   "company": "twfhc",
+   "name": "團體一年定期人壽保險",
+   "code": "",
+   "tags": [
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體一年定期傷害保險": {
+   "id": "twfhc|團體一年定期傷害保險",
+   "company": "twfhc",
+   "name": "團體一年定期傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體微型傷害保險": {
+   "id": "twfhc|團體微型傷害保險",
+   "company": "twfhc",
+   "name": "團體微型傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體一年定期癌症保險附約": {
+   "id": "twfhc|團體一年定期癌症保險附約",
+   "company": "twfhc",
+   "name": "團體一年定期癌症保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體一年定期傷害醫療給付附約": {
+   "id": "twfhc|團體一年定期傷害醫療給付附約",
+   "company": "twfhc",
+   "name": "團體一年定期傷害醫療給付附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體一年期住院醫療健康保險附約": {
+   "id": "twfhc|團體一年期住院醫療健康保險附約",
+   "company": "twfhc",
+   "name": "團體一年期住院醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體一年定期住院醫療日額給付保險附約": {
+   "id": "twfhc|團體一年定期住院醫療日額給付保險附約",
+   "company": "twfhc",
+   "name": "團體一年定期住院醫療日額給付保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|新團體一年定期防癌健康保險附約": {
+   "id": "twfhc|新團體一年定期防癌健康保險附約",
+   "company": "twfhc",
+   "name": "新團體一年定期防癌健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體一年定期重大燒燙傷給付附加條款": {
+   "id": "twfhc|團體一年定期重大燒燙傷給付附加條款",
+   "company": "twfhc",
+   "name": "團體一年定期重大燒燙傷給付附加條款",
+   "code": "",
+   "tags": [
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體骨折未住院傷害保險附加條款": {
+   "id": "twfhc|團體骨折未住院傷害保險附加條款",
+   "company": "twfhc",
+   "name": "團體骨折未住院傷害保險附加條款",
+   "code": "",
+   "tags": [
+    "住院",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體急診健康保險附加條款": {
+   "id": "twfhc|團體急診健康保險附加條款",
+   "company": "twfhc",
+   "name": "團體急診健康保險附加條款",
+   "code": "",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體住院前後門診健康保險附加條款": {
+   "id": "twfhc|團體住院前後門診健康保險附加條款",
+   "company": "twfhc",
+   "name": "團體住院前後門診健康保險附加條款",
+   "code": "",
+   "tags": [
+    "住院",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體加護病房健康保險附加條款": {
+   "id": "twfhc|團體加護病房健康保險附加條款",
+   "company": "twfhc",
+   "name": "團體加護病房健康保險附加條款",
+   "code": "",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體燒燙傷病房傷害保險附加條款": {
+   "id": "twfhc|團體燒燙傷病房傷害保險附加條款",
+   "company": "twfhc",
+   "name": "團體燒燙傷病房傷害保險附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "twfhc|團體門診手術健康保險附加條款": {
+   "id": "twfhc|團體門診手術健康保險附加條款",
+   "company": "twfhc",
+   "name": "團體門診手術健康保險附加條款",
+   "code": "",
+   "tags": [
+    "手術",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
   }
  },
  "companies": {
@@ -20917,6 +28970,18 @@
   "post": {
    "updated": "2026-12-06",
    "count": 17
+  },
+  "taiwanlife": {
+   "updated": "2026-12-06",
+   "count": 402
+  },
+  "yuanta": {
+   "updated": "2026-12-06",
+   "count": 120
+  },
+  "twfhc": {
+   "updated": "2026-12-06",
+   "count": 75
   }
  }
 }
