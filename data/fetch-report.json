@@ -1,100 +1,50 @@
 {
   "nanshan": {
     "ok": false,
-    "reason": "找不到預定附加費用率連結"
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.nanshanlife.com.tw/nanshanlife/about/public-info",
+        "status": 200,
+        "title": "首頁｜南山人壽",
+        "links": 0,
+        "hubs": []
+      }
+    ]
   },
   "cathay": {
     "ok": false,
-    "reason": "找不到預定附加費用率連結"
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.cathaylife.com.tw/cathaylife/",
+        "status": 200,
+        "title": "國泰人壽保險陪你一起對未知採取行動｜國泰人壽 Cathay Life Insur",
+        "links": 149,
+        "hubs": [
+          "保障型保險商品專區 在新標籤中開啟"
+        ]
+      },
+      {
+        "url": "https://patronc.cathaylife.com.tw/ODAH/poc",
+        "status": 200,
+        "title": "保障藍圖計算器-國泰人壽",
+        "links": 16,
+        "hubs": []
+      }
+    ]
   },
   "fubon": {
     "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "taiwanlife": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "kgi": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "shinkong": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "allianz": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "mli": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "transglobe": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "fglife": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "hontai": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "yuanta": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "taishin": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "aia": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "cardif": {
-    "ok": true,
-    "url": "https://life.cardif.com.tw/documents/418719/461728/VIE_Info_11.pdf/8249d82a-c3c4-4fd3-9a1b-c28492bc90fa?t=1790739110949",
-    "file": "data/raw/cardif.pdf",
-    "status": 200
-  },
-  "chubb": {
-    "ok": true,
-    "url": "https://life.chubb.com/tw-zh/_assets/documents/5.12預定附加費用率.pdf",
-    "file": "data/raw/chubb.pdf",
-    "status": 200
-  },
-  "pcalife": {
-    "ok": true,
-    "url": "https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/public-info/pdd_info5-11.pdf",
-    "file": "data/raw/pcalife.pdf",
-    "status": 200
-  },
-  "twfhc": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "firstlife": {
-    "ok": true,
-    "url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/11293",
-    "file": "data/raw/firstlife.pdf",
-    "status": 200
-  },
-  "tcblife": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
-  },
-  "post": {
-    "ok": true,
-    "url": "https://www.post.gov.tw/post/FileCenter/post_ww2/Insurance_STRU/file_name/5-12%E9%A0%90%E5%AE%9A%E9%99%84%E5%8A%A0%E8%B2%BB%E7%94%A8%E7%8E%87(%E9%87%91%E9%87%87%E4%BA%BA%E7%94%9F)1151125.pdf",
-    "file": "data/raw/post.pdf",
-    "status": 200
-  },
-  "prudential": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結"
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.fubon.com/life/",
+        "status": 200,
+        "title": "正向力量 豐富生命 - 富邦金控 | 富邦人壽",
+        "links": 106,
+        "hubs": []
+      }
+    ]
   }
 }
