@@ -18140,6 +18140,3034 @@
    "firstSeen": "2026-12-06",
    "isBaseline": true,
    "stoppedAt": null
+  },
+  "nanshan|AUALE": {
+   "id": "nanshan|AUALE",
+   "company": "nanshan",
+   "name": "南山人壽年年發美元利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "AUALE",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BYUPL20": {
+   "id": "nanshan|BYUPL20",
+   "company": "nanshan",
+   "name": "南山人壽吉事保美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "BYUPL20",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|U1P10EV": {
+   "id": "nanshan|U1P10EV",
+   "company": "nanshan",
+   "name": "南山人壽御利臻鑫美元養老保險(定期給付型)(含高保額保件)",
+   "code": "U1P10EV",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPLEB8": {
+   "id": "nanshan|BPLEB8",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保單融資批註條款(B8)",
+   "code": "BPLEB8",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB15": {
+   "id": "nanshan|BPFEB15",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B15)",
+   "code": "BPFEB15",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB11": {
+   "id": "nanshan|BPFEB11",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B11)",
+   "code": "BPFEB11",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPLEB7": {
+   "id": "nanshan|BPLEB7",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保單融資批註條款(B7)",
+   "code": "BPLEB7",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB14": {
+   "id": "nanshan|BPFEB14",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B14)",
+   "code": "BPFEB14",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB13": {
+   "id": "nanshan|BPFEB13",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B13)",
+   "code": "BPFEB13",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NCIC": {
+   "id": "nanshan|NCIC",
+   "company": "nanshan",
+   "name": "南山人壽安心溢百重大傷病終身保險(含集體投保彙繳保件)",
+   "code": "NCIC",
+   "tags": [
+    "重大傷病",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|SUPA": {
+   "id": "nanshan|SUPA",
+   "company": "nanshan",
+   "name": "南山人壽長享平安終身傷害保險(含集體投保彙繳保件)",
+   "code": "SUPA",
+   "tags": [
+    "傷害",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BYUPL19": {
+   "id": "nanshan|BYUPL19",
+   "company": "nanshan",
+   "name": "南山人壽御守護美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "BYUPL19",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB8": {
+   "id": "nanshan|BPFEB8",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B8)",
+   "code": "BPFEB8",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1HHI": {
+   "id": "nanshan|1HHI",
+   "company": "nanshan",
+   "name": "南山人壽好安定住院暨在宅急症照護一年期健康保險",
+   "code": "1HHI",
+   "tags": [
+    "住院",
+    "長照",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPLEB6": {
+   "id": "nanshan|BPLEB6",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保單融資批註條款(B6)",
+   "code": "BPLEB6",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB9": {
+   "id": "nanshan|BPFEB9",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B9)",
+   "code": "BPFEB9",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB10": {
+   "id": "nanshan|BPFEB10",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B10)",
+   "code": "BPFEB10",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|STL8": {
+   "id": "nanshan|STL8",
+   "company": "nanshan",
+   "name": "南山人壽增多鑽利率變動型終身保險(定期給付型)(含高保額保件)",
+   "code": "STL8",
+   "tags": [
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|2UI12E": {
+   "id": "nanshan|2UI12E",
+   "company": "nanshan",
+   "name": "南山人壽美利聚鑫美元利率變動型養老保險(定期給付型)",
+   "code": "2UI12E",
+   "tags": [
+    "利變",
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|ARUE3": {
+   "id": "nanshan|ARUE3",
+   "company": "nanshan",
+   "name": "南山人壽樂享百歲美元利率變動型還本終身保險(定期給付型)",
+   "code": "ARUE3",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HRLTC3": {
+   "id": "nanshan|HRLTC3",
+   "company": "nanshan",
+   "name": "南山人壽相守溢百長期照顧終身保險(含集體投保彙繳保件)",
+   "code": "HRLTC3",
+   "tags": [
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|U1P10E3": {
+   "id": "nanshan|U1P10E3",
+   "company": "nanshan",
+   "name": "南山人壽美好十光美元養老保險(定期給付型)(含高保額保件)",
+   "code": "U1P10E3",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPLEB5": {
+   "id": "nanshan|BPLEB5",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保單融資批註條款(B5)",
+   "code": "BPLEB5",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB7": {
+   "id": "nanshan|BPFEB7",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B7)",
+   "code": "BPFEB7",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB6": {
+   "id": "nanshan|BPFEB6",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B6)",
+   "code": "BPFEB6",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPLEB4": {
+   "id": "nanshan|BPLEB4",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保單融資批註條款(B4)",
+   "code": "BPLEB4",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB5": {
+   "id": "nanshan|BPFEB5",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B5)",
+   "code": "BPFEB5",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|UXP12E": {
+   "id": "nanshan|UXP12E",
+   "company": "nanshan",
+   "name": "南山人壽美利臻鑫美元養老保險(定期給付型)(含高保額保件)",
+   "code": "UXP12E",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1HSCO4C": {
+   "id": "nanshan|1HSCO4C",
+   "company": "nanshan",
+   "name": "南山人壽實現幸福部分負擔住院醫療健康保險附約更約權批註條款",
+   "code": "1HSCO4C",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|MMC2": {
+   "id": "nanshan|MMC2",
+   "company": "nanshan",
+   "name": "南山人壽媽咪寶2定期保險",
+   "code": "MMC2",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|U2P25E": {
+   "id": "nanshan|U2P25E",
+   "company": "nanshan",
+   "name": "南山人壽美利Pay美元還本養老保險(定期給付型)",
+   "code": "U2P25E",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|WEHS": {
+   "id": "nanshan|WEHS",
+   "company": "nanshan",
+   "name": "南山人壽實健溢百住院醫療終身保險(含集體投保彙繳保件)",
+   "code": "WEHS",
+   "tags": [
+    "住院",
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BRUE": {
+   "id": "nanshan|BRUE",
+   "company": "nanshan",
+   "name": "南山人壽美添樂退美元利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "BRUE",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BYUPL18": {
+   "id": "nanshan|BYUPL18",
+   "company": "nanshan",
+   "name": "南山人壽吉享保美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "BYUPL18",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|2BTE6": {
+   "id": "nanshan|2BTE6",
+   "company": "nanshan",
+   "name": "南山人壽優利成雙利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "2BTE6",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPLEB3": {
+   "id": "nanshan|BPLEB3",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保單融資批註條款(B3)",
+   "code": "BPLEB3",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BPFEB4": {
+   "id": "nanshan|BPFEB4",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B4)",
+   "code": "BPFEB4",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BYUPL15": {
+   "id": "nanshan|BYUPL15",
+   "company": "nanshan",
+   "name": "南山人壽御利臻藏美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "BYUPL15",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|MCVPO": {
+   "id": "nanshan|MCVPO",
+   "company": "nanshan",
+   "name": "南山人壽月給付型生存還本保險金暨增值回饋分享金選項批註條款",
+   "code": "MCVPO",
+   "tags": [
+    "養老",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|DMA": {
+   "id": "nanshan|DMA",
+   "company": "nanshan",
+   "name": "南山人壽幸福憶百健康終身保險(含集體投保彙繳保件)",
+   "code": "DMA",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BYUPL17": {
+   "id": "nanshan|BYUPL17",
+   "company": "nanshan",
+   "name": "南山人壽滿福保美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "BYUPL17",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|STL7": {
+   "id": "nanshan|STL7",
+   "company": "nanshan",
+   "name": "南山人壽金利HIGH利率變動型終身保險(定期給付型)(含高保額保件)",
+   "code": "STL7",
+   "tags": [
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|AYUPL3": {
+   "id": "nanshan|AYUPL3",
+   "company": "nanshan",
+   "name": "南山人壽美利保倍3美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "AYUPL3",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BUPL5H": {
+   "id": "nanshan|BUPL5H",
+   "company": "nanshan",
+   "name": "南山人壽好享保美元利率變動型終身保險(定期給付型)(含高保額保件)",
+   "code": "BUPL5H",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|E3C": {
+   "id": "nanshan|E3C",
+   "company": "nanshan",
+   "name": "南山人壽網路投保iLike3C特定手術健康保險附約",
+   "code": "E3C",
+   "tags": [
+    "手術",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|3ATE": {
+   "id": "nanshan|3ATE",
+   "company": "nanshan",
+   "name": "南山人壽金佳多利利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "3ATE",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|2BTE5": {
+   "id": "nanshan|2BTE5",
+   "company": "nanshan",
+   "name": "南山人壽御享樂活利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "2BTE5",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|STTL8": {
+   "id": "nanshan|STTL8",
+   "company": "nanshan",
+   "name": "南山人壽增鑫鑽利率變動型終身保險(定期給付型)",
+   "code": "STTL8",
+   "tags": [
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|SULV": {
+   "id": "nanshan|SULV",
+   "company": "nanshan",
+   "name": "南山人壽御利臻鑽美元利率變動型終身壽險(定期給付型)",
+   "code": "SULV",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HC": {
+   "id": "nanshan|HC",
+   "company": "nanshan",
+   "name": "南山人壽心滿溢足癌症健康保險",
+   "code": "HC",
+   "tags": [
+    "癌症"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|U1P10E2": {
+   "id": "nanshan|U1P10E2",
+   "company": "nanshan",
+   "name": "南山人壽美利Fun鑫美元養老保險(定期給付型)(含高保額保件)",
+   "code": "U1P10E2",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|2BUE7": {
+   "id": "nanshan|2BUE7",
+   "company": "nanshan",
+   "name": "南山人壽美年佳利美元利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "2BUE7",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|LTC4C": {
+   "id": "nanshan|LTC4C",
+   "company": "nanshan",
+   "name": "南山人壽長期照顧分期(長期看護)保險金連續給付達四期後申領文件調整批註條款",
+   "code": "LTC4C",
+   "tags": [
+    "長照",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BTPL2": {
+   "id": "nanshan|BTPL2",
+   "company": "nanshan",
+   "name": "南山人壽享多保利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "BTPL2",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BTPL3": {
+   "id": "nanshan|BTPL3",
+   "company": "nanshan",
+   "name": "南山人壽玉璽傳富利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "BTPL3",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BUL6": {
+   "id": "nanshan|BUL6",
+   "company": "nanshan",
+   "name": "南山人壽美滿雙鑽美元利率變動型增額終身壽險(定期給付型)(含高保額保件)",
+   "code": "BUL6",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|ARTE": {
+   "id": "nanshan|ARTE",
+   "company": "nanshan",
+   "name": "南山人壽大樂選利率變動型還本保險(定期給付型)(含高保額保件)",
+   "code": "ARTE",
+   "tags": [
+    "利變",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|ALHUPL": {
+   "id": "nanshan|ALHUPL",
+   "company": "nanshan",
+   "name": "南山人壽美憶南旺美元利率變動型終身保險(定期給付型)(含高保額保件)",
+   "code": "ALHUPL",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|2BTE3": {
+   "id": "nanshan|2BTE3",
+   "company": "nanshan",
+   "name": "南山人壽合利發利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "2BTE3",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NATE": {
+   "id": "nanshan|NATE",
+   "company": "nanshan",
+   "name": "南山人壽多利多鑫利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "NATE",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NAUE": {
+   "id": "nanshan|NAUE",
+   "company": "nanshan",
+   "name": "南山人壽美利多鑫美元利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "NAUE",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|TSIR3": {
+   "id": "nanshan|TSIR3",
+   "company": "nanshan",
+   "name": "南山人壽真獻情3手術醫療定期健康保險附約",
+   "code": "TSIR3",
+   "tags": [
+    "手術",
+    "醫療",
+    "定期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HLD": {
+   "id": "nanshan|HLD",
+   "company": "nanshan",
+   "name": "南山人壽心心相惜生活習慣健康保險(含集體投保彙繳保件)",
+   "code": "HLD",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|AYWUPL": {
+   "id": "nanshan|AYWUPL",
+   "company": "nanshan",
+   "name": "南山人壽美利享福美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "AYWUPL",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|AYWTPL": {
+   "id": "nanshan|AYWTPL",
+   "company": "nanshan",
+   "name": "南山人壽佳倍享福利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "AYWTPL",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|U1P11E2": {
+   "id": "nanshan|U1P11E2",
+   "company": "nanshan",
+   "name": "南山人壽美滿優利美元養老保險(定期給付型)(含高保額保件)",
+   "code": "U1P11E2",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|AAT": {
+   "id": "nanshan|AAT",
+   "company": "nanshan",
+   "name": "南山人壽享HIGH玩海外醫療專機運送附加條款(實物給付型保險商品)",
+   "code": "AAT",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|PILTC": {
+   "id": "nanshan|PILTC",
+   "company": "nanshan",
+   "name": "南山人壽增心陪伴長期照顧保險(一次給付)",
+   "code": "PILTC",
+   "tags": [
+    "長照"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|AOTA": {
+   "id": "nanshan|AOTA",
+   "company": "nanshan",
+   "name": "南山人壽安心HIGH玩海外旅行平安保險",
+   "code": "AOTA",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|AKMS": {
+   "id": "nanshan|AKMS",
+   "company": "nanshan",
+   "name": "南山人壽陪童HIGH玩海外特定醫療旅行平安保險",
+   "code": "AKMS",
+   "tags": [
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|TED35": {
+   "id": "nanshan|TED35",
+   "company": "nanshan",
+   "name": "南山人壽精彩雙保精選傷病定期保險(含集體投保彙繳保件)",
+   "code": "TED35",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BYUPL8": {
+   "id": "nanshan|BYUPL8",
+   "company": "nanshan",
+   "name": "南山人壽添保倍美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "BYUPL8",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|2AUE5": {
+   "id": "nanshan|2AUE5",
+   "company": "nanshan",
+   "name": "南山人壽美利福滿美元利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "2AUE5",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|SHI": {
+   "id": "nanshan|SHI",
+   "company": "nanshan",
+   "name": "南山人壽長青安溢醫療定期健康保險(含集體投保彙繳保件)",
+   "code": "SHI",
+   "tags": [
+    "醫療",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BYUPL7": {
+   "id": "nanshan|BYUPL7",
+   "company": "nanshan",
+   "name": "南山人壽豐盈保倍美元利率變動型終身壽險(定期給付型)",
+   "code": "BYUPL7",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|AUISA2": {
+   "id": "nanshan|AUISA2",
+   "company": "nanshan",
+   "name": "南山人壽鑫富美利2美元利率變動型年金保險(甲型)",
+   "code": "AUISA2",
+   "tags": [
+    "年金",
+    "利變",
+    "外幣"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|MPL3": {
+   "id": "nanshan|MPL3",
+   "company": "nanshan",
+   "name": "南山人壽新福愛小額終身壽險",
+   "code": "MPL3",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|ELTC": {
+   "id": "nanshan|ELTC",
+   "company": "nanshan",
+   "name": "南山人壽網路投保iLike相守長期照顧健康保險",
+   "code": "ELTC",
+   "tags": [
+    "長照"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BYUPL6": {
+   "id": "nanshan|BYUPL6",
+   "company": "nanshan",
+   "name": "南山人壽豐盈滿山美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "BYUPL6",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|6BFTE2": {
+   "id": "nanshan|6BFTE2",
+   "company": "nanshan",
+   "name": "南山人壽佳利年年還本終身保險(定期給付型)(含高保額保件)",
+   "code": "6BFTE2",
+   "tags": [
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|UTISA": {
+   "id": "nanshan|UTISA",
+   "company": "nanshan",
+   "name": "南山人壽美滿龍益美元利率變動型年金保險(甲型)",
+   "code": "UTISA",
+   "tags": [
+    "年金",
+    "利變",
+    "外幣"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BYAR2": {
+   "id": "nanshan|BYAR2",
+   "company": "nanshan",
+   "name": "南山人壽珍安康2意外傷害保險附約",
+   "code": "BYAR2",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|2TRSD": {
+   "id": "nanshan|2TRSD",
+   "company": "nanshan",
+   "name": "南山人壽增享心安保險",
+   "code": "2TRSD",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|U1P10E": {
+   "id": "nanshan|U1P10E",
+   "company": "nanshan",
+   "name": "南山人壽美好吉利美元養老保險(定期給付型)(含高保額保件)",
+   "code": "U1P10E",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|2BTE2": {
+   "id": "nanshan|2BTE2",
+   "company": "nanshan",
+   "name": "南山人壽年年滿利利率變動型還本終身保險(定期給付型)(含高保額保件)",
+   "code": "2BTE2",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BMTL2": {
+   "id": "nanshan|BMTL2",
+   "company": "nanshan",
+   "name": "南山人壽全家幸福定期壽險",
+   "code": "BMTL2",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|DCTEA3": {
+   "id": "nanshan|DCTEA3",
+   "company": "nanshan",
+   "name": "南山人壽債權債務範圍內受益人指定及其處分權批註條款(A3)",
+   "code": "DCTEA3",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|DCTEB3": {
+   "id": "nanshan|DCTEB3",
+   "company": "nanshan",
+   "name": "南山人壽債權債務範圍內受益人指定批註條款(B3)",
+   "code": "DCTEB3",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|6AFTE3": {
+   "id": "nanshan|6AFTE3",
+   "company": "nanshan",
+   "name": "南山人壽威利年年3還本終身保險(定期給付型)(含高保額保件)",
+   "code": "6AFTE3",
+   "tags": [
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|STL6": {
+   "id": "nanshan|STL6",
+   "company": "nanshan",
+   "name": "南山人壽享添鑽利率變動型終身保險(定期給付型)(含高保額保件)",
+   "code": "STL6",
+   "tags": [
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|SYUL": {
+   "id": "nanshan|SYUL",
+   "company": "nanshan",
+   "name": "南山人壽威美鑽美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "SYUL",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BYUPL5": {
+   "id": "nanshan|BYUPL5",
+   "company": "nanshan",
+   "name": "南山人壽吉保倍美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "BYUPL5",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1CPT": {
+   "id": "nanshan|1CPT",
+   "company": "nanshan",
+   "name": "南山人壽癌症特定粒子精準放射治療附加條款",
+   "code": "1CPT",
+   "tags": [
+    "癌症",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1NHI": {
+   "id": "nanshan|1NHI",
+   "company": "nanshan",
+   "name": "南山人壽新日溢幸福住院日額健康保險",
+   "code": "1NHI",
+   "tags": [
+    "住院"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|EHI": {
+   "id": "nanshan|EHI",
+   "company": "nanshan",
+   "name": "南山人壽網路投保iLike依靠住院日額健康保險",
+   "code": "EHI",
+   "tags": [
+    "住院"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|UD": {
+   "id": "nanshan|UD",
+   "company": "nanshan",
+   "name": "南山人壽精美好美元精選傷病定期保險(含集體投保彙繳保件)",
+   "code": "UD",
+   "tags": [
+    "外幣",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BTPL": {
+   "id": "nanshan|BTPL",
+   "company": "nanshan",
+   "name": "南山人壽佳多保利率變動型終身保險(定期給付型)(含高保額保件)",
+   "code": "BTPL",
+   "tags": [
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|SPA": {
+   "id": "nanshan|SPA",
+   "company": "nanshan",
+   "name": "南山人壽青春動起來保險",
+   "code": "SPA",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|AYUPL": {
+   "id": "nanshan|AYUPL",
+   "company": "nanshan",
+   "name": "南山人壽美利保倍美元利率變動型終身壽險(定期給付型)(含高保額保件)",
+   "code": "AYUPL",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|ECPA1": {
+   "id": "nanshan|ECPA1",
+   "company": "nanshan",
+   "name": "南山人壽網路投保iLike相挺傷害保險",
+   "code": "ECPA1",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HWPA2": {
+   "id": "nanshan|HWPA2",
+   "company": "nanshan",
+   "name": "南山人壽溢帆風順2保險",
+   "code": "HWPA2",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|SC": {
+   "id": "nanshan|SC",
+   "company": "nanshan",
+   "name": "南山人壽長青滿溢癌症定期健康保險(含集體投保彙繳保件)",
+   "code": "SC",
+   "tags": [
+    "癌症",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1TED": {
+   "id": "nanshan|1TED",
+   "company": "nanshan",
+   "name": "南山人壽遇見幸福精選傷病保險附約",
+   "code": "1TED",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|ECISA3RP": {
+   "id": "nanshan|ECISA3RP",
+   "company": "nanshan",
+   "name": "南山人壽iLike享富利率變動型年金保險(甲型)",
+   "code": "ECISA3RP",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|TKI": {
+   "id": "nanshan|TKI",
+   "company": "nanshan",
+   "name": "南山人壽溢起堅齒定期保險",
+   "code": "TKI",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|SDLR2": {
+   "id": "nanshan|SDLR2",
+   "company": "nanshan",
+   "name": "南山人壽樂享健康2健康保險附約(含集體投保彙繳保件)",
+   "code": "SDLR2",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|2BTL": {
+   "id": "nanshan|2BTL",
+   "company": "nanshan",
+   "name": "南山人壽添多利利率變動型增額終身保險(定期給付型)(含高保額保件)",
+   "code": "2BTL",
+   "tags": [
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NUPL5": {
+   "id": "nanshan|NUPL5",
+   "company": "nanshan",
+   "name": "南山人壽美滿康順5美元終身壽險(定期給付型)(含高保額保件)",
+   "code": "NUPL5",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|ZDDR2": {
+   "id": "nanshan|ZDDR2",
+   "company": "nanshan",
+   "name": "南山人壽至尊康祥重大疾病健康保險附約",
+   "code": "ZDDR2",
+   "tags": [
+    "重大疾病",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HYPHI": {
+   "id": "nanshan|HYPHI",
+   "company": "nanshan",
+   "name": "南山人壽保滿溢醫療終身保險",
+   "code": "HYPHI",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|TPHI5": {
+   "id": "nanshan|TPHI5",
+   "company": "nanshan",
+   "name": "南山人壽樂活洋溢醫療終身保險",
+   "code": "TPHI5",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HDD": {
+   "id": "nanshan|HDD",
+   "company": "nanshan",
+   "name": "南山人壽活力洋溢3重大疾病保險(含集體投保彙繳保件)",
+   "code": "HDD",
+   "tags": [
+    "重大疾病"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HPHI2": {
+   "id": "nanshan|HPHI2",
+   "company": "nanshan",
+   "name": "南山人壽溢心守護2醫療保險(含集體投保彙繳保件)",
+   "code": "HPHI2",
+   "tags": [
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HCAB2": {
+   "id": "nanshan|HCAB2",
+   "company": "nanshan",
+   "name": "南山人壽滿溢久久2癌症醫療健康保險(含集體投保彙繳保件)",
+   "code": "HCAB2",
+   "tags": [
+    "癌症",
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HCAR2": {
+   "id": "nanshan|HCAR2",
+   "company": "nanshan",
+   "name": "南山人壽滿溢久久2癌症醫療健康保險附約(含集體投保彙繳保件)",
+   "code": "HCAR2",
+   "tags": [
+    "癌症",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽溢同安心2手術醫療保險(含集體投保彙繳保件)": {
+   "id": "nanshan|南山人壽溢同安心2手術醫療保險(含集體投保彙繳保件)",
+   "company": "nanshan",
+   "name": "南山人壽溢同安心2手術醫療保險(含集體投保彙繳保件)",
+   "code": "",
+   "tags": [
+    "手術",
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|FRMTL": {
+   "id": "nanshan|FRMTL",
+   "company": "nanshan",
+   "name": "南山人壽Full樂一年期微型定期壽險",
+   "code": "FRMTL",
+   "tags": [
+    "壽險",
+    "微型",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|FRMPA": {
+   "id": "nanshan|FRMPA",
+   "company": "nanshan",
+   "name": "南山人壽Full樂微型傷害保險",
+   "code": "FRMPA",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|FRMMR": {
+   "id": "nanshan|FRMMR",
+   "company": "nanshan",
+   "name": "南山人壽Full樂微型傷害醫療保險附約",
+   "code": "FRMMR",
+   "tags": [
+    "醫療",
+    "傷害",
+    "微型",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HPCHI2": {
+   "id": "nanshan|HPCHI2",
+   "company": "nanshan",
+   "name": "南山人壽全心溢靠2醫療保險(含集體投保彙繳保件)",
+   "code": "HPCHI2",
+   "tags": [
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NESTA": {
+   "id": "nanshan|NESTA",
+   "company": "nanshan",
+   "name": "南山人壽網路投保安心旅行平安保險",
+   "code": "NESTA",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NESMR": {
+   "id": "nanshan|NESMR",
+   "company": "nanshan",
+   "name": "南山人壽網路投保安心傷害醫療費用給付附加條款",
+   "code": "NESMR",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NESOHS": {
+   "id": "nanshan|NESOHS",
+   "company": "nanshan",
+   "name": "南山人壽網路投保安心海外突發疾病醫療健康保險附加條款",
+   "code": "NESOHS",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NSOHS": {
+   "id": "nanshan|NSOHS",
+   "company": "nanshan",
+   "name": "南山人壽新安心旅行海外突發疾病醫療健康保險附加條款",
+   "code": "NSOHS",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1RAS": {
+   "id": "nanshan|1RAS",
+   "company": "nanshan",
+   "name": "南山人壽癌症特定機械手臂微創切除手術醫療附加條款",
+   "code": "1RAS",
+   "tags": [
+    "癌症",
+    "手術",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|PISA3": {
+   "id": "nanshan|PISA3",
+   "company": "nanshan",
+   "name": "南山人壽厚利旺3利率變動型年金保險(甲型)",
+   "code": "PISA3",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|FLTC": {
+   "id": "nanshan|FLTC",
+   "company": "nanshan",
+   "name": "南山人壽輕鬆陪伴長期照顧健康保險",
+   "code": "FLTC",
+   "tags": [
+    "長照"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HPLTC": {
+   "id": "nanshan|HPLTC",
+   "company": "nanshan",
+   "name": "南山人壽溢路相挺長期照顧終身保險(含集體投保彙繳保件)",
+   "code": "HPLTC",
+   "tags": [
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|20HTBC": {
+   "id": "nanshan|20HTBC",
+   "company": "nanshan",
+   "name": "南山人壽情溢相挺癌症定期健康保險(含集體投保彙繳保件)",
+   "code": "20HTBC",
+   "tags": [
+    "癌症",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|TED": {
+   "id": "nanshan|TED",
+   "company": "nanshan",
+   "name": "南山人壽精選傷病定期保險(2)(含集體投保彙繳保件)",
+   "code": "TED",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|SBB": {
+   "id": "nanshan|SBB",
+   "company": "nanshan",
+   "name": "南山人壽意外骨折及特定手術傷害醫療保險",
+   "code": "SBB",
+   "tags": [
+    "手術",
+    "醫療",
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽日溢美滿住院日額終身保險(含集體投保彙繳保件)": {
+   "id": "nanshan|南山人壽日溢美滿住院日額終身保險(含集體投保彙繳保件)",
+   "company": "nanshan",
+   "name": "南山人壽日溢美滿住院日額終身保險(含集體投保彙繳保件)",
+   "code": "",
+   "tags": [
+    "住院",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|PAMR": {
+   "id": "nanshan|PAMR",
+   "company": "nanshan",
+   "name": "南山人壽成意實足意外傷害醫療保險附約",
+   "code": "PAMR",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|KMR": {
+   "id": "nanshan|KMR",
+   "company": "nanshan",
+   "name": "南山人壽陪童旅行傷害醫療保險",
+   "code": "KMR",
+   "tags": [
+    "醫療",
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|SBBR": {
+   "id": "nanshan|SBBR",
+   "company": "nanshan",
+   "name": "南山人壽意外骨折及特定手術傷害醫療保險附約",
+   "code": "SBBR",
+   "tags": [
+    "手術",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|BBMR": {
+   "id": "nanshan|BBMR",
+   "company": "nanshan",
+   "name": "南山人壽意外骨折暨傷害醫療保險附約",
+   "code": "BBMR",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|KPAR": {
+   "id": "nanshan|KPAR",
+   "company": "nanshan",
+   "name": "南山人壽陪童長大意外傷害保險附約",
+   "code": "KPAR",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|STA": {
+   "id": "nanshan|STA",
+   "company": "nanshan",
+   "name": "南山人壽安心旅行平安保險",
+   "code": "STA",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|SMR": {
+   "id": "nanshan|SMR",
+   "company": "nanshan",
+   "name": "南山人壽安心傷害醫療費用給付附加條款",
+   "code": "SMR",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|YPAR": {
+   "id": "nanshan|YPAR",
+   "company": "nanshan",
+   "name": "南山人壽成心相守意外傷害保險附約",
+   "code": "YPAR",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|KPA": {
+   "id": "nanshan|KPA",
+   "company": "nanshan",
+   "name": "南山人壽童心守護傷害保險(僅有意外身故或喪葬費用保險金)",
+   "code": "KPA",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|E1DH": {
+   "id": "nanshan|E1DH",
+   "company": "nanshan",
+   "name": "南山人壽穩助糖醫療保險",
+   "code": "E1DH",
+   "tags": [
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1STT": {
+   "id": "nanshan|1STT",
+   "company": "nanshan",
+   "name": "南山人壽重度癌症標靶治療附加條款",
+   "code": "1STT",
+   "tags": [
+    "癌症",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1CGT": {
+   "id": "nanshan|1CGT",
+   "company": "nanshan",
+   "name": "南山人壽精準醫療癌後基因檢測附加條款",
+   "code": "1CGT",
+   "tags": [
+    "癌症",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1HIR": {
+   "id": "nanshan|1HIR",
+   "company": "nanshan",
+   "name": "南山人壽日臻幸福住院日額健康保險附約",
+   "code": "1HIR",
+   "tags": [
+    "住院",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1HSD": {
+   "id": "nanshan|1HSD",
+   "company": "nanshan",
+   "name": "南山人壽超實踐幸福自負額住院醫療健康保險附約",
+   "code": "1HSD",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1HS": {
+   "id": "nanshan|1HS",
+   "company": "nanshan",
+   "name": "南山人壽實踐幸福住院醫療健康保險附約",
+   "code": "1HS",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NTR2": {
+   "id": "nanshan|NTR2",
+   "company": "nanshan",
+   "name": "南山人壽新定期壽險附約",
+   "code": "NTR2",
+   "tags": [
+    "壽險",
+    "定期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NTL2": {
+   "id": "nanshan|NTL2",
+   "company": "nanshan",
+   "name": "南山人壽新定期壽險",
+   "code": "NTL2",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|FRTL": {
+   "id": "nanshan|FRTL",
+   "company": "nanshan",
+   "name": "南山人壽Full樂安心定期壽險",
+   "code": "FRTL",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|FRMPL": {
+   "id": "nanshan|FRMPL",
+   "company": "nanshan",
+   "name": "南山人壽Full樂滿愛小額終身壽險",
+   "code": "FRMPL",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|FRTDD": {
+   "id": "nanshan|FRTDD",
+   "company": "nanshan",
+   "name": "南山人壽Full樂無憂重大疾病定期健康保險(甲型)",
+   "code": "FRTDD",
+   "tags": [
+    "重大疾病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|FRPAR": {
+   "id": "nanshan|FRPAR",
+   "company": "nanshan",
+   "name": "南山人壽Full樂平安小額傷害保險附約",
+   "code": "FRPAR",
+   "tags": [
+    "傷害",
+    "小額終老",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|FR1DD": {
+   "id": "nanshan|FR1DD",
+   "company": "nanshan",
+   "name": "南山人壽Full樂無憂一年期重大疾病健康保險(甲型)",
+   "code": "FR1DD",
+   "tags": [
+    "重大疾病",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|2URSD2": {
+   "id": "nanshan|2URSD2",
+   "company": "nanshan",
+   "name": "南山人壽增美康祥美元終身保險",
+   "code": "2URSD2",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HLTC": {
+   "id": "nanshan|HLTC",
+   "company": "nanshan",
+   "name": "南山人壽溢路守護長期照顧終身健康保險(含集體投保彙繳保件)",
+   "code": "HLTC",
+   "tags": [
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|20HTSC": {
+   "id": "nanshan|20HTSC",
+   "company": "nanshan",
+   "name": "南山人壽美力相守癌症定期健康保險(含集體投保彙繳保件)",
+   "code": "20HTSC",
+   "tags": [
+    "癌症",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|HTLTC": {
+   "id": "nanshan|HTLTC",
+   "company": "nanshan",
+   "name": "南山人壽溢路陪伴長期照顧健康保險(含集體投保彙繳保件)",
+   "code": "HTLTC",
+   "tags": [
+    "長照"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|PHCB": {
+   "id": "nanshan|PHCB",
+   "company": "nanshan",
+   "name": "南山人壽防疫保健現金回饋附加條款",
+   "code": "PHCB",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1SCT": {
+   "id": "nanshan|1SCT",
+   "company": "nanshan",
+   "name": "南山人壽實體癌第四期自體免疫細胞治療附加條款",
+   "code": "1SCT",
+   "tags": [
+    "癌症",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1HSCO": {
+   "id": "nanshan|1HSCO",
+   "company": "nanshan",
+   "name": "南山人壽實現幸福部分負擔住院醫療健康保險附約",
+   "code": "1HSCO",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1LTC": {
+   "id": "nanshan|1LTC",
+   "company": "nanshan",
+   "name": "南山人壽照亮幸福長期照顧保險",
+   "code": "1LTC",
+   "tags": [
+    "長照"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|1SIR": {
+   "id": "nanshan|1SIR",
+   "company": "nanshan",
+   "name": "南山人壽手握幸福手術醫療健康保險附約",
+   "code": "1SIR",
+   "tags": [
+    "手術",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|6ATL": {
+   "id": "nanshan|6ATL",
+   "company": "nanshan",
+   "name": "南山人壽珍利發利率變動型增額終身保險(定期給付型)(含高保額保件)",
+   "code": "6ATL",
+   "tags": [
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽憶起幸福終身保險(含集體投保彙繳保件)": {
+   "id": "nanshan|南山人壽憶起幸福終身保險(含集體投保彙繳保件)",
+   "company": "nanshan",
+   "name": "南山人壽憶起幸福終身保險(含集體投保彙繳保件)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|CDWP": {
+   "id": "nanshan|CDWP",
+   "company": "nanshan",
+   "name": "南山人壽法定傳染病排除等待期間批註條款(適用附表商品)",
+   "code": "CDWP",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽優樂康護短期照顧終身健康保險(含集體投保彙繳保件)": {
+   "id": "nanshan|南山人壽優樂康護短期照顧終身健康保險(含集體投保彙繳保件)",
+   "company": "nanshan",
+   "name": "南山人壽優樂康護短期照顧終身健康保險(含集體投保彙繳保件)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|TDH": {
+   "id": "nanshan|TDH",
+   "company": "nanshan",
+   "name": "南山人壽Hold助糖定期醫療保險",
+   "code": "TDH",
+   "tags": [
+    "醫療",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10TDD": {
+   "id": "nanshan|10TDD",
+   "company": "nanshan",
+   "name": "南山人壽樂健康祥定期健康保險(含集體投保彙繳保件)",
+   "code": "10TDD",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10TLTC": {
+   "id": "nanshan|10TLTC",
+   "company": "nanshan",
+   "name": "南山人壽青年護照長期照顧定期健康保險(含集體投保彙繳保件)",
+   "code": "10TLTC",
+   "tags": [
+    "長照",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|URSDB": {
+   "id": "nanshan|URSDB",
+   "company": "nanshan",
+   "name": "南山人壽美好康祥B型美元終身保險(繳費6年期、20年期)",
+   "code": "URSDB",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|URSDA": {
+   "id": "nanshan|URSDA",
+   "company": "nanshan",
+   "name": "南山人壽美好康祥A型美元終身保險(繳費6年期、20年期)",
+   "code": "URSDA",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|NAI": {
+   "id": "nanshan|NAI",
+   "company": "nanshan",
+   "name": "南山人壽新傷害保險附約",
+   "code": "NAI",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|AP": {
+   "id": "nanshan|AP",
+   "company": "nanshan",
+   "name": "南山人壽利率變動型年金保險年金給付方式附加條款",
+   "code": "AP",
+   "tags": [
+    "年金",
+    "利變",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|UAP": {
+   "id": "nanshan|UAP",
+   "company": "nanshan",
+   "name": "南山人壽美元利率變動型年金保險年金給付方式附加條款",
+   "code": "UAP",
+   "tags": [
+    "年金",
+    "利變",
+    "外幣",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|MSO": {
+   "id": "nanshan|MSO",
+   "company": "nanshan",
+   "name": "南山人壽滿期保險金分期給付(定期給付型)批註條款",
+   "code": "MSO",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|品保險單借款批註條款": {
+   "id": "nanshan|品保險單借款批註條款",
+   "company": "nanshan",
+   "name": "品保險單借款批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|FTSO": {
+   "id": "nanshan|FTSO",
+   "company": "nanshan",
+   "name": "南山人壽保險金分期給付(定期給付型)批註條款",
+   "code": "FTSO",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|TIB": {
+   "id": "nanshan|TIB",
+   "company": "nanshan",
+   "name": "南山人壽生命末期提前給付附加條款",
+   "code": "TIB",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|GIO": {
+   "id": "nanshan|GIO",
+   "company": "nanshan",
+   "name": "南山人壽保險金額增加批註條款",
+   "code": "GIO",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|N1TR": {
+   "id": "nanshan|N1TR",
+   "company": "nanshan",
+   "name": "南山人壽不分紅一年期定期壽險附約",
+   "code": "N1TR",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|WOP": {
+   "id": "nanshan|WOP",
+   "company": "nanshan",
+   "name": "南山人壽愛家保要保人豁免保險費附約",
+   "code": "WOP",
+   "tags": [
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|RC": {
+   "id": "nanshan|RC",
+   "company": "nanshan",
+   "name": "南山人壽附約延續附加條款",
+   "code": "RC",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|MPA2": {
+   "id": "nanshan|MPA2",
+   "company": "nanshan",
+   "name": "南山人壽集體投保型微型傷害保險",
+   "code": "MPA2",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|MPA": {
+   "id": "nanshan|MPA",
+   "company": "nanshan",
+   "name": "南山人壽一年期微型傷害保險",
+   "code": "MPA",
+   "tags": [
+    "傷害",
+    "微型",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽意外傷害醫療日額給付附加條款": {
+   "id": "nanshan|南山人壽意外傷害醫療日額給付附加條款",
+   "company": "nanshan",
+   "name": "南山人壽意外傷害醫療日額給付附加條款",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|WOTA": {
+   "id": "nanshan|WOTA",
+   "company": "nanshan",
+   "name": "南山人壽海外暢遊保險",
+   "code": "WOTA",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|20NNPL": {
+   "id": "nanshan|20NNPL",
+   "company": "nanshan",
+   "name": "南山人壽新康順終身保險",
+   "code": "20NNPL",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|ETA": {
+   "id": "nanshan|ETA",
+   "company": "nanshan",
+   "name": "南山人壽網路投保旅行平安保險",
+   "code": "ETA",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|EMR": {
+   "id": "nanshan|EMR",
+   "company": "nanshan",
+   "name": "南山人壽網路投保傷害醫療費用給付附加條款",
+   "code": "EMR",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽嚴重特殊傳染性肺炎疫苗團體健康保險附約": {
+   "id": "nanshan|南山人壽嚴重特殊傳染性肺炎疫苗團體健康保險附約",
+   "company": "nanshan",
+   "name": "南山人壽嚴重特殊傳染性肺炎疫苗團體健康保險附約",
+   "code": "",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽團體微型定期壽險南山人壽團體微型首次罹患癌症健康保險南山人壽團體微型熱傷害住院關懷健康保險": {
+   "id": "nanshan|南山人壽團體微型定期壽險南山人壽團體微型首次罹患癌症健康保險南山人壽團體微型熱傷害住院關懷健康保險",
+   "company": "nanshan",
+   "name": "南山人壽團體微型定期壽險南山人壽團體微型首次罹患癌症健康保險南山人壽團體微型熱傷害住院關懷健康保險",
+   "code": "",
+   "tags": [
+    "癌症",
+    "住院",
+    "傷害",
+    "壽險",
+    "微型",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽團體保險退休人員批註條款": {
+   "id": "nanshan|南山人壽團體保險退休人員批註條款",
+   "company": "nanshan",
+   "name": "南山人壽團體保險退休人員批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽醫療給付團體健康保險更約權批註條款": {
+   "id": "nanshan|南山人壽醫療給付團體健康保險更約權批註條款",
+   "company": "nanshan",
+   "name": "南山人壽醫療給付團體健康保險更約權批註條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽團體保險成員父母批註條款": {
+   "id": "nanshan|南山人壽團體保險成員父母批註條款",
+   "company": "nanshan",
+   "name": "南山人壽團體保險成員父母批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽團體保險身故保險金或喪葬費用保險金受益人指定及變更批註條款": {
+   "id": "nanshan|南山人壽團體保險身故保險金或喪葬費用保險金受益人指定及變更批註條款",
+   "company": "nanshan",
+   "name": "南山人壽團體保險身故保險金或喪葬費用保險金受益人指定及變更批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10NCIC": {
+   "id": "nanshan|10NCIC",
+   "company": "nanshan",
+   "name": "南山人壽安心溢百重大傷病終身保險",
+   "code": "10NCIC",
+   "tags": [
+    "重大傷病",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10WEHS": {
+   "id": "nanshan|10WEHS",
+   "company": "nanshan",
+   "name": "南山人壽實健溢百住院醫療終身保險",
+   "code": "10WEHS",
+   "tags": [
+    "住院",
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10DMA": {
+   "id": "nanshan|10DMA",
+   "company": "nanshan",
+   "name": "南山人壽幸福憶百健康終身保險",
+   "code": "10DMA",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10TED35": {
+   "id": "nanshan|10TED35",
+   "company": "nanshan",
+   "name": "南山人壽精彩雙保精選傷病定期保險",
+   "code": "10TED35",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽溢同安心2手術醫療保險": {
+   "id": "nanshan|南山人壽溢同安心2手術醫療保險",
+   "company": "nanshan",
+   "name": "南山人壽溢同安心2手術醫療保險",
+   "code": "",
+   "tags": [
+    "手術",
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10HPCHI2": {
+   "id": "nanshan|10HPCHI2",
+   "company": "nanshan",
+   "name": "南山人壽全心溢靠2醫療保險",
+   "code": "10HPCHI2",
+   "tags": [
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10HPLTC": {
+   "id": "nanshan|10HPLTC",
+   "company": "nanshan",
+   "name": "南山人壽溢路相挺長期照顧終身保險",
+   "code": "10HPLTC",
+   "tags": [
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10TED": {
+   "id": "nanshan|10TED",
+   "company": "nanshan",
+   "name": "南山人壽精選傷病定期保險(2)",
+   "code": "10TED",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽日溢美滿住院日額終身保險": {
+   "id": "nanshan|南山人壽日溢美滿住院日額終身保險",
+   "company": "nanshan",
+   "name": "南山人壽日溢美滿住院日額終身保險",
+   "code": "",
+   "tags": [
+    "住院",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10HLTC": {
+   "id": "nanshan|10HLTC",
+   "company": "nanshan",
+   "name": "南山人壽溢路守護長期照顧終身健康保險",
+   "code": "10HLTC",
+   "tags": [
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10HTLTC": {
+   "id": "nanshan|10HTLTC",
+   "company": "nanshan",
+   "name": "南山人壽溢路陪伴長期照顧健康保險",
+   "code": "10HTLTC",
+   "tags": [
+    "長照"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽憶起幸福終身保險": {
+   "id": "nanshan|南山人壽憶起幸福終身保險",
+   "company": "nanshan",
+   "name": "南山人壽憶起幸福終身保險",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽優樂康護短期照顧終身健康保險": {
+   "id": "nanshan|南山人壽優樂康護短期照顧終身健康保險",
+   "company": "nanshan",
+   "name": "南山人壽優樂康護短期照顧終身健康保險",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|10TSDD": {
+   "id": "nanshan|10TSDD",
+   "company": "nanshan",
+   "name": "南山人壽活力洋溢特定重大傷病定期健康保險",
+   "code": "10TSDD",
+   "tags": [
+    "重大傷病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽年年發美元利率變動型還本終身保險(定期給付型)": {
+   "id": "nanshan|南山人壽年年發美元利率變動型還本終身保險(定期給付型)",
+   "company": "nanshan",
+   "name": "南山人壽年年發美元利率變動型還本終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|U1P10E4": {
+   "id": "nanshan|U1P10E4",
+   "company": "nanshan",
+   "name": "南山人壽美利拾光美元養老保險(定期給付型)",
+   "code": "U1P10E4",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽御利臻藏美元利率變動型終身壽險(定期給付型)": {
+   "id": "nanshan|南山人壽御利臻藏美元利率變動型終身壽險(定期給付型)",
+   "company": "nanshan",
+   "name": "南山人壽御利臻藏美元利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽豐傳保倍美元利率變動型終身壽險(定期給付型)": {
+   "id": "nanshan|南山人壽豐傳保倍美元利率變動型終身壽險(定期給付型)",
+   "company": "nanshan",
+   "name": "南山人壽豐傳保倍美元利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽美利保倍3美元利率變動型終身壽險(定期給付型)": {
+   "id": "nanshan|南山人壽美利保倍3美元利率變動型終身壽險(定期給付型)",
+   "company": "nanshan",
+   "name": "南山人壽美利保倍3美元利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽美滿雙鑽美元利率變動型增額終身壽險(定期給付型)": {
+   "id": "nanshan|南山人壽美滿雙鑽美元利率變動型增額終身壽險(定期給付型)",
+   "company": "nanshan",
+   "name": "南山人壽美滿雙鑽美元利率變動型增額終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽大樂選利率變動型還本保險(定期給付型)": {
+   "id": "nanshan|南山人壽大樂選利率變動型還本保險(定期給付型)",
+   "company": "nanshan",
+   "name": "南山人壽大樂選利率變動型還本保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "利變",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽吉保倍美元利率變動型終身壽險(定期給付型)": {
+   "id": "nanshan|南山人壽吉保倍美元利率變動型終身壽險(定期給付型)",
+   "company": "nanshan",
+   "name": "南山人壽吉保倍美元利率變動型終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽委託投資帳戶投資標的批註條款(七)": {
+   "id": "nanshan|南山人壽委託投資帳戶投資標的批註條款(七)",
+   "company": "nanshan",
+   "name": "南山人壽委託投資帳戶投資標的批註條款(七)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽委託投資帳戶投資標的批註條款(六)": {
+   "id": "nanshan|南山人壽委託投資帳戶投資標的批註條款(六)",
+   "company": "nanshan",
+   "name": "南山人壽委託投資帳戶投資標的批註條款(六)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽委託投資帳戶投資標的批註條款(B)": {
+   "id": "nanshan|南山人壽委託投資帳戶投資標的批註條款(B)",
+   "company": "nanshan",
+   "name": "南山人壽委託投資帳戶投資標的批註條款(B)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽貨幣型基金投資標的異動批註條款": {
+   "id": "nanshan|南山人壽貨幣型基金投資標的異動批註條款",
+   "company": "nanshan",
+   "name": "南山人壽貨幣型基金投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽撥回資產採現金給付或再購原標的批註條款": {
+   "id": "nanshan|南山人壽撥回資產採現金給付或再購原標的批註條款",
+   "company": "nanshan",
+   "name": "南山人壽撥回資產採現金給付或再購原標的批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽委託投資帳戶投資標的批註條款(A)": {
+   "id": "nanshan|南山人壽委託投資帳戶投資標的批註條款(A)",
+   "company": "nanshan",
+   "name": "南山人壽委託投資帳戶投資標的批註條款(A)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽投資型保險自動調整基本保額約定批註條款": {
+   "id": "nanshan|南山人壽投資型保險自動調整基本保額約定批註條款",
+   "company": "nanshan",
+   "name": "南山人壽投資型保險自動調整基本保額約定批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽委託投資帳戶投資標的批註條款(五)": {
+   "id": "nanshan|南山人壽委託投資帳戶投資標的批註條款(五)",
+   "company": "nanshan",
+   "name": "南山人壽委託投資帳戶投資標的批註條款(五)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽投資標的自動平衡批註條款": {
+   "id": "nanshan|南山人壽投資標的自動平衡批註條款",
+   "company": "nanshan",
+   "name": "南山人壽投資標的自動平衡批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽投資標的異動批註條款": {
+   "id": "nanshan|南山人壽投資標的異動批註條款",
+   "company": "nanshan",
+   "name": "南山人壽投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽變額壽險投資標的自動平衡批註條款": {
+   "id": "nanshan|南山人壽變額壽險投資標的自動平衡批註條款",
+   "company": "nanshan",
+   "name": "南山人壽變額壽險投資標的自動平衡批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽變額年金保險投資標的自動平衡批註條款": {
+   "id": "nanshan|南山人壽變額年金保險投資標的自動平衡批註條款",
+   "company": "nanshan",
+   "name": "南山人壽變額年金保險投資標的自動平衡批註條款",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽收益分配投資標的異動批註條款": {
+   "id": "nanshan|南山人壽收益分配投資標的異動批註條款",
+   "company": "nanshan",
+   "name": "南山人壽收益分配投資標的異動批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
   }
  },
  "companies": {
@@ -18174,6 +21202,10 @@
   "fglife": {
    "updated": "2026-12-06",
    "count": 253
+  },
+  "nanshan": {
+   "updated": "2026-12-06",
+   "count": 231
   }
  }
 }

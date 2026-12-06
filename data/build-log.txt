@@ -1,3 +1,4 @@
+nanshan: 231 筆現售
 cathay: 374 筆現售
 kgi: 160 筆現售
 fglife: 253 筆現售
@@ -6,4 +7,4 @@ chubb: 54 筆現售
 pcalife: 234 筆現售
 firstlife: 141 筆現售
 post: 17 筆現售
-總計現售 1365 筆，8 家
+總計現售 1596 筆，9 家
