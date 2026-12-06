@@ -51,7 +51,11 @@ def main():
                 "src": "tii",
             })
         print(f.name, len(d["rows"]), "筆 →", sum(1 for o in out if o["company"] == co), "張商品")
-    (ROOT / "docs" / "history.json").write_text(json.dumps({"products": out}, ensure_ascii=False, separators=(",", ":")) + "\n")
+    # 精簡格式：[公司序號, 名稱, 起售YYYYMM, 停售YYYYMM或"", 版本數]，標籤由 App 端依名稱計算
+    cos = sorted({o["company"] for o in out})
+    ym = lambda d: d[:7].replace("-", "") if d and d > "1900" else ""
+    rows = [[cos.index(o["company"]), o["name"], ym(o["firstSeen"]), ym(o["stoppedAt"]) if o["stoppedAt"] else "", o["versions"]] for o in out]
+    (ROOT / "docs" / "history.json").write_text(json.dumps({"c": cos, "p": rows}, ensure_ascii=False, separators=(",", ":")) + "\n")
     print("history.json", len(out))
 
 

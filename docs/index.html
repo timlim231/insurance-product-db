@@ -66,6 +66,8 @@ nav button.on{color:var(--navy);font-weight:600}
 const DATA_URL = "products.json";
 const HISTORY_URL = "history.json";
 const NEW_DAYS = 30;
+const TAG_RULES = [["重大傷病",/重大傷病/],["重大疾病",/重大疾病|重疾/],["特定傷病",/特定傷病/],["癌症",/癌|防癌/],["實支實付",/實支|醫療費用/],["住院",/住院|日額/],["手術",/手術/],["醫療",/醫療/],["長照",/長期照顧|長照|照護|看護/],["失能",/失能|殘廢/],["傷害",/傷害|意外/],["壽險",/壽險/],["年金",/年金/],["利變",/利率變動/],["外幣",/外幣|美元|澳幣|人民幣/],["投資型",/變額|萬能|投資/],["微型",/微型/],["小額終老",/小額/],["終身",/終身/],["定期",/定期(?!給付)/],["一年期",/一年/],["養老",/養老|還本/],["豁免",/豁免/],["附約",/附約|附加條款/],["批註",/批註/]];
+const tagsOf = n => TAG_RULES.filter(([, rx]) => rx.test(n)).map(([t]) => t);
 const TAG_FILTERS = ["重大傷病","重大疾病","癌症","實支實付","住院","手術","長照","傷害","壽險","年金","利變","外幣","投資型","終身","一年期","附約"];
 const S = {data:null, tab:"all", q:"", tag:null, co:null, fav:new Set(), showStopped:false};
 try { S.fav = new Set(JSON.parse(localStorage.getItem("fav")||"[]")); } catch(e) {}
@@ -83,8 +85,14 @@ async function load(){
     try {
       const h = await (await fetch(HISTORY_URL, {cache:"no-cache"})).json();
       const have = new Set(S.data.products.map(p => p.company + "|" + p.name));
-      for (const p of h.products) if (!have.has(p.company + "|" + p.name)) S.data.products.push(p);
-      S.histCount = h.products.length;
+      const d = v => v ? v.slice(0,4) + "-" + v.slice(4,6) + "-01" : null;
+      for (const [ci, name, start, stop, ver] of h.p) {
+        const company = h.c[ci];
+        if (have.has(company + "|" + name)) continue;
+        S.data.products.push({id: company + "|" + name, company, name, code: "", tags: tagsOf(name), isBaseline: true,
+          firstSeen: d(start) || "1900-01-01", stoppedAt: d(stop), versions: ver, src: "tii"});
+      }
+      S.histCount = h.p.length;
     } catch(e) {}
   } catch(e) {
     $("meta").textContent = "資料尚未產生，第一次自動更新完成後就會出現。";
@@ -112,10 +120,11 @@ function filtered(){
 function card(p){
   const c = S.coMap[p.company] || {short:p.company};
   const badges = [];
-  if (p.src === "tii" && p.firstSeen > "1900") badges.push(`<span class="tag">${p.firstSeen.slice(0,7).replace("-","/")} 起售</span>`);
-  if (p.versions > 1) badges.push(`<span class="tag">${p.versions - 1} 次變更</span>`);
   if (p.stoppedAt) badges.push(`<span class="tag stop">停售 ${p.stoppedAt.length>7 && daysAgo(p.stoppedAt)>365 ? p.stoppedAt.slice(0,7).replace("-","/") : md(p.stoppedAt)}</span>`);
   else if (isNew(p)) badges.push(`<span class="tag new">新 ${md(p.firstSeen)}</span>`);
+  if (p.src === "tii" && p.firstSeen > "1900") badges.push(`<span class="tag">${p.firstSeen.slice(0,7).replace("-","/")} 起售</span>`);
+  if (p.src === "tii" && !p.stoppedAt) badges.push(`<span class="tag">未停售</span>`);
+  if (p.versions > 1) badges.push(`<span class="tag">${p.versions - 1} 次變更</span>`);
   const tags = p.tags.slice(0,5).map((t,i) => `<span class="tag${i===0&&/重大|癌|長照|傷害/.test(t)?" hl":""}">${esc(t)}</span>`).join("");
   return `<div class="card${p.stoppedAt?" stopped":""}">
     <div class="ch"><span class="co">${esc(c.short)}</span><span>${md(p.firstSeen).length&&!p.isBaseline?p.firstSeen.slice(0,7).replace("-","/"):""}<button class="heart" data-id="${esc(p.id)}" aria-label="加入最愛">${S.fav.has(p.id)?"♥":"♡"}</button></span></div>
