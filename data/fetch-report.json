@@ -13,26 +13,10 @@
     ]
   },
   "cathay": {
-    "ok": false,
-    "reason": "找不到預定附加費用率連結",
-    "trace": [
-      {
-        "url": "https://www.cathaylife.com.tw/cathaylife/",
-        "status": 200,
-        "title": "國泰人壽保險陪你一起對未知採取行動｜國泰人壽 Cathay Life Insur",
-        "links": 149,
-        "hubs": [
-          "保障型保險商品專區 在新標籤中開啟"
-        ]
-      },
-      {
-        "url": "https://patronc.cathaylife.com.tw/ODAH/poc",
-        "status": 200,
-        "title": "保障藍圖計算器-國泰人壽",
-        "links": 16,
-        "hubs": []
-      }
-    ]
+    "ok": true,
+    "url": "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/laws-policies/public-info/insurance/surcharge-rate/Tradition.pdf ; https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/laws-policies/public-info/insurance/surcharge-rate/Investment.pdf",
+    "file": "data/raw/cathay-0.pdf ; data/raw/cathay-1.pdf",
+    "status": 200
   },
   "fubon": {
     "ok": false,
@@ -44,6 +28,409 @@
         "title": "正向力量 豐富生命 - 富邦金控 | 富邦人壽",
         "links": 106,
         "hubs": []
+      },
+      {
+        "url": "https://www.fubon.com/life/investor/public-info1",
+        "status": 200,
+        "title": "公開揭露事項 | 富邦人壽",
+        "links": 58,
+        "hubs": [
+          "保險業公開資訊觀測站"
+        ]
+      }
+    ]
+  },
+  "taiwanlife": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.taiwanlife.com/",
+        "status": 200,
+        "title": "首頁 ｜ 台灣人壽",
+        "links": 208,
+        "hubs": [
+          "商品資訊",
+          "保障型保險商品平台",
+          "資訊公開",
+          "重大疾病保險商品疾病定義差異資訊揭露"
+        ]
+      },
+      {
+        "url": "https://www.taiwanlife.com/#",
+        "title": "首頁 ｜ 台灣人壽",
+        "links": 208,
+        "hubs": [
+          "商品資訊",
+          "保障型保險商品平台",
+          "資訊公開",
+          "重大疾病保險商品疾病定義差異資訊揭露"
+        ]
+      },
+      {
+        "url": "https://www.taiwanlife.com/AboutUs-public-info-company-profile",
+        "status": 200,
+        "title": "公司概況 ｜ 台灣人壽",
+        "links": 176,
+        "hubs": [
+          "商品資訊",
+          "保障型保險商品平台",
+          "資訊公開",
+          "資訊公開",
+          "重大疾病保險商品疾病定義差異資訊揭露"
+        ]
+      },
+      {
+        "url": "https://www.taiwanlife.com/AboutUs-public-info-info-governance",
+        "status": 200,
+        "title": "公司治理 ｜ 台灣人壽",
+        "links": 235,
+        "hubs": [
+          "商品資訊",
+          "保障型保險商品平台",
+          "資訊公開",
+          "資訊公開",
+          "重大疾病保險商品疾病定義差異資訊揭露"
+        ]
+      },
+      {
+        "url": "https://www.taiwanlife.com/law-information",
+        "status": 200,
+        "title": "重大疾病保險商品疾病定義差異資訊揭露 ｜ 台灣人壽",
+        "links": 164,
+        "hubs": [
+          "商品資訊",
+          "保障型保險商品平台",
+          "資訊公開",
+          "重大疾病保險商品疾病定義差異資訊揭露"
+        ]
+      }
+    ]
+  },
+  "kgi": {
+    "ok": true,
+    "url": "https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/footer/corp/publicinfo/piinsurance-products/loading.pdf",
+    "file": "data/raw/kgi-0.pdf",
+    "status": 200
+  },
+  "shinkong": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.skl.com.tw/",
+        "err": "Error: page.goto: net::ERR_CONNECTION_REFUSED at https://www.skl.com.tw/\nCall log:\n  - navigating to \"https://www.skl.co"
+      }
+    ]
+  },
+  "allianz": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.allianz.com.tw/",
+        "status": 403,
+        "title": "請稍候...",
+        "links": 2,
+        "hubs": []
+      }
+    ]
+  },
+  "mli": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.mli.com.tw/",
+        "err": "Error: page.goto: net::ERR_TIMED_OUT at https://www.mli.com.tw/\nCall log:\n  - navigating to \"https://www.mli.com.tw/\", w"
+      }
+    ]
+  },
+  "transglobe": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.transglobe.com.tw/",
+        "err": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.transglobe.com.tw/\", waiting"
+      }
+    ]
+  },
+  "fglife": {
+    "ok": true,
+    "url": "https://www.fglife.com.tw/Ftp_findSpecial.action?JWFI26=7",
+    "file": "data/raw/fglife-0.pdf",
+    "status": 200
+  },
+  "hontai": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.hontai.com.tw/",
+        "err": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hontai.com.tw/\", waiting unt"
+      }
+    ]
+  },
+  "yuanta": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.yuantalife.com.tw/",
+        "status": 200,
+        "title": "元大人壽 Yuanta Life",
+        "links": 102,
+        "hubs": [
+          "資訊公開",
+          "資訊公開"
+        ]
+      },
+      {
+        "url": "https://www.yuantalife.com.tw/about/overview",
+        "status": 200,
+        "title": "元大人壽 Yuanta Life",
+        "links": 91,
+        "hubs": [
+          "資訊公開",
+          "資訊公開",
+          "資訊公開"
+        ]
+      }
+    ]
+  },
+  "taishin": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.taishinlife.com.tw/",
+        "err": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.taishinlife.com.tw/\nCall log:\n  - navigating to \"https://www"
+      }
+    ]
+  },
+  "aia": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.aia.com.tw/",
+        "err": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.aia.com.tw/\", waiting until "
+      }
+    ]
+  },
+  "cardif": {
+    "ok": true,
+    "url": "https://life.cardif.com.tw/documents/418719/461728/VIE_Info_11.pdf/8249d82a-c3c4-4fd3-9a1b-c28492bc90fa?t=1790739110949",
+    "file": "data/raw/cardif-0.pdf",
+    "status": 200
+  },
+  "chubb": {
+    "ok": true,
+    "url": "https://life.chubb.com/content/dam/chubb-sites/life-chubb-com/tw-zh/documents/5.12預定附加費用率.pdf",
+    "file": "data/raw/chubb-0.pdf",
+    "status": 200
+  },
+  "pcalife": {
+    "ok": true,
+    "url": "https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/public-info/pdd_info5-11.pdf",
+    "file": "data/raw/pcalife-0.pdf",
+    "status": 200
+  },
+  "twfhc": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.twfhclife.com.tw/",
+        "status": 200,
+        "title": "臺銀人壽 – BankTaiwan Life Insurance",
+        "links": 378,
+        "hubs": [
+          "投資型保險商品要保人風險屬性評估問卷",
+          "軍人保險準備金資訊公開",
+          "保障型保險商品平台",
+          "保險業資訊公開說明文件",
+          "資訊公開(投資人盡職治理)"
+        ]
+      },
+      {
+        "url": "https://elife.twfhclife.com.tw/eservice/indivdualChoose",
+        "status": 200,
+        "title": "臺銀人壽-投資型保險商品要保人風險屬性評估問卷(購買非結構型商品適用)",
+        "links": 2,
+        "hubs": []
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/%e8%bb%8d%e4%ba%ba%e4%bf%9d%e9%9a%aa%e6%ba%96%e5%82%99%e9%87%91%e8%b3%87%e8%a8%8a%e5%85%ac%e9%96%8b/",
+        "status": 200,
+        "title": "軍人保險準備金資訊公開 – 臺銀人壽",
+        "links": 397,
+        "hubs": [
+          "投資型保險商品要保人風險屬性評估問卷",
+          "軍人保險準備金資訊公開",
+          "保障型保險商品平台",
+          "軍人保險準備金資訊公開",
+          "軍人保險準備金資訊公開"
+        ]
+      },
+      {
+        "url": "https://elife.twfhclife.com.tw/fundrich/",
+        "status": 403,
+        "title": "",
+        "links": 0,
+        "hubs": []
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/%e4%bf%9d%e9%9a%aa%e6%a5%ad%e8%b3%87%e8%a8%8a%e5%85%ac%e9%96%8b%e8%aa%aa%e6%98%8e%e6%96%87%e4%bb%b6/",
+        "status": 200,
+        "title": "保險業資訊公開說明文件 – 臺銀人壽",
+        "links": 506,
+        "hubs": [
+          "投資型保險商品要保人風險屬性評估問卷",
+          "軍人保險準備金資訊公開",
+          "保障型保險商品平台",
+          "保險業資訊公開說明文件",
+          "2026-10-19 5-01、保險商品"
+        ]
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/%e8%b3%87%e8%a8%8a%e5%85%ac%e9%96%8b/",
+        "status": 200,
+        "title": "資訊公開(投資人盡職治理) – 臺銀人壽",
+        "links": 415,
+        "hubs": [
+          "投資型保險商品要保人風險屬性評估問卷",
+          "軍人保險準備金資訊公開",
+          "保障型保險商品平台",
+          "資訊公開(投資人盡職治理)",
+          "保險業資訊公開說明文件"
+        ]
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/%e6%94%bf%e5%ba%9c%e8%b3%87%e8%a8%8a%e5%85%ac%e9%96%8b/",
+        "status": 200,
+        "title": "政府資訊公開 – 臺銀人壽",
+        "links": 1229,
+        "hubs": [
+          "投資型保險商品要保人風險屬性評估問卷",
+          "軍人保險準備金資訊公開",
+          "保障型保險商品平台",
+          "政府資訊公開",
+          "保險業資訊公開說明文件"
+        ]
+      },
+      {
+        "url": "http://www.twfhclife.com.tw/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B/",
+        "status": 200,
+        "title": "軍人保險準備金資訊公開 – 臺銀人壽",
+        "links": 397,
+        "hubs": [
+          "投資型保險商品要保人風險屬性評估問卷",
+          "軍人保險準備金資訊公開",
+          "保障型保險商品平台",
+          "軍人保險準備金資訊公開",
+          "軍人保險準備金資訊公開"
+        ]
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3115%E5%B9%B44%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3114%E5%B9%B49%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3114%E5%B9%B44%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3113%E5%B9%B49%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3113%E5%B9%B44%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3112%E5%B9%B49%E6%9C%88%E5%BA%95%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3112%E5%B9%B44%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3111%E5%B9%B49%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3111%E5%B9%B45%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3110%E5%B9%B49%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3110%E5%B9%B44%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3109%E5%B9%B411%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3109%E5%B9%B43%E6%9C%88%E5%BA%95%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3108%E5%B9%B410%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3108%E5%B9%B43%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      },
+      {
+        "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%AA%E6%BA%96%E5%82%99%E9%87%91%E6%88%AA%E8%87%B3107%E5%B9%B49%E6%9C%88%E5%BA%95%E6%AD%A2%E8%B3%87%E8%A8%8A%E5%85%AC%E9%96%8B%E8%B3%87%E6%96%99.zip",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.twfhclife.com.tw/wp-content/uploads/%E8%BB%8D%E4%BA%BA%E4%BF%9D%E9%9A%"
+      }
+    ]
+  },
+  "firstlife": {
+    "ok": true,
+    "url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/11293",
+    "file": "data/raw/firstlife-0.pdf",
+    "status": 200
+  },
+  "tcblife": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://my.tcb-life.com.tw/",
+        "status": 200,
+        "title": "合作金庫人壽官網",
+        "links": 0,
+        "hubs": []
+      }
+    ]
+  },
+  "post": {
+    "ok": true,
+    "url": "https://www.post.gov.tw/post/FileCenter/post_ww2/Insurance_STRU/file_name/5-12%E9%A0%90%E5%AE%9A%E9%99%84%E5%8A%A0%E8%B2%BB%E7%94%A8%E7%8E%87(%E9%87%91%E9%87%87%E4%BA%BA%E7%94%9F)1151125.pdf",
+    "file": "data/raw/post-0.pdf",
+    "status": 200
+  },
+  "prudential": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.prudential-life.com.tw/",
+        "err": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.prudential-life.com.tw/\nCall log:\n  - navigating to \"https:/"
       }
     ]
   }
