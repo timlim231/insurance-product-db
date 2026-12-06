@@ -5,7 +5,8 @@
    "id": "nanshan",
    "short": "南山",
    "name": "南山人壽",
-   "home": "https://www.nanshanlife.com.tw/nanshanlife/about/public-info"
+   "home": "https://www.nanshanlife.com.tw/nanshanlife/about/public-info",
+   "pdfUrl": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/944"
   },
   {
    "id": "cathay",
@@ -17,7 +18,7 @@
    "id": "fubon",
    "short": "富邦",
    "name": "富邦人壽",
-   "home": "https://www.fubon.com/life/"
+   "home": "https://www.fubon.com/life/investor/public-info1"
   },
   {
    "id": "taiwanlife",
@@ -76,12 +77,6 @@
    "home": "https://www.yuantalife.com.tw/"
   },
   {
-   "id": "taishin",
-   "short": "台新",
-   "name": "台新人壽",
-   "home": "https://www.taishinlife.com.tw/"
-  },
-  {
    "id": "aia",
    "short": "友邦",
    "name": "友邦人壽",
@@ -110,7 +105,7 @@
    "id": "twfhc",
    "short": "臺銀",
    "name": "臺銀人壽",
-   "home": "https://www.twfhclife.com.tw/"
+   "home": "https://www.twfhclife.com.tw/%e4%bf%9d%e9%9a%aa%e6%a5%ad%e8%b3%87%e8%a8%8a%e5%85%ac%e9%96%8b%e8%aa%aa%e6%98%8e/"
   },
   {
    "id": "firstlife",
@@ -129,12 +124,6 @@
    "short": "郵政",
    "name": "中華郵政壽險",
    "home": "https://www.post.gov.tw/post/internet/Insurance/"
-  },
-  {
-   "id": "prudential",
-   "short": "保德信",
-   "name": "保德信國際人壽",
-   "home": "https://www.prudential-life.com.tw/"
   }
  ]
 }

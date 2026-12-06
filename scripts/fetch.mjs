@@ -9,7 +9,8 @@ const companies = cfg.companies.filter(c => !only.length || only.includes(c.id))
 mkdirSync("data/raw", { recursive: true });
 
 const TARGET = /預定附加費用率|附加費用率/;
-const HUB = /資訊公開|公開資訊|商品資訊|保險商品|商品相關|各項保險商品/;
+const HUB = /資訊公開|公開資訊|商品資訊|保險商品|商品相關|各項保險商品|公開揭露/;
+const SKIP = /軍人|盡職治理|政府資訊|觀測站|問卷|公司治理|財務/;
 const HUB_HREF = /public-?info|publicinfo|info-declaration|disclosure|opendata|information_publish|infopublic/i;
 
 const browser = await chromium.launch();
@@ -39,9 +40,9 @@ async function discover(page, c) {
   const host = new URL(c.home).hostname.split(".").slice(-3).join(".");
   const seen = new Set();
   let frontier = [c.home];
-  for (let depth = 0; depth < 3 && frontier.length; depth++) {
+  for (let depth = 0; depth < 4 && frontier.length; depth++) {
     const next = [];
-    for (const url of frontier.slice(0, 25)) {
+    for (const url of frontier.slice(0, 30)) {
       if (seen.has(url)) continue;
       seen.add(url);
       let resp = null;
@@ -53,7 +54,7 @@ async function discover(page, c) {
         hubs: ls.filter(l => HUB.test(l.text)).slice(0, 5).map(l => l.text.slice(0, 20)) });
       const hits = [...new Set(ls.filter(l => TARGET.test(l.text)).map(l => l.href))];
       if (hits.length) return hits.slice(0, 4);
-      for (const l of ls) if ((HUB.test(l.text) || HUB_HREF.test(l.href)) && l.href.includes(host) && !seen.has(l.href) && !/\.pdf/i.test(l.href)) next.push(l.href);
+      for (const l of ls) if ((HUB.test(l.text) || HUB_HREF.test(l.href)) && !SKIP.test(l.text) && l.href.includes(host) && !seen.has(l.href) && !/\.pdf/i.test(l.href)) next.push(l.href);
     }
     frontier = [...new Set(next)];
   }
