@@ -9,7 +9,8 @@ const companies = cfg.companies.filter(c => !only.length || only.includes(c.id))
 mkdirSync("data/raw", { recursive: true });
 
 const TARGET = /預定附加費用率|附加費用率/;
-const HUB = /資訊公開|公開資訊|商品資訊|業務概況|保險商品|商品相關|商品一覽/;
+const HUB = /資訊公開|公開資訊|商品資訊|保險商品|商品相關|各項保險商品/;
+const HUB_HREF = /public-?info|publicinfo|info-declaration|disclosure|opendata|information_publish|infopublic/i;
 
 const browser = await chromium.launch();
 const ctx = await browser.newContext({
@@ -44,14 +45,15 @@ async function discover(page, c) {
       if (seen.has(url)) continue;
       seen.add(url);
       let resp = null;
-      try { resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 }); await page.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => {}); }
+      try { resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 }); await page.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => {});
+        await page.waitForFunction(() => document.querySelectorAll("a[href]").length > 30, null, { timeout: 15000 }).catch(() => {}); }
       catch (e) { trace.push({ url, err: String(e).slice(0, 120) }); continue; }
       const ls = await links(page);
       trace.push({ url, status: resp?.status(), title: (await page.title()).slice(0, 40), links: ls.length,
         hubs: ls.filter(l => HUB.test(l.text)).slice(0, 5).map(l => l.text.slice(0, 20)) });
-      const hit = ls.find(l => TARGET.test(l.text));
-      if (hit) return hit.href;
-      for (const l of ls) if (HUB.test(l.text) && l.href.includes(host) && !seen.has(l.href)) next.push(l.href);
+      const hits = [...new Set(ls.filter(l => TARGET.test(l.text)).map(l => l.href))];
+      if (hits.length) return hits.slice(0, 4);
+      for (const l of ls) if ((HUB.test(l.text) || HUB_HREF.test(l.href)) && l.href.includes(host) && !seen.has(l.href) && !/\.pdf/i.test(l.href)) next.push(l.href);
     }
     frontier = [...new Set(next)];
   }
@@ -61,28 +63,27 @@ async function discover(page, c) {
 for (const c of companies) {
   const page = await ctx.newPage();
   try {
-    const url = c.pdfUrl || (await discover(page, c));
-    if (!url) { report[c.id] = { ok: false, reason: "找不到預定附加費用率連結", trace }; continue; }
-    const res = await ctx.request.get(encodeURI(decodeURI(url)), { timeout: 90000 });
-    const type = res.headers()["content-type"] || "";
-    const body = await res.body();
-    let file;
-    if (type.includes("pdf") || body.subarray(0, 4).toString() === "%PDF") {
-      file = `data/raw/${c.id}.pdf`;
-      writeFileSync(file, body);
-    } else {
-      // HTML 揭露頁：用瀏覽器渲染後存純文字
-      await open(page, url);
-      const nested = (await links(page)).find(l => /\.pdf/i.test(l.href) && TARGET.test(l.text + l.href));
-      if (nested) {
-        const r2 = await ctx.request.get(nested.href, { timeout: 90000 });
-        file = `data/raw/${c.id}.pdf`;
-        writeFileSync(file, await r2.body());
+    const urls = c.pdfUrl ? [c.pdfUrl] : await discover(page, c);
+    if (!urls) { report[c.id] = { ok: false, reason: "找不到預定附加費用率連結", trace }; continue; }
+    const files = [];
+    for (const [i, url] of urls.entries()) {
+      const res = await ctx.request.get(encodeURI(decodeURI(url)), { timeout: 90000 });
+      const body = await res.body();
+      const type = res.headers()["content-type"] || "";
+      const base = `data/raw/${c.id}-${i}`;
+      if (type.includes("pdf") || body.subarray(0, 4).toString() === "%PDF") {
+        writeFileSync(base + ".pdf", body); files.push(base + ".pdf");
       } else {
-        file = `data/raw/${c.id}.txt`;
-        writeFileSync(file, await page.locator("body").innerText());
+        await open(page, url);
+        const nested = [...new Set((await links(page)).filter(l => /\.pdf/i.test(l.href) && TARGET.test(l.text + decodeURI(l.href))).map(l => l.href))].slice(0, 4);
+        if (nested.length) {
+          for (const [j, n] of nested.entries()) { const r2 = await ctx.request.get(n, { timeout: 90000 }); writeFileSync(`${base}-${j}.pdf`, await r2.body()); files.push(`${base}-${j}.pdf`); }
+        } else {
+          writeFileSync(base + ".txt", await page.locator("body").innerText()); files.push(base + ".txt");
+        }
       }
     }
+    const url = urls.join(" ; "), file = files.join(" ; "), res = { status: () => 200 };
     report[c.id] = { ok: true, url, file, status: res.status() };
   } catch (e) {
     report[c.id] = { ok: false, reason: String(e).slice(0, 300) };

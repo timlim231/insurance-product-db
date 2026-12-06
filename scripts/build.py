@@ -64,6 +64,9 @@ def parse(path):
         rows = from_text(path.read_text())
     out, seen = [], set()
     for name, code in rows:
+        m = re.match(r"^(.+?)\(([A-Z][A-Z0-9/]{2,11})\)$", name)
+        if m and not code:
+            name, code = m.group(1), m.group(2)
         if len(name) < 4 or NOISE.search(name) or not NAME_OK.match(name):
             continue
         key = code or name
@@ -94,10 +97,15 @@ def main():
     state = json.loads(STATE.read_text()) if STATE.exists() else {"products": {}, "companies": {}}
     prods, comp_state = state["products"], state["companies"]
     for c in companies:
-        files = [p for p in (RAW / f"{c['id']}.pdf", RAW / f"{c['id']}.txt") if p.exists()]
+        files = sorted(RAW.glob(f"{c['id']}-*"))
         if not files:
             continue
-        items = parse(files[0])
+        items, keys = [], set()
+        for f in files:
+            for it in parse(f):
+                k = it["code"] or it["name"]
+                if k not in keys:
+                    keys.add(k); items.append(it)
         if len(items) < 5:            # 解析失敗時不要把整家誤判成停售
             print(f"{c['id']}: 只解析出 {len(items)} 筆，跳過")
             continue
