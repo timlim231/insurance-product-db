@@ -1,0 +1,2173 @@
+{
+ "updated": "2026-12-06",
+ "products": [
+  {
+   "name": "南山人壽大樂選利率變動型還本保險(定期給付型)",
+   "code": "ARTE",
+   "summary": "55/65歲起每年領取生存金享樂活人生",
+   "age": "2年期:0歲~61歲/6年期:0歲~ 59歲/10年期:0歲~55歲/15年期:0歲~50歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "2/6/10/15年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "增值回饋分享金",
+    "生存還本金",
+    "身故",
+    "完全失能",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/111/439",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8881",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8896",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8898"
+  },
+  {
+   "name": "南山人壽不分紅一年期定期壽險附約",
+   "code": "N1TR",
+   "summary": "依需求選擇繳別(年/半年/季/月)",
+   "age": "15足歲~60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "1年期，續保至 74 歲之保單年度末",
+   "currency": "新台幣",
+   "kind": "附約",
+   "cover": [
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/108/122",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2802",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2803",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽心心相惜生活習慣健康保險",
+   "code": "HLD",
+   "summary": "提供重度/輕度特定傷病一次性給付、特定心血管手術暨特定處置及醫材補助、豁免保險費",
+   "age": "20歲～60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "特定傷病",
+    "特定手術",
+    "醫材補助",
+    "特定處置",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/104/427",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8464",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8487",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8488"
+  },
+  {
+   "name": "南山人壽心滿溢足癌症健康保險",
+   "code": "HC",
+   "summary": "首次罹患癌症即可申請保險金",
+   "age": "10年期:0歲~70歲/20年期:0歲~65歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "癌症給付",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/126/461",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9533",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9551",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9547"
+  },
+  {
+   "name": "南山人壽日溢美滿住院日額終身保險",
+   "code": "HWHI",
+   "summary": "提供住院醫療保障外，另設安寧病房給付",
+   "age": "0歲~65歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "住院日額",
+    "門診醫療",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/101/117",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2472",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2473",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2474"
+  },
+  {
+   "name": "南山人壽月給付型生存還本保險金暨增值回饋分享金選項批註條款",
+   "code": "MCVPO",
+   "summary": "適用於ARTE、NATE、NAUE、2AUE5",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10256",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽全心溢靠2醫療保險",
+   "code": "HPCHI2",
+   "summary": "提供住院、手術及重大疾病三合一保障",
+   "age": "10年期:0歲~60歲/20年期:0歲~50歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "平準費率:10/20年；降階費率:10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "重大疾病",
+    "住院日額",
+    "住院手術",
+    "門診手術",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/125/115",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2475",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2476",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2477"
+  },
+  {
+   "name": "南山人壽吉事保美元利率變動型終身壽險（定期給付型）",
+   "code": "BYUPL20",
+   "summary": "",
+   "age": "2年期：0~75歲 / 3年期：0~75歲 / 6年期：0~76歲",
+   "payMethod": "年繳、半年繳、季繳、月繳",
+   "payPeriod": "2年期 / 3年期 / 6年期",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "增值回饋分享金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/120/521",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12110",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12111",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12112"
+  },
+  {
+   "name": "南山人壽好安定住院暨在宅急症照護一年期健康保險",
+   "code": "1HHI",
+   "summary": "住院與在宅急症照護一次金保障(不保證續保)",
+   "age": "0歲~75歲",
+   "payMethod": "年繳",
+   "payPeriod": "1年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "住院關懷",
+    "在宅急症照護"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/105/509",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11707",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11738",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11727"
+  },
+  {
+   "name": "南山人壽安心溢百重大傷病終身保險",
+   "code": "NCIC",
+   "summary": "提供22大類超過300多項重大傷病保障",
+   "age": "10年期:0歲~60歲/20年期:0歲~50歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "完全失能",
+    "特定疾病",
+    "外溢回饋",
+    "豁免保險費",
+    "重大傷病"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/104/513",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11784",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11936",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11992"
+  },
+  {
+   "name": "南山人壽安心HIGH玩海外旅行平安保險",
+   "code": "AOTA",
+   "summary": "海外出遊或商務差旅全程保障，享有意外及大眾運輸意外身故/失能及海外突發疾病急診/門診/住院醫療給付",
+   "age": "6個月~100足歲(含)",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "意外身故",
+    "意外失能",
+    "意外傷害醫療",
+    "大眾運輸意外身故或喪葬費用",
+    "大眾運輸意外失能",
+    "意外嚴重第三度燒燙傷慰問",
+    "海外突發疾病住院",
+    "海外突發疾病返國住院",
+    "海外突發疾病門診",
+    "海外突發疾病急診"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/135/421",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8166",
+   "terms": "/portal-api//File/8171",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽年年發美元利率變動型還本終身保險（定期給付型）",
+   "code": "AUALE",
+   "summary": "提供3種繳費年期，保障至保險年齡達110歲之保單年度末",
+   "age": "3年期:0歲~80歲/6年期:0歲~76歲/10年期:0歲~72歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "3/6/10年",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "增值回饋分享金",
+    "生存還本金",
+    "身故",
+    "完全失能",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/111/520",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12162",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12142",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12149"
+  },
+  {
+   "name": "南山人壽至尊康祥重大疾病健康保險附約(乙型)",
+   "code": "ZDDR2",
+   "summary": "輕度、重度重大疾病，整筆給付",
+   "age": "0歲~65歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "20年",
+   "currency": "新台幣",
+   "kind": "附約",
+   "cover": [
+    "重大疾病"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/126/137",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3675",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3677",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽防疫保健現金回饋附加條款",
+   "code": "PHCB",
+   "summary": "提供防疫保健回饋金，鼓勵自我健康把關",
+   "age": "同附加之主(附)約",
+   "payMethod": "-",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "附加條款",
+   "cover": [
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/102/119",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2460",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2461",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽享添鑽利率變動型終身保險(定期給付型)",
+   "code": "STL6",
+   "summary": "享有大眾運輸意外身故及壽險保障",
+   "age": "16歲~85歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "增值回饋分享金",
+    "身故",
+    "完全失能",
+    "特定交通事故"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/109/378",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5230",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5440",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5441"
+  },
+  {
+   "name": "南山人壽享HIGH玩海外醫療專機運送附加條款（實物給付型保險商品）",
+   "code": "AAT",
+   "summary": "海外醫療專機運送服務(AAT)可彈性附加，讓保障規畫更周全",
+   "age": "同附加之主約",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "附加條款",
+   "cover": [
+    "海外醫療專機服務"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/105/424",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8366",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8400",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽佳倍享福利率變動型終身壽險(定期給付型)",
+   "code": "AYWTPL",
+   "summary": "6/10/20繳費年期，可彈性規劃",
+   "age": "6年期:0歲~74歲/10年期:0歲~70歲/20年期:0歲~60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "6/10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "增值回饋分享金",
+    "身故",
+    "完全失能",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/109/430",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8467",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8482",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8483"
+  },
+  {
+   "name": "南山人壽委託投資帳戶投資標的批註條款(A)",
+   "code": "批註條款(A)",
+   "summary": "",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9176",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽委託投資帳戶投資標的批註條款（B）",
+   "code": "批註條款（B）",
+   "summary": "",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10919",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽幸福憶百健康終身保險",
+   "code": "DMA",
+   "summary": "輕度/中重度失智保險金一次給付",
+   "age": "10年期:15足歲~65歲/20年期:15足歲~60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "失智照顧"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/105/480",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10339",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10370",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10372"
+  },
+  {
+   "name": "南山人壽金佳多利利率變動型還本終身保險(定期給付型)",
+   "code": "3ATE",
+   "summary": "每年領取生存還本保險金",
+   "age": "0歲~78歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "3年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "增值回饋分享金",
+    "生存還本金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/111/467",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9778",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9840",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9841"
+  },
+  {
+   "name": "南山人壽長享平安終身傷害保險",
+   "code": "SUPA",
+   "summary": "強化高齡階段意外/骨折/意外日額相關保障",
+   "age": "10年期:50歲~80歲/20年期:50歲~70歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "意外身故",
+    "意外失能",
+    "意外骨折",
+    "意外住院",
+    "特定交通事故",
+    "豁免保險費",
+    "大眾運輸意外身故或喪葬費用",
+    "大眾運輸意外失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/135/512",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11785",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11937",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11991"
+  },
+  {
+   "name": "南山人壽長青安溢醫療定期健康保險",
+   "code": "SHI",
+   "summary": "特定人工關節補助金，補強關節退化需求",
+   "age": "10年期:55~80歲/20年期:55~70歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "住院日額",
+    "門診醫療",
+    "醫材補助",
+    "外溢回饋",
+    "安寧療護"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/125/405",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6588",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8449",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6616"
+  },
+  {
+   "name": "南山人壽長青滿溢癌症定期健康保險",
+   "code": "SC",
+   "summary": "首次罹患癌症即可申請保險金",
+   "age": "10年期:55歲~80歲/20年期:55歲~70歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "癌症給付",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/126/360",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/4924",
+   "terms": "",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5033"
+  },
+  {
+   "name": "南山人壽長期照顧分期(長期看護)保險金連續給付達四期後申領文件調整批註條款",
+   "code": "LTC4C",
+   "summary": "適用於1LTC、HPLTC、10TLTC、FLTC、HLTC、HTLTC",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9231",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽青春動起來保險",
+   "code": "SPA",
+   "summary": "提供意外傷害特定手術及登山特定事故身故保障，運動更安心",
+   "age": "15足歲~55歲",
+   "payMethod": "年繳",
+   "payPeriod": "1年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "意外身故",
+    "意外失能",
+    "意外骨折",
+    "特定手術"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/135/361",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/4981",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5040",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5041"
+  },
+  {
+   "name": "南山人壽保滿溢醫療終身保險",
+   "code": "HYPHI",
+   "summary": "高達5000倍單位日額之醫療保障",
+   "age": "0歲~60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "住院日額",
+    "住院手術",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/103/100",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2478",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2479",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2480"
+  },
+  {
+   "name": "南山人壽厚利旺3利率變動型年金保險(甲型)",
+   "code": "PISA3",
+   "summary": "保證金額年金型設計，安心退休免煩惱",
+   "age": "0 歲~ 80歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "返還年金保單價值準備金或基本保費",
+    "年金"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/112/182",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3076",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3078",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3079"
+  },
+  {
+   "name": "南山人壽春豐得利外幣變額年金保險",
+   "code": "SFVA",
+   "summary": "",
+   "age": "0歲∼74歲",
+   "payMethod": "躉繳 (可繳交超額保險費)",
+   "payPeriod": "-",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "年金",
+    "返還保單帳戶價值"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/124/446",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9172",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9173",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9175"
+  },
+  {
+   "name": "南山人壽春豐得利變額年金保險",
+   "code": "STVA",
+   "summary": "",
+   "age": "0歲∼74歲(要保人實際年齡須年滿18足歲(含)以上)",
+   "payMethod": "躉繳 (可繳交超額保險費)",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "年金",
+    "返還保單帳戶價值"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/124/445",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9168",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9169",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9171"
+  },
+  {
+   "name": "南山人壽春豐富利變額年金保險",
+   "code": "STVA2",
+   "summary": "",
+   "age": "0歲∼74歲(要保人實際年齡須年滿18足歲(含)以上)",
+   "payMethod": "躉繳 (可繳交超額保險費)",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "年金",
+    "返還保單帳戶價值"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/124/489",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10922",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10916",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10918"
+  },
+  {
+   "name": "南山人壽春豐富利變額壽險",
+   "code": "STVL2",
+   "summary": "",
+   "age": "15足歲~80歲(要保人實際年齡須年滿18足歲(含)以上)",
+   "payMethod": "躉繳 (可繳交超額保險費)",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "完全失能",
+    "返還保單帳戶價值"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/124/488",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10921",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10913",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10915"
+  },
+  {
+   "name": "南山人壽活利得寶外幣變額年金保險",
+   "code": "UVADBG",
+   "summary": "保證最低身故給付，讓您安心享受樂活人生",
+   "age": "15足歲~64歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "年金",
+    "身故"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/134/452",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9250",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9330",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9327"
+  },
+  {
+   "name": "南山人壽活利得寶變額年金保險",
+   "code": "VADBG",
+   "summary": "保證最低身故給付，讓您安心享受樂活人生",
+   "age": "15足歲~64歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "年金",
+    "身故"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/134/451",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9252",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9329",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9328"
+  },
+  {
+   "name": "南山人壽相守溢百長期照顧終身保險",
+   "code": "HRLTC3",
+   "summary": "長期照顧/完全失能分期金按次增加2%",
+   "age": "10年期:15足歲~70歲/20年期:15足歲~60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "完全失能",
+    "長期照顧",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/133/501",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11225",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11237",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11229"
+  },
+  {
+   "name": "南山人壽美力相守癌症定期健康保險",
+   "code": "20HTSCBK",
+   "summary": "",
+   "age": "20歲~60歲，女性專屬商品",
+   "payMethod": "年繳、半年繳、季繳、月繳",
+   "payPeriod": "20年期",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "癌症給付",
+    "生活照顧",
+    "乳癌護理",
+    "身心關懷",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/122/455",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9384",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9385",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9386"
+  },
+  {
+   "name": "南山人壽美好十光美元養老保險（定期給付型）",
+   "code": "U1P10E3BK",
+   "summary": "",
+   "age": "0歲~88歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/123/497",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11167",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11168",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11169"
+  },
+  {
+   "name": "南山人壽美利享福美元利率變動型終身壽險(定期給付型)",
+   "code": "AYWUPL",
+   "summary": "6/10/20繳費年期，可彈性規劃",
+   "age": "6年期:0歲~74歲/10年期:0歲~70歲/20年期:0歲~60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "6/10/20年",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "增值回饋分享金",
+    "身故",
+    "完全失能",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/109/431",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8468",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8484",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8485"
+  },
+  {
+   "name": "南山人壽美利保倍3美元利率變動型終身壽險(定期給付型)",
+   "code": "AYUPL3",
+   "summary": "強化65歲前壽險保障，給家人安心依靠",
+   "age": "3年期:0歲~78歲/6年期:0歲~75歲/10年期:0歲~70歲/20年期:0歲~60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "3/6/10/20年",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "增值回饋分享金",
+    "身故",
+    "完全失能",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/109/473",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9941",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9950",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9949"
+  },
+  {
+   "name": "南山人壽美利聚鑫美元利率變動型養老保險（定期給付型）",
+   "code": "2UI12E",
+   "summary": "繳費2次，12年領回滿期保險金",
+   "age": "0歲~85歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "2年",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "增值回饋分享金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/108/499",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11223",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11235",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11231"
+  },
+  {
+   "name": "南山人壽美利Pay美元還本養老保險（定期給付型）",
+   "code": "U2P25E",
+   "summary": "",
+   "age": "0歲~80歲",
+   "payMethod": "年繳、半年繳、季繳、月繳",
+   "payPeriod": "2年期",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "生存還本金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/123/487",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10910",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10911",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10912"
+  },
+  {
+   "name": "南山人壽美添樂退美元利率變動型還本終身保險（定期給付型）",
+   "code": "BRUE",
+   "summary": "",
+   "age": "55歲還本：0~49歲 / 65歲還本：0~59歲 / 70歲還本：0~64歲",
+   "payMethod": "年繳、半年繳、季繳、月繳",
+   "payPeriod": "3年期 / 6年期",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "增值回饋分享金",
+    "生存還本金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/120/486",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10850",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10851",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10852"
+  },
+  {
+   "name": "南山人壽美滿鑫富變額年金保險",
+   "code": "CVA",
+   "summary": "月撥回機制(不保證撥回資產金額)，資金靈活運用",
+   "age": "0歲~74歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "年金",
+    "返還保單帳戶價值"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/134/408",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6907",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6965",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6966"
+  },
+  {
+   "name": "南山人壽美憶南旺美元利率變動型終身保險(定期給付型)",
+   "code": "ALHUPL",
+   "summary": "享有特定疾病(嚴重阿茲海默氏症、嚴重巴金森氏症)及壽險保障",
+   "age": "6年期:0歲~65歲/10年期:0歲~65歲/20年期:0歲~55歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "6/10/20年",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "增值回饋分享金",
+    "身故",
+    "完全失能",
+    "特定疾病"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/109/438",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8882",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8897",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8899"
+  },
+  {
+   "name": "南山人壽真獻情3手術醫療定期健康保險附約",
+   "code": "TSIR3",
+   "summary": "手術達1610項，非表列具協議機制，每單位最高給付150萬之手術醫療保障",
+   "age": "0歲～65歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "同保險期間",
+   "currency": "新台幣",
+   "kind": "附約",
+   "cover": [
+    "住院手術",
+    "門診手術",
+    "特定處置",
+    "創傷縫合給付"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/103/428",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8465",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8486",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽御守護美元利率變動型終身壽險（定期給付型）",
+   "code": "BYUPL19",
+   "summary": "",
+   "age": "躉繳：0~80歲 / 2年期：0~74歲",
+   "payMethod": "躉繳 / 年繳、半年繳、季繳、月繳",
+   "payPeriod": "躉繳 / 2年期",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "增值回饋分享金",
+    "身故"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/120/514",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11994",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11995",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11996"
+  },
+  {
+   "name": "南山人壽御利臻鑫美元養老保險（定期給付型）",
+   "code": "U1P10EV",
+   "summary": "",
+   "age": "0歲~88歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/123/517",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12029",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12030",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12031"
+  },
+  {
+   "name": "南山人壽御利臻鑽美元利率變動型終身壽險(定期給付型)",
+   "code": "SULV",
+   "summary": "高資產客戶專屬商品",
+   "age": "16歲~85歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "增值回饋分享金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/111/475",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10171",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10179",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10180"
+  },
+  {
+   "name": "南山人壽陪童相守保險(長期照顧之保障僅適用於被保險人保險年齡達十五歲(含)以上者)",
+   "code": "KRLTC",
+   "summary": "提供28項嚴重特定傷病暨特定疾病保障",
+   "age": "0歲~15歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能",
+    "特定傷病",
+    "特定疾病",
+    "長期照顧",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/133/462",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9564",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9597",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/9595"
+  },
+  {
+   "name": "南山人壽陪童HIGH玩海外特定醫療旅行平安保險",
+   "code": "AKMS",
+   "summary": "海外出遊或商務差旅全程保障，享有海外突發疾病之急診/門診/住院醫療給付",
+   "age": "6個月~未滿15足歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "意外傷害醫療",
+    "意外嚴重第三度燒燙傷慰問",
+    "海外突發疾病住院",
+    "海外突發疾病返國住院",
+    "海外突發疾病門診",
+    "海外突發疾病急診"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/135/422",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8165",
+   "terms": "/portal-api//File/8172",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽超實踐幸福自負額住院醫療健康保險附約",
+   "code": "1HSD",
+   "summary": "加入自負額設計，讓您減輕保費負擔",
+   "age": "0歲~65歲，續保至75歲之保單年度末",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "1年",
+   "currency": "新台幣",
+   "kind": "附約",
+   "cover": [
+    "醫院各項雜費",
+    "住院日額",
+    "門診手術",
+    "特定手術",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/102/107",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2462",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2463",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽媽咪寶2定期保險",
+   "code": "MMC2",
+   "summary": "3項業界首創給付項目，守護家人更全面",
+   "age": "18足歲~43歲女性專屬商品",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "特定手術",
+    "乳房重建",
+    "生育給付",
+    "婦嬰保障",
+    "身心關懷",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/105/494",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11044",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11053",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11056"
+  },
+  {
+   "name": "南山人壽愛家保要保人豁免保險費附約",
+   "code": "WOP",
+   "summary": "豁免條件真多元，主約附約皆豁免",
+   "age": "14歲~65歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "同保險期間",
+   "currency": "新台幣",
+   "kind": "附約",
+   "cover": [
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/108/140",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2466",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2467",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽新日溢幸福住院日額健康保險",
+   "code": "1NHI",
+   "summary": "日額給付，補貼住院病房或照顧費用",
+   "age": "0~75歲，續保至85歲之保單年度末",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "1年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "住院日額",
+    "門診醫療",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/101/372",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5208",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8447",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5439"
+  },
+  {
+   "name": "南山人壽新定期壽險",
+   "code": "NTL2",
+   "summary": "依自身需求選擇繳費年期",
+   "age": "10年期:15足歲~60歲/20年期:15足歲~55歲/30年期:15足歲~45歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20/30年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/108/145",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2804",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2805",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2806"
+  },
+  {
+   "name": "南山人壽新定期壽險附約",
+   "code": "NTR2",
+   "summary": "依自身需求選擇繳費年期",
+   "age": "6、10年期:15足歲~60歲/20年期:15足歲~55歲/30年期:15足歲~45歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "6/10/20/30年",
+   "currency": "新台幣",
+   "kind": "附約",
+   "cover": [
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/108/171",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2807",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2808",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽新康順終身保險",
+   "code": "20NNPL",
+   "summary": "貼心豁免保險費，保障持續不中斷",
+   "age": "0歲~60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能",
+    "意外身故",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/135/143",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2897",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2898",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2899"
+  },
+  {
+   "name": "南山人壽新福愛小額終身壽險",
+   "code": "MPL3",
+   "summary": "保費較一般終身壽險低，最低投保金額10萬，輕鬆擁有小額終身壽險",
+   "age": "6年期:0歲~82歲/10年期:0歲~72歲/20年期:0歲~60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "6/10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/109/402",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6206",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6222",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6223"
+  },
+  {
+   "name": "南山人壽溢心守護2醫療保險",
+   "code": "HPHI2",
+   "summary": "8項特殊醫材補助，減輕經濟負擔",
+   "age": "10年期:0歲~70歲/20年期:0歲~60歲/30年期:0歲~50歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20/30年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "住院日額",
+    "住院手術",
+    "醫材補助",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/103/114",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2484",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2485",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2486"
+  },
+  {
+   "name": "南山人壽溢同安心2手術醫療保險",
+   "code": "HPSI2",
+   "summary": "手術達1610項，非表列具協議機制",
+   "age": "10年:0歲~70歲/20年:0歲~65歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "住院手術",
+    "門診手術",
+    "特定處置",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/103/124",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3641",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3642",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5034"
+  },
+  {
+   "name": "南山人壽溢帆風順2保險",
+   "code": "HWPA2",
+   "summary": "水陸航空意外身故/完全失能保障加倍",
+   "age": "6、10年期:16歲~70歲/20年期:16歲~60歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "6/10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能",
+    "意外失能",
+    "意外骨折",
+    "特定交通事故",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/135/367",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/4982",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5038",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5039"
+  },
+  {
+   "name": "南山人壽溢起堅齒定期保險",
+   "code": "TKI",
+   "summary": "提供牙冠、固定/活動義齒、植牙保險金",
+   "age": "20歲~50歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "15年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能",
+    "豁免保險費",
+    "義齒給付",
+    "植牙",
+    "牙冠"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/105/325",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3248",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3249",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3250"
+  },
+  {
+   "name": "南山人壽溢路陪伴長期照顧健康保險",
+   "code": "HTLTC",
+   "summary": "長期照顧/完全失能分期金按次增加2%",
+   "age": "10年期:15足歲~65歲/20年期:15足歲~60歲/30年期:15足歲~50歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20/30年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "完全失能",
+    "長期照顧",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/133/149",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2890",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2891",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2892"
+  },
+  {
+   "name": "南山人壽照亮幸福長期照顧保險",
+   "code": "1LTC",
+   "summary": "整筆給付好安心，分期給付長照免煩惱",
+   "age": "15足歲~65歲，續保不得超過75歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "1年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "身故",
+    "完全失能",
+    "長期照顧",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/133/108",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2857",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2858",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2859"
+  },
+  {
+   "name": "南山人壽實健溢百住院醫療終身保險",
+   "code": "WEHS",
+   "summary": "74歲前定額給付，74歲(含)後為實支實付，滿足高齡保障需求",
+   "age": "10年期:0歲~70歲/20年期:0歲~60歲/30年期:0歲~50歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20/30年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "癌症住院",
+    "醫院各項雜費",
+    "住院日額",
+    "住院手術",
+    "門診手術",
+    "門診醫療",
+    "醫材補助",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/102/491",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10920",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10966",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10965"
+  },
+  {
+   "name": "南山人壽實現幸福部分負擔住院醫療健康保險附約",
+   "code": "1HSCO",
+   "summary": "部分負擔設計，讓您減輕保費負擔",
+   "age": "0歲～70歲，續保至85歲之保單年度末",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "1年",
+   "currency": "新台幣",
+   "kind": "附約",
+   "cover": [
+    "醫院各項雜費",
+    "住院日額",
+    "住院手術",
+    "門診手術",
+    "住院關懷",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/102/106",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2468",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2469",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽實踐幸福住院醫療健康保險附約",
+   "code": "1HS",
+   "summary": "採實支實付/日額給付型擇高給付",
+   "age": "0歲~65歲，續保至75歲之保單年度末",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "1年",
+   "currency": "新台幣",
+   "kind": "附約",
+   "cover": [
+    "醫院各項雜費",
+    "住院日額",
+    "門診手術",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/102/105",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2470",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/2471",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽滿溢久久2癌症醫療健康保險",
+   "code": "HCAB2",
+   "summary": "提供首次罹癌、癌症住院及化/放療保障",
+   "age": "0歲~70歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "癌症給付",
+    "癌症門診",
+    "癌症住院",
+    "住院日額",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/126/308",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3666",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3668",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3669"
+  },
+  {
+   "name": "南山人壽精美好美元精選傷病定期保險",
+   "code": "UD",
+   "summary": "32項精選傷病，一次給付",
+   "age": "0歲~60歲",
+   "payMethod": "年繳",
+   "payPeriod": "6年",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能",
+    "精選傷病",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/125/358",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/4980",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/7973",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5027"
+  },
+  {
+   "name": "南山人壽精彩雙保精選傷病定期保險",
+   "code": "TED35",
+   "summary": "41項精選傷病，依不同程度提供保障，保障35年滿期一筆給付，可享資金靈活運用",
+   "age": "10/20年期:16歲~55歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能",
+    "精選傷病",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/125/419",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8102",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8111",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8112"
+  },
+  {
+   "name": "南山人壽精選傷病定期保險(2)",
+   "code": "TED",
+   "summary": "41項精選傷病，依不同程度提供保障",
+   "age": "10年期:0歲~60歲/20年期:0歲~50歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能",
+    "精選傷病",
+    "外溢回饋",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/125/130",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3649",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3650",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3654"
+  },
+  {
+   "name": "南山人壽網路投保安心旅行平安保險",
+   "code": "NESTA",
+   "summary": "即刻救援，即買即保",
+   "age": "18足歲~80足歲",
+   "payMethod": "本人信用卡",
+   "payPeriod": "1次繳費",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "意外身故",
+    "意外失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/eCommerce/rwd/TA/product#introduce",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽網路投保安心海外突發疾病醫療健康保險附加條款",
+   "code": "NESOHS",
+   "summary": "海外限定_門急診住院好安心",
+   "age": "18足歲~80足歲",
+   "payMethod": "本人信用卡",
+   "payPeriod": "1次繳費",
+   "currency": "",
+   "kind": "附約",
+   "cover": [
+    "海外突發疾病住院",
+    "海外突發疾病返國住院",
+    "海外突發疾病門診",
+    "海外突發疾病急診"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/eCommerce/rwd/TA/product#introduce",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽網路投保安心傷害醫療費用給付附加條款",
+   "code": "NESMR",
+   "summary": "海外限定_意外受傷有保障",
+   "age": "18足歲~80足歲",
+   "payMethod": "本人信用卡",
+   "payPeriod": "1次繳費",
+   "currency": "",
+   "kind": "附約",
+   "cover": [
+    "意外傷害醫療"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/eCommerce/rwd/TA/product#introduce",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽網路投保iLike3C特定手術健康保險附約",
+   "code": "E3C",
+   "summary": "",
+   "age": "18足歲~55歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "1年期",
+   "currency": "",
+   "kind": "附約",
+   "cover": [
+    "特定手術",
+    "特定處置"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/eCommerce/rwd/ECPA1AE3C/product#introduce",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽網路投保iLike依靠住院日額健康保險",
+   "code": "EHI",
+   "summary": "住院醫療保障最佳輔助",
+   "age": "18足歲~55歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "1年期",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "住院日額",
+    "門診醫療"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/eCommerce/rwd/EHI/product#introduce",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽網路投保iLike相守長期照顧健康保險",
+   "code": "ELTC",
+   "summary": "超值長照基本款",
+   "age": "18足歲~55歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "1年期",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "完全失能",
+    "長期照顧"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/eCommerce/rwd/ELTC/product#introduce",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽網路投保iLike相挺傷害保險",
+   "code": "ECPA1",
+   "summary": "通勤專屬意外防護",
+   "age": "18足歲~64歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "1年期",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "意外身故",
+    "意外失能",
+    "意外骨折",
+    "意外燒燙傷",
+    "特定交通事故"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/eCommerce/rwd/ECPA1A_ECPA1B_ECPA1C/product#introduce",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽輕鬆陪伴長期照顧健康保險",
+   "code": "FLTC",
+   "summary": "提供豁免保險費機制，保障持續不中斷",
+   "age": "10年期:15足歲~70歲/20年期:15足歲~60歲/30年期:15足歲~50歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "10/20/30年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "完全失能",
+    "長期照顧",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/133/165",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/4086",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/4087",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/4093"
+  },
+  {
+   "name": "南山人壽銀行保險保費融資批註條款(B12)",
+   "code": "BPFEB12",
+   "summary": "適用於STTL9",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽銀行保險保費融資批註條款(B13)",
+   "code": "BPFEB13",
+   "summary": "適用於U1P10E4",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽銀行保險保費融資批註條款(B15)",
+   "code": "BPFEB15",
+   "summary": "適用於U1P10EV",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽銀行保險保費融資批註條款(B16)",
+   "code": "BPFEB16",
+   "summary": "適用於BTPL4",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽銀行保險保費融資批註條款(B18)",
+   "code": "BPFEB18",
+   "summary": "適用於BYUPL21",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽銀行保險保費融資批註條款(B4)",
+   "code": "BPFEB4",
+   "summary": "適用於SULV、BYUPL11(限躉繳)、U1P11E2、STL6、BUL6(限躉繳)、U1P10E2、STTL8、BYUPL15(限躉繳)、STL7",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽銀行保險保費融資批註條款(B6)",
+   "code": "BPFEB6",
+   "summary": "適用於U1P10E3",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽銀行保險保費融資批註條款(B8)",
+   "code": "BPFEB8",
+   "summary": "適用於BYUPL19",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽銀行保險保費融資批註條款(B9)",
+   "code": "BPFEB9",
+   "summary": "適用於STL8",
+   "age": "",
+   "payMethod": "",
+   "payPeriod": "",
+   "currency": "",
+   "kind": "批註條款",
+   "cover": [
+    "其他給付"
+   ],
+   "url": "",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽增多鑽利率變動型終身保險（定期給付型）",
+   "code": "STL8",
+   "summary": "",
+   "age": "0歲~88歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "增值回饋分享金",
+    "身故",
+    "完全失能",
+    "大眾運輸意外身故或喪葬費用"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/119/506",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11563",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11564",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11565"
+  },
+  {
+   "name": "南山人壽增享心安保險",
+   "code": "2TRSD",
+   "summary": "癌症及二項腦部退化性疾病保障",
+   "age": "16歲~65歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "2年",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能",
+    "癌症給付",
+    "特定疾病"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/126/392",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5823",
+   "terms": "",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5841"
+  },
+  {
+   "name": "南山人壽增美康祥美元終身保險",
+   "code": "2URSD2",
+   "summary": "提供3項特定疾病保障，保險金整筆給付",
+   "age": "16歲~65歲",
+   "payMethod": "年繳",
+   "payPeriod": "2年",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "完全失能",
+    "癌症給付",
+    "特定疾病"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/126/138",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3025",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3026",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3027"
+  },
+  {
+   "name": "南山人壽樂享百歲美元利率變動型還本終身保險(定期給付型)",
+   "code": "ARUE3",
+   "summary": "提供4種繳費年期，保障至保險年齡達100歲之保單年度末",
+   "age": "3年期:0歲~62歲/6年期:0歲~ 59歲/10年期:0歲~55歲/20年期:0歲~45歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "3/6/10/20年",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "增值回饋分享金",
+    "生存還本金",
+    "身故",
+    "完全失能",
+    "豁免保險費"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/111/498",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11222",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11236",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/11232"
+  },
+  {
+   "name": "南山人壽樂享健康2健康保險附約",
+   "code": "SDLR2",
+   "summary": "22項嚴重特定傷病暨2項特定障礙保障",
+   "age": "0歲~65歲",
+   "payMethod": "年繳/半年繳/季繳/月繳",
+   "payPeriod": "20年",
+   "currency": "新台幣",
+   "kind": "附約",
+   "cover": [
+    "特定傷病"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/105/142",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3597",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3596",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽樂活洋溢醫療終身保險",
+   "code": "TPHI5",
+   "summary": "",
+   "age": "0歲~60歲",
+   "payMethod": "年繳",
+   "payPeriod": "10年期",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "住院日額",
+    "住院手術",
+    "門診手術",
+    "特定處置",
+    "豁免保險費",
+    "未住院鼓勵"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/122/156",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3068",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3069",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/3070"
+  },
+  {
+   "name": "南山人壽優利成雙利率變動型還本終身保險（定期給付型）",
+   "code": "2BTE6",
+   "summary": "",
+   "age": "0歲~78歲",
+   "payMethod": "年繳、半年繳、季繳、月繳",
+   "payPeriod": "2年期",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "增值回饋分享金",
+    "生存還本金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/119/483",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10607",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10608",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/10609"
+  },
+  {
+   "name": "南山人壽穩助糖醫療保險",
+   "code": "E1DH",
+   "summary": "糖友專屬-健康醫療保險",
+   "age": "30歲~64歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "1年期",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "意外身故",
+    "住院手術",
+    "門診手術",
+    "門診醫療",
+    "住院關懷",
+    "外溢回饋"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/eCommerce/rwd/E1DH/product",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽鑫富美利2美元利率變動型年金保險(甲型)",
+   "code": "AUISA2",
+   "summary": "保證金額年金型設計，安心退休免煩惱",
+   "age": "0歲~80歲",
+   "payMethod": "躉繳",
+   "payPeriod": "-",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "返還年金保單價值準備金或基本保費",
+    "年金"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/112/403",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6205",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6224",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/6225"
+  },
+  {
+   "name": "南山人壽鑫富臻保變額壽險",
+   "code": "RVLRP",
+   "summary": "分期繳交目標保險費，彈性繳交超額保險費(定期/不定期)，月撥回機制(不保證撥回資產金額)",
+   "age": "15足歲~75歲",
+   "payMethod": "年繳/半年繳/季繳/月繳/定期增額/不定期增額",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "完全失能",
+    "返還保單帳戶價值"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/134/417",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/7980",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/7984",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/7985"
+  },
+  {
+   "name": "南山人壽鑫富雙享外幣變額壽險",
+   "code": "URVLSP",
+   "summary": "月撥回機制(不保證撥回資產金額)，資金靈活運用，自第6保單年度起享有加值給付",
+   "age": "15足歲~80歲",
+   "payMethod": "躉繳/不定期增額",
+   "payPeriod": "-",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "完全失能",
+    "返還保單帳戶價值"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/134/416",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/7646",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/7651",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/7652"
+  },
+  {
+   "name": "南山人壽鑫富雙享變額壽險",
+   "code": "RVLSP",
+   "summary": "月撥回機制(不保證撥回資產金額)，資金靈活運用，自第6保單年度起享有加值給付",
+   "age": "15足歲~80歲",
+   "payMethod": "躉繳/不定期增額",
+   "payPeriod": "-",
+   "currency": "新台幣",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "身故",
+    "完全失能",
+    "返還保單帳戶價值"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/134/415",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/7644",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/7649",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/7650"
+  },
+  {
+   "name": "南山人壽鑫福保美元利率變動型終身壽險（定期給付型）",
+   "code": "BYUPL21",
+   "summary": "",
+   "age": "躉繳：0~80歲 / 2年期：0~78歲 / 6年期：0~75歲",
+   "payMethod": "躉繳 / 年繳、半年繳、季繳、月繳",
+   "payPeriod": "躉繳 / 2年期 / 6年期",
+   "currency": "美元",
+   "kind": "主約",
+   "cover": [
+    "祝壽保險金",
+    "增值回饋分享金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlife/product/120/524",
+   "dm": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12227",
+   "terms": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12228",
+   "notice": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12229"
+  },
+  {
+   "name": "南山人壽Full樂一年期微型定期壽險",
+   "code": "FRMTL",
+   "summary": "照顧經濟弱勢與特定族群，個人即可投保",
+   "age": "20足歲~60歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "1年期",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/public_promotion/subject/Fundrich/FRMTL.html#tab-2",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽Full樂平安小額傷害保險附約",
+   "code": "FRPAR",
+   "summary": "小額投保，傷害保障加價購",
+   "age": "20足歲~65歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "1年期",
+   "currency": "",
+   "kind": "附約",
+   "cover": [
+    "意外身故",
+    "意外失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/public_promotion/subject/Fundrich/FRMPL_FRPAR.html",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽Full樂安心定期壽險",
+   "code": "FRTL",
+   "summary": "期滿續保，愛不中斷",
+   "age": "5年期:20足歲~64歲/20年期:20足歲~51歲/保障至70歲之保單年度末:20足歲~64歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "5年期/20年期/保障至70歲之保單年度末",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/public_promotion/subject/Fundrich/FRTL.html",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽Full樂無憂一年期重大疾病健康保險（甲型）",
+   "code": "FR1DD",
+   "summary": "重疾保障七合一",
+   "age": "20足歲~60歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "1年期",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "重大疾病"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/public_promotion/subject/Fundrich/FR1DD_FRTDD.html",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽Full樂無憂重大疾病定期健康保險（甲型）",
+   "code": "FRTDD",
+   "summary": "重疾保障七合一",
+   "age": "20足歲~51歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "20年期",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "重大疾病"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/public_promotion/subject/Fundrich/FR1DD_FRTDD.html",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽Full樂微型傷害保險",
+   "code": "FRMPA",
+   "summary": "照顧經濟弱勢與特定身分族群，提供基本意外傷害保障",
+   "age": "20足歲~55歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "1年期",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "意外身故",
+    "意外失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/public_promotion/subject/Fundrich/FRMPA_FRMMR.html#tab-2",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽Full樂微型傷害醫療保險附約",
+   "code": "FRMMR",
+   "summary": "減少意外受傷的醫療費用衝擊",
+   "age": "20足歲~55歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "1年期",
+   "currency": "",
+   "kind": "附約",
+   "cover": [
+    "意外傷害醫療"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/public_promotion/subject/Fundrich/FRMPA_FRMMR.html#tab-2",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽Full樂滿愛小額終身壽險",
+   "code": "FRMPL",
+   "summary": "小額投保，終身保障",
+   "age": "6年期:20足歲~72歲/20年期:20足歲~60歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "6年期/20年期",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "滿期保險金",
+    "身故",
+    "完全失能"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/public_promotion/subject/Fundrich/FRMPL_FRPAR.html",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  },
+  {
+   "name": "南山人壽iLike享富利率變動型年金保險（甲型）",
+   "code": "ECISA3RP",
+   "summary": "穩健累積好easy，繳費彈性好靈活",
+   "age": "18足歲~64歲",
+   "payMethod": "本人信用卡/活期帳戶",
+   "payPeriod": "年金給付開始日前皆可繳費",
+   "currency": "",
+   "kind": "主約",
+   "cover": [
+    "返還年金保單價值準備金或基本保費",
+    "年金"
+   ],
+   "url": "https://www.nanshanlife.com.tw/nanshanlifehttps://www.nanshanlife.com.tw/eCommerce/rwd/ECISA3RP_ECISA3SP/product#introduce",
+   "dm": "",
+   "terms": "",
+   "notice": ""
+  }
+ ]
+}
