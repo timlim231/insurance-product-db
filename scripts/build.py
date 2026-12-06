@@ -50,6 +50,9 @@ def from_text(text):
     return [(clean(m.group(1)), m.group(2)) for m in LINE.finditer(text)]
 
 
+NAME_OK = re.compile(r"^[^：:%％≦≧<>=，。；]{5,70}?(保險|附約|條款|壽險|年金|保單)(\([^()]{1,20}\)|（[^（）]{1,20}）|[甲乙丙丁]型|[A-Z]型|\d{2,3})*$")
+
+
 def parse(path):
     if path.suffix == ".pdf":
         import pdfplumber
@@ -61,7 +64,7 @@ def parse(path):
         rows = from_text(path.read_text())
     out, seen = [], set()
     for name, code in rows:
-        if len(name) < 4 or NOISE.search(name):
+        if len(name) < 4 or NOISE.search(name) or not NAME_OK.match(name):
             continue
         key = code or name
         if key in seen:

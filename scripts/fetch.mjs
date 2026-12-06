@@ -21,7 +21,7 @@ const report = {};
 async function links(page) {
   return page.evaluate(() =>
     [...document.querySelectorAll("a[href]")].map(a => ({
-      text: (a.innerText || a.getAttribute("title") || a.getAttribute("aria-label") || "").replace(/\s+/g, " ").trim(),
+      text: (a.innerText || a.textContent || a.getAttribute("title") || a.getAttribute("aria-label") || "").replace(/\s+/g, " ").trim(),
       href: a.href,
     })).filter(l => l.href.startsWith("http")));
 }
@@ -38,7 +38,7 @@ async function discover(page, c) {
   let frontier = [c.home];
   for (let depth = 0; depth < 3 && frontier.length; depth++) {
     const next = [];
-    for (const url of frontier.slice(0, 12)) {
+    for (const url of frontier.slice(0, 25)) {
       if (seen.has(url)) continue;
       seen.add(url);
       try { await open(page, url); } catch { continue; }
