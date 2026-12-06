@@ -32,7 +32,9 @@ async function open(page, url) {
 }
 
 // 在 home 及其「資訊公開」類子頁（最多兩層）找目標連結
+let trace = [];
 async function discover(page, c) {
+  trace = [];
   const host = new URL(c.home).hostname.split(".").slice(-3).join(".");
   const seen = new Set();
   let frontier = [c.home];
@@ -41,8 +43,12 @@ async function discover(page, c) {
     for (const url of frontier.slice(0, 25)) {
       if (seen.has(url)) continue;
       seen.add(url);
-      try { await open(page, url); } catch { continue; }
+      let resp = null;
+      try { resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 }); await page.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => {}); }
+      catch (e) { trace.push({ url, err: String(e).slice(0, 120) }); continue; }
       const ls = await links(page);
+      trace.push({ url, status: resp?.status(), title: (await page.title()).slice(0, 40), links: ls.length,
+        hubs: ls.filter(l => HUB.test(l.text)).slice(0, 5).map(l => l.text.slice(0, 20)) });
       const hit = ls.find(l => TARGET.test(l.text));
       if (hit) return hit.href;
       for (const l of ls) if (HUB.test(l.text) && l.href.includes(host) && !seen.has(l.href)) next.push(l.href);
@@ -56,7 +62,7 @@ for (const c of companies) {
   const page = await ctx.newPage();
   try {
     const url = c.pdfUrl || (await discover(page, c));
-    if (!url) { report[c.id] = { ok: false, reason: "找不到預定附加費用率連結" }; continue; }
+    if (!url) { report[c.id] = { ok: false, reason: "找不到預定附加費用率連結", trace }; continue; }
     const res = await ctx.request.get(encodeURI(decodeURI(url)), { timeout: 90000 });
     const type = res.headers()["content-type"] || "";
     const body = await res.body();
