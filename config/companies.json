@@ -18,13 +18,18 @@
    "id": "fubon",
    "short": "富邦",
    "name": "富邦人壽",
-   "home": "https://www.fubon.com/life/investor/public-info1"
+   "home": "https://www.fubon.com/life/investor/public-info1",
+   "clicks": [
+    "保險商品",
+    "預定附加費用率"
+   ],
+   "fallbackPdf": "https://www.fubon.com/life/api/v1/files/13655/open/預定附加費用率.pdf"
   },
   {
    "id": "taiwanlife",
    "short": "台灣",
    "name": "台灣人壽",
-   "home": "https://www.taiwanlife.com/"
+   "home": "https://www.taiwanlife.com/AboutUs-public-info-info-insurance"
   },
   {
    "id": "kgi",
@@ -74,7 +79,8 @@
    "id": "yuanta",
    "short": "元大",
    "name": "元大人壽",
-   "home": "https://www.yuantalife.com.tw/"
+   "home": "https://www.yuantalife.com.tw/",
+   "pdfUrl": "https://www.yuantalife.com.tw/api/api/resource/pdf/12. 預定附加費用率.pdf"
   },
   {
    "id": "aia",
@@ -105,7 +111,8 @@
    "id": "twfhc",
    "short": "臺銀",
    "name": "臺銀人壽",
-   "home": "https://www.twfhclife.com.tw/%e4%bf%9d%e9%9a%aa%e6%a5%ad%e8%b3%87%e8%a8%8a%e5%85%ac%e9%96%8b%e8%aa%aa%e6%98%8e/"
+   "home": "https://www.twfhclife.com.tw/%e4%bf%9d%e9%9a%aa%e6%a5%ad%e8%b3%87%e8%a8%8a%e5%85%ac%e9%96%8b%e8%aa%aa%e6%98%8e/",
+   "pdfUrl": "https://www.twfhclife.com.tw/wp-content/uploads/5-12.pdf"
   },
   {
    "id": "firstlife",
@@ -117,7 +124,10 @@
    "id": "tcblife",
    "short": "合庫",
    "name": "合作金庫人壽",
-   "home": "https://my.tcb-life.com.tw/"
+   "home": "https://my.tcb-life.com.tw/public-info",
+   "clicks": [
+    "保險商品"
+   ]
   },
   {
    "id": "post",

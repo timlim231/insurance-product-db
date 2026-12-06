@@ -8,7 +8,7 @@ const only = process.argv.slice(2);
 const companies = cfg.companies.filter(c => !only.length || only.includes(c.id));
 mkdirSync("data/raw", { recursive: true });
 
-const TARGET = /預定附加費用率|附加費用率/;
+const TARGET = /預定附加費用?率/;
 const HUB = /資訊公開|公開資訊|商品資訊|保險商品|商品相關|各項保險商品|公開揭露/;
 const SKIP = /軍人|盡職治理|政府資訊|觀測站|問卷|公司治理|財務/;
 const HUB_HREF = /public-?info|publicinfo|info-declaration|disclosure|opendata|information_publish|infopublic/i;
@@ -37,6 +37,20 @@ async function open(page, url) {
 let trace = [];
 async function discover(page, c) {
   trace = [];
+  if (c.clicks) {
+    try {
+      await page.goto(c.home, { waitUntil: "domcontentloaded", timeout: 45000 });
+      await page.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => {});
+      await page.waitForTimeout(2000);
+      for (const t of c.clicks) {
+        await page.evaluate(t => { const el = [...document.querySelectorAll("*")].filter(e => e.children.length === 0 && e.textContent.trim() === t).pop(); (el?.closest("button,[role=button],a,li") || el)?.click(); }, t);
+        await page.waitForTimeout(2000);
+      }
+      const hits = [...new Set((await links(page)).filter(l => TARGET.test(l.text)).map(l => l.href))];
+      trace.push({ url: c.home, clicks: c.clicks, hits: hits.length });
+      if (hits.length) return hits.slice(0, 4);
+    } catch (e) { trace.push({ url: c.home, err: String(e).slice(0, 120) }); }
+  }
   const host = new URL(c.home).hostname.split(".").slice(-3).join(".");
   const seen = new Set();
   let frontier = [c.home];
@@ -64,7 +78,7 @@ async function discover(page, c) {
 for (const c of companies) {
   const page = await ctx.newPage();
   try {
-    const urls = c.pdfUrl ? [c.pdfUrl] : await discover(page, c);
+    const urls = c.pdfUrl ? [c.pdfUrl] : ((await discover(page, c)) || (c.fallbackPdf ? [c.fallbackPdf] : null));
     if (!urls) { report[c.id] = { ok: false, reason: "找不到預定附加費用率連結", trace }; continue; }
     const files = [];
     for (const [i, url] of urls.entries()) {
