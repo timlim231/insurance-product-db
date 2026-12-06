@@ -14,11 +14,15 @@ companies = json.loads((ROOT / "config" / "companies.json").read_text())["compan
 
 CODE = re.compile(r"^[A-Z][A-Z0-9]{1,11}$|^[0-9]{1,3}[A-Z][A-Z0-9]{0,9}$")
 PRODUCT_WORD = re.compile(r"保險|附約|附加條款|批註條款|壽險|年金")
-NOISE = re.compile(r"商品名稱|中文名稱|英文名稱|代表年齡|費用率|頁次|^無$")
+NOISE = re.compile(r"^(壽險|健康險|意外險|傷害險|年金險|投資型)[-－]|商品名稱|中文名稱|英文名稱|代表年齡|費用率|頁次|^無$")
+
+
+VARIANT = re.compile(r"\((含)?(集體投保彙繳保件|高保額保件|集體彙繳件|彙繳件)[^()]*\)")
 
 
 def clean(s):
-    return re.sub(r"\s+", "", s or "").replace("（", "(").replace("）", ")")
+    s = re.sub(r"\s+", "", s or "").replace("（", "(").replace("）", ")")
+    return VARIANT.sub("", s)
 
 
 def is_code(s):
@@ -69,10 +73,12 @@ def parse(path):
             name, code = m.group(1), m.group(2)
         if len(name) < 4 or NOISE.search(name) or not NAME_OK.match(name):
             continue
-        key = code or name
-        if key in seen:
+        if name in seen:
+            prev = next(o for o in out if o["name"] == name)
+            if code and (not prev["code"] or (prev["code"][0].isdigit() and not code[0].isdigit())):
+                prev["code"] = code
             continue
-        seen.add(key)
+        seen.add(name)
         out.append({"name": name, "code": code})
     return out
 
@@ -103,7 +109,7 @@ def main():
         items, keys = [], set()
         for f in files:
             for it in parse(f):
-                k = it["code"] or it["name"]
+                k = it["name"]
                 if k not in keys:
                     keys.add(k); items.append(it)
         if len(items) < 5:            # 解析失敗時不要把整家誤判成停售
@@ -112,7 +118,7 @@ def main():
         first_run = c["id"] not in comp_state
         current = set()
         for it in items:
-            pid = f"{c['id']}|{it['code'] or it['name']}"
+            pid = f"{c['id']}|{it['name']}"
             current.add(pid)
             p = prods.get(pid)
             if p is None:
