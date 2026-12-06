@@ -1,6 +1,6 @@
-cardif: 200 筆現售
-chubb: 78 筆現售
-pcalife: 335 筆現售
-firstlife: 202 筆現售
+cardif: 132 筆現售
+chubb: 54 筆現售
+pcalife: 234 筆現售
+firstlife: 141 筆現售
 post: 17 筆現售
-總計現售 832 筆，5 家
+總計現售 578 筆，5 家

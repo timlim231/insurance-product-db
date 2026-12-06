@@ -1,0 +1,7619 @@
+{
+ "products": {
+  "cardif|法商法國巴黎人壽團體一年定期壽險": {
+   "id": "cardif|法商法國巴黎人壽團體一年定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽團體一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽一年定期壽險": {
+   "id": "cardif|法商法國巴黎人壽一年定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽新一年定期壽險": {
+   "id": "cardif|法商法國巴黎人壽新一年定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽新一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽借貸團體一年定期壽險": {
+   "id": "cardif|法商法國巴黎人壽借貸團體一年定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽借貸團體一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽信用卡持卡人團體一年定期壽險": {
+   "id": "cardif|法商法國巴黎人壽信用卡持卡人團體一年定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽信用卡持卡人團體一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽新福企滿貸定期壽險": {
+   "id": "cardif|法商法國巴黎人壽新福企滿貸定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽新福企滿貸定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽新福企滿貸遞減定期壽險": {
+   "id": "cardif|法商法國巴黎人壽新福企滿貸遞減定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽新福企滿貸遞減定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽活力保定期壽險": {
+   "id": "cardif|法商法國巴黎人壽活力保定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽活力保定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽活力成家定期壽險": {
+   "id": "cardif|法商法國巴黎人壽活力成家定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽活力成家定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽網路投保一年定期壽險": {
+   "id": "cardif|法商法國巴黎人壽網路投保一年定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽網路投保一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽享e通小額終身壽險": {
+   "id": "cardif|法商法國巴黎人壽享e通小額終身壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽享e通小額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽鴻運旺旺來終身壽險(定期給付型)": {
+   "id": "cardif|法商法國巴黎人壽鴻運旺旺來終身壽險(定期給付型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽鴻運旺旺來終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽鴻運雙享終身保險(定期給付型)": {
+   "id": "cardif|法商法國巴黎人壽鴻運雙享終身保險(定期給付型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽鴻運雙享終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽豐收雙享終身保險(定期給付型)": {
+   "id": "cardif|法商法國巴黎人壽豐收雙享終身保險(定期給付型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽豐收雙享終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽保e通定期壽險": {
+   "id": "cardif|法商法國巴黎人壽保e通定期壽險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽保e通定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽鴻運滿億分紅終身保險(定期給付型)": {
+   "id": "cardif|法商法國巴黎人壽鴻運滿億分紅終身保險(定期給付型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽鴻運滿億分紅終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽美吉鴻運外幣分紅終身壽險(定期給付型)": {
+   "id": "cardif|法商法國巴黎人壽美吉鴻運外幣分紅終身壽險(定期給付型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽美吉鴻運外幣分紅終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽無憂護家定期保險": {
+   "id": "cardif|法商法國巴黎人壽無憂護家定期保險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽無憂護家定期保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽珍美鴻運外幣分紅終身壽險(定期給付型)": {
+   "id": "cardif|法商法國巴黎人壽珍美鴻運外幣分紅終身壽險(定期給付型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽珍美鴻運外幣分紅終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽鴻運滿滿分紅終身保險(定期給付型)": {
+   "id": "cardif|法商法國巴黎人壽鴻運滿滿分紅終身保險(定期給付型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽鴻運滿滿分紅終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽新傷害保險": {
+   "id": "cardif|法商法國巴黎人壽新傷害保險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽新傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽團體傷害保險": {
+   "id": "cardif|法商法國巴黎人壽團體傷害保險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽團體傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽團體傷害醫療保險給付附加條款": {
+   "id": "cardif|法商法國巴黎人壽團體傷害醫療保險給付附加條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽團體傷害醫療保險給付附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽借貸團體加值傷害保險(甲型、乙型、丙型、丁型)": {
+   "id": "cardif|法商法國巴黎人壽借貸團體加值傷害保險(甲型、乙型、丙型、丁型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽借貸團體加值傷害保險(甲型、乙型、丙型、丁型)",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽借貸團體傷害保險甲型": {
+   "id": "cardif|法商法國巴黎人壽借貸團體傷害保險甲型",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽借貸團體傷害保險甲型",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽新傷害保險附約": {
+   "id": "cardif|法商法國巴黎人壽新傷害保險附約",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽新傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽借貸保險意外傷害給付附加條款": {
+   "id": "cardif|法商法國巴黎人壽借貸保險意外傷害給付附加條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽借貸保險意外傷害給付附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽得意人生意外傷害保險附約": {
+   "id": "cardif|法商法國巴黎人壽得意人生意外傷害保險附約",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽得意人生意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽一年定期意外傷害保險附約": {
+   "id": "cardif|法商法國巴黎人壽一年定期意外傷害保險附約",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽一年定期意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽網路投保傷害保險附約": {
+   "id": "cardif|法商法國巴黎人壽網路投保傷害保險附約",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽網路投保傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽享e通小額傷害保險附約": {
+   "id": "cardif|法商法國巴黎人壽享e通小額傷害保險附約",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽享e通小額傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "小額終老",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽放心保倍一年定期意外傷害保險附約": {
+   "id": "cardif|法商法國巴黎人壽放心保倍一年定期意外傷害保險附約",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽放心保倍一年定期意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽福氣保倍三年定期意外傷害保險附約": {
+   "id": "cardif|法商法國巴黎人壽福氣保倍三年定期意外傷害保險附約",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽福氣保倍三年定期意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "定期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽團體住院醫療保險附約": {
+   "id": "cardif|法商法國巴黎人壽團體住院醫療保險附約",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽團體住院醫療保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽住院醫療保險(甲、乙、丙型)": {
+   "id": "cardif|法商法國巴黎人壽住院醫療保險(甲、乙、丙型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽住院醫療保險(甲、乙、丙型)",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽團體癌症暨嚴重全身性紅斑性狼瘡腎病變保險": {
+   "id": "cardif|法商法國巴黎人壽團體癌症暨嚴重全身性紅斑性狼瘡腎病變保險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽團體癌症暨嚴重全身性紅斑性狼瘡腎病變保險",
+   "code": "",
+   "tags": [
+    "癌症"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽團體一年重大疾病保險(甲型)": {
+   "id": "cardif|法商法國巴黎人壽團體一年重大疾病保險(甲型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽團體一年重大疾病保險(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽一年定期重大疾病健康保險(甲型)": {
+   "id": "cardif|法商法國巴黎人壽一年定期重大疾病健康保險(甲型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽一年定期重大疾病健康保險(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽借貸團體一年暫時喪失工作能力保險": {
+   "id": "cardif|法商法國巴黎人壽借貸團體一年暫時喪失工作能力保險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽借貸團體一年暫時喪失工作能力保險",
+   "code": "",
+   "tags": [
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽住院醫療暨門診給付健康保險附約": {
+   "id": "cardif|法商法國巴黎人壽住院醫療暨門診給付健康保險附約",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽住院醫療暨門診給付健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽借貸團體一年定期重大疾病健康保險附約(甲型)": {
+   "id": "cardif|法商法國巴黎人壽借貸團體一年定期重大疾病健康保險附約(甲型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽借貸團體一年定期重大疾病健康保險附約(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽團體住院醫療日額保險": {
+   "id": "cardif|法商法國巴黎人壽團體住院醫療日額保險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽團體住院醫療日額保險",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽癌症暨嚴重全身性紅斑性狼瘡腎病變健康保險附約": {
+   "id": "cardif|法商法國巴黎人壽癌症暨嚴重全身性紅斑性狼瘡腎病變健康保險附約",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽癌症暨嚴重全身性紅斑性狼瘡腎病變健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽一年定期重大疾病健康保險附約(甲型)": {
+   "id": "cardif|法商法國巴黎人壽一年定期重大疾病健康保險附約(甲型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽一年定期重大疾病健康保險附約(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽一年定期重大疾病健康保險附約(乙型)": {
+   "id": "cardif|法商法國巴黎人壽一年定期重大疾病健康保險附約(乙型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽一年定期重大疾病健康保險附約(乙型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽愛e通一年定期重大疾病健康保險(甲型)": {
+   "id": "cardif|法商法國巴黎人壽愛e通一年定期重大疾病健康保險(甲型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽愛e通一年定期重大疾病健康保險(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽愛e通二十年定期重大疾病健康保險(甲型)": {
+   "id": "cardif|法商法國巴黎人壽愛e通二十年定期重大疾病健康保險(甲型)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽愛e通二十年定期重大疾病健康保險(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽愛有靠３防癌三年定期健康保險": {
+   "id": "cardif|法商法國巴黎人壽愛有靠３防癌三年定期健康保險",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽愛有靠３防癌三年定期健康保險",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽提前給付批註條款": {
+   "id": "cardif|法商法國巴黎人壽提前給付批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽提前給付批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽團體保險續保批註條款": {
+   "id": "cardif|法商法國巴黎人壽團體保險續保批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽團體保險續保批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽債權債務範圍內受益人指定及其處分權批註條款": {
+   "id": "cardif|法商法國巴黎人壽債權債務範圍內受益人指定及其處分權批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽債權債務範圍內受益人指定及其處分權批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽借貸保險更約權批註條款": {
+   "id": "cardif|法商法國巴黎人壽借貸保險更約權批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽借貸保險更約權批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(一)": {
+   "id": "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(一)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(二)": {
+   "id": "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(二)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(二)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(三)": {
+   "id": "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(三)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(三)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(四)": {
+   "id": "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(四)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(四)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(六)": {
+   "id": "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(六)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(六)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(七)": {
+   "id": "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(七)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(七)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(A)": {
+   "id": "cardif|法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(A)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽房屋貸款借款人專用債權債務範圍內受益人指定及其處分權批註條款(A)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險彈性交付之非首次投資配置日批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險彈性交付之非首次投資配置日批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險彈性交付之非首次投資配置日批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險投資標的轉換指定交易日批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險投資標的轉換指定交易日批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險投資標的轉換指定交易日批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險契約終止或部分提領指定交易日批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險契約終止或部分提領指定交易日批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險契約終止或部分提領指定交易日批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險投資標的收益分配批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險投資標的收益分配批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險投資標的收益分配批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險定期提領批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險定期提領批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險定期提領批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "定期",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽附約保險成本扣除方式批註條款": {
+   "id": "cardif|法商法國巴黎人壽附約保險成本扣除方式批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽附約保險成本扣除方式批註條款",
+   "code": "",
+   "tags": [
+    "附約",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險匯率參考機構批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險匯率參考機構批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險匯率參考機構批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽指數股票型基金投資標的批註條款(一)": {
+   "id": "cardif|法商法國巴黎人壽指數股票型基金投資標的批註條款(一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽指數股票型基金投資標的批註條款(一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽共同基金投資標的批註條款(一)": {
+   "id": "cardif|法商法國巴黎人壽共同基金投資標的批註條款(一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽共同基金投資標的批註條款(一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(五)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(五)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(五)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資帳戶投資標的批註條款(一)": {
+   "id": "cardif|法商法國巴黎人壽投資帳戶投資標的批註條款(一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資帳戶投資標的批註條款(一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽豐華雙喜投資帳戶投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽豐華雙喜投資帳戶投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽豐華雙喜投資帳戶投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽人民幣投資標的批註條款(一)": {
+   "id": "cardif|法商法國巴黎人壽人民幣投資標的批註條款(一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽人民幣投資標的批註條款(一)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽優利聯年投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽優利聯年投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽優利聯年投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽幸福滿載投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽幸福滿載投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽幸福滿載投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽富利投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽富利投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽富利投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險定期提撥批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險定期提撥批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險定期提撥批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "定期",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽元氣滿滿投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽元氣滿滿投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽元氣滿滿投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽豐利達投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽豐利達投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽豐利達投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽財富滿滿投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽財富滿滿投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽財富滿滿投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(九)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(九)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(九)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(十)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(十)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(十)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險自動變更基本保額約定批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險自動變更基本保額約定批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險自動變更基本保額約定批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(十一)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(十一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(十一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險自動提領投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險自動提領投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險自動提領投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(十二)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(十二)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(十二)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(十六)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(十六)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(十六)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(十九)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(十九)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(十九)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(二十)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(二十)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(二十)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(二十一)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(二十一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(二十一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(二十二)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(二十二)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(二十二)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(二十三)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(二十三)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(二十三)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(二十六)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(二十六)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(二十六)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(二十七)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(二十七)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(二十七)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(二十八)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(二十八)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(二十八)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(二十九)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(二十九)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(二十九)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險投資標的轉換相關費用調整批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險投資標的轉換相關費用調整批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險投資標的轉換相關費用調整批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(二十四)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(二十四)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(二十四)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險自動停利批註條款(一)": {
+   "id": "cardif|法商法國巴黎人壽投資型保險自動停利批註條款(一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險自動停利批註條款(一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽每月之保險成本費率表調整批註條款": {
+   "id": "cardif|法商法國巴黎人壽每月之保險成本費率表調整批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽每月之保險成本費率表調整批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(三十)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(三十)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(三十)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(三十三)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(三十三)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(三十三)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(三十五)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(三十五)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(三十五)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(三十四)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(三十四)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(三十四)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(三十六)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(三十六)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(三十六)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(三十七)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(三十七)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(三十七)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(三十八)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(三十八)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(三十八)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(三十九)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(三十九)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(三十九)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(四十)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(四十)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(四十)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(四十一)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(四十一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(四十一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽優享人生投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽優享人生投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽優享人生投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽元滿福氣投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽元滿福氣投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽元滿福氣投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款": {
+   "id": "cardif|法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(一)": {
+   "id": "cardif|法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(二)": {
+   "id": "cardif|法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(二)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(二)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(三)": {
+   "id": "cardif|法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(三)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(三)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(八)": {
+   "id": "cardif|法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(八)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽新目標到期暨共同基金投資標的批註條款(八)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(四十二)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(四十二)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(四十二)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資型保險附約批註條款": {
+   "id": "cardif|法商法國巴黎人壽投資型保險附約批註條款",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資型保險附約批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "附約",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(四十四)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(四十四)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(四十四)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(三十一)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(三十一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(三十一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(四十三)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(四十三)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(四十三)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(四十五)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(四十五)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(四十五)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(四十六)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(四十六)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(四十六)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(四十七)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(四十七)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(四十七)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(四十九)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(四十九)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(四十九)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(五十)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(五十)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(五十)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(四十八)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(四十八)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(四十八)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(五十一)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(五十一)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(五十一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(五十二)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(五十二)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(五十二)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(五十三)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(五十三)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(五十三)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(五十四)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(五十四)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(五十四)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "cardif|法商法國巴黎人壽投資標的批註條款(五十五)": {
+   "id": "cardif|法商法國巴黎人壽投資標的批註條款(五十五)",
+   "company": "cardif",
+   "name": "法商法國巴黎人壽投資標的批註條款(五十五)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽大眾運輸傷害保險給付附加條款": {
+   "id": "chubb|安達人壽大眾運輸傷害保險給付附加條款",
+   "company": "chubb",
+   "name": "安達人壽大眾運輸傷害保險給付附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽二至六級失能豁免保險費附加條款": {
+   "id": "chubb|安達人壽二至六級失能豁免保險費附加條款",
+   "company": "chubb",
+   "name": "安達人壽二至六級失能豁免保險費附加條款",
+   "code": "",
+   "tags": [
+    "失能",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽生命尊嚴提前給付保險金批註條款": {
+   "id": "chubb|安達人壽生命尊嚴提前給付保險金批註條款",
+   "company": "chubb",
+   "name": "安達人壽生命尊嚴提前給付保險金批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽大眾運輸傷害保險限額給付附加條款": {
+   "id": "chubb|安達人壽大眾運輸傷害保險限額給付附加條款",
+   "company": "chubb",
+   "name": "安達人壽大眾運輸傷害保險限額給付附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽高福康定期壽險": {
+   "id": "chubb|安達人壽高福康定期壽險",
+   "company": "chubb",
+   "name": "安達人壽高福康定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽重大燒燙傷附加條款": {
+   "id": "chubb|安達人壽重大燒燙傷附加條款",
+   "company": "chubb",
+   "name": "安達人壽重大燒燙傷附加條款",
+   "code": "",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽二至六級失能豁免保險費健康保險附約": {
+   "id": "chubb|安達人壽二至六級失能豁免保險費健康保險附約",
+   "company": "chubb",
+   "name": "安達人壽二至六級失能豁免保險費健康保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽一至六級失能扶助保險金健康保險附加條款": {
+   "id": "chubb|安達人壽一至六級失能扶助保險金健康保險附加條款",
+   "company": "chubb",
+   "name": "安達人壽一至六級失能扶助保險金健康保險附加條款",
+   "code": "",
+   "tags": [
+    "失能",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽傷害保險附加條款": {
+   "id": "chubb|安達人壽傷害保險附加條款",
+   "company": "chubb",
+   "name": "安達人壽傷害保險附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險投資標的交易批註條款": {
+   "id": "chubb|安達人壽投資型保險投資標的交易批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險投資標的交易批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽最佳醫靠一年期住院醫療日額健康保險附約": {
+   "id": "chubb|安達人壽最佳醫靠一年期住院醫療日額健康保險附約",
+   "company": "chubb",
+   "name": "安達人壽最佳醫靠一年期住院醫療日額健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽保平安一年期多倍型意外傷害保險附約": {
+   "id": "chubb|安達人壽保平安一年期多倍型意外傷害保險附約",
+   "company": "chubb",
+   "name": "安達人壽保平安一年期多倍型意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險投資標的批註條款": {
+   "id": "chubb|安達人壽投資型保險投資標的批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險人民幣投資標的批註條款": {
+   "id": "chubb|安達人壽投資型保險人民幣投資標的批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險人民幣投資標的批註條款",
+   "code": "",
+   "tags": [
+    "外幣",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險指定投資標的扣費順序批註條款": {
+   "id": "chubb|安達人壽投資型保險指定投資標的扣費順序批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險指定投資標的扣費順序批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽安家360一年期一至六級失能扶助保險金健康保險附約": {
+   "id": "chubb|安達人壽安家360一年期一至六級失能扶助保險金健康保險附約",
+   "company": "chubb",
+   "name": "安達人壽安家360一年期一至六級失能扶助保險金健康保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽全心照護一年期失能保險附約": {
+   "id": "chubb|安達人壽全心照護一年期失能保險附約",
+   "company": "chubb",
+   "name": "安達人壽全心照護一年期失能保險附約",
+   "code": "",
+   "tags": [
+    "長照",
+    "失能",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽陽光天使重大燒燙傷傷害保險附約": {
+   "id": "chubb|安達人壽陽光天使重大燒燙傷傷害保險附約",
+   "company": "chubb",
+   "name": "安達人壽陽光天使重大燒燙傷傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|保險費/單筆追加保險": {
+   "id": "chubb|保險費/單筆追加保險",
+   "company": "chubb",
+   "name": "保險費/單筆追加保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險好得利投資法批註條款": {
+   "id": "chubb|安達人壽投資型保險好得利投資法批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險好得利投資法批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險金富貴外幣年金分期給付批註條款": {
+   "id": "chubb|安達人壽投資型保險金富貴外幣年金分期給付批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險金富貴外幣年金分期給付批註條款",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款": {
+   "id": "chubb|安達人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款",
+   "company": "chubb",
+   "name": "安達人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險聚寶盆投資標的批註條款": {
+   "id": "chubb|安達人壽投資型保險聚寶盆投資標的批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險聚寶盆投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險聚寶盆人民幣投資標的批註條款": {
+   "id": "chubb|安達人壽投資型保險聚寶盆人民幣投資標的批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險聚寶盆人民幣投資標的批註條款",
+   "code": "",
+   "tags": [
+    "外幣",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險金美滿年金分期給付批註條款": {
+   "id": "chubb|安達人壽投資型保險金美滿年金分期給付批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險金美滿年金分期給付批註條款",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險外幣年金分期給付批註條款": {
+   "id": "chubb|安達人壽投資型保險外幣年金分期給付批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險外幣年金分期給付批註條款",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽傳家保定期保險": {
+   "id": "chubb|安達人壽傳家保定期保險",
+   "company": "chubb",
+   "name": "安達人壽傳家保定期保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款(A)": {
+   "id": "chubb|安達人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款(A)",
+   "company": "chubb",
+   "name": "安達人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款(A)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險貨幣帳戶投資標的轉換批註條款": {
+   "id": "chubb|安達人壽投資型保險貨幣帳戶投資標的轉換批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險貨幣帳戶投資標的轉換批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險投資標的批註條款(一)": {
+   "id": "chubb|安達人壽投資型保險投資標的批註條款(一)",
+   "company": "chubb",
+   "name": "安達人壽投資型保險投資標的批註條款(一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險投資標的批註條款(二)": {
+   "id": "chubb|安達人壽投資型保險投資標的批註條款(二)",
+   "company": "chubb",
+   "name": "安達人壽投資型保險投資標的批註條款(二)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險人民幣投資標的批註條款(一)": {
+   "id": "chubb|安達人壽投資型保險人民幣投資標的批註條款(一)",
+   "company": "chubb",
+   "name": "安達人壽投資型保險人民幣投資標的批註條款(一)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險南非幣投資標的批註條款": {
+   "id": "chubb|安達人壽投資型保險南非幣投資標的批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險南非幣投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險投資標的批註條款(三)": {
+   "id": "chubb|安達人壽投資型保險投資標的批註條款(三)",
+   "company": "chubb",
+   "name": "安達人壽投資型保險投資標的批註條款(三)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險投資標的定期提撥批註條款": {
+   "id": "chubb|安達人壽投資型保險投資標的定期提撥批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險投資標的定期提撥批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "定期",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽好築意定期保險": {
+   "id": "chubb|安達人壽好築意定期保險",
+   "company": "chubb",
+   "name": "安達人壽好築意定期保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險特選母子基金投資標的批註條款": {
+   "id": "chubb|安達人壽投資型保險特選母子基金投資標的批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險特選母子基金投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險精選投資標的批註條款": {
+   "id": "chubb|安達人壽投資型保險精選投資標的批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險精選投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險投資標的批註條款(四)": {
+   "id": "chubb|安達人壽投資型保險投資標的批註條款(四)",
+   "company": "chubb",
+   "name": "安達人壽投資型保險投資標的批註條款(四)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險人民幣投資標的批註條款(二)": {
+   "id": "chubb|安達人壽投資型保險人民幣投資標的批註條款(二)",
+   "company": "chubb",
+   "name": "安達人壽投資型保險人民幣投資標的批註條款(二)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽生命尊嚴提前給付保險金批註條款(二)": {
+   "id": "chubb|安達人壽生命尊嚴提前給付保險金批註條款(二)",
+   "company": "chubb",
+   "name": "安達人壽生命尊嚴提前給付保險金批註條款(二)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽好築GO定期保險": {
+   "id": "chubb|安達人壽好築GO定期保險",
+   "company": "chubb",
+   "name": "安達人壽好築GO定期保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽完美築意定期保險": {
+   "id": "chubb|安達人壽完美築意定期保險",
+   "company": "chubb",
+   "name": "安達人壽完美築意定期保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽好富寓定期保險": {
+   "id": "chubb|安達人壽好富寓定期保險",
+   "company": "chubb",
+   "name": "安達人壽好富寓定期保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽幸福寓守定期保險": {
+   "id": "chubb|安達人壽幸福寓守定期保險",
+   "company": "chubb",
+   "name": "安達人壽幸福寓守定期保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽築夢未來定期保險": {
+   "id": "chubb|安達人壽築夢未來定期保險",
+   "company": "chubb",
+   "name": "安達人壽築夢未來定期保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險指定投資標的自動轉換批註條款": {
+   "id": "chubb|安達人壽投資型保險指定投資標的自動轉換批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險指定投資標的自動轉換批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險轉換費用批註條款": {
+   "id": "chubb|安達人壽投資型保險轉換費用批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險轉換費用批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險費用調整批註條款": {
+   "id": "chubb|安達人壽投資型保險費用調整批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險費用調整批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險申購手續費批註條款": {
+   "id": "chubb|安達人壽投資型保險申購手續費批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險申購手續費批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險闔家歡投資標的批註條款": {
+   "id": "chubb|安達人壽投資型保險闔家歡投資標的批註條款",
+   "company": "chubb",
+   "name": "安達人壽投資型保險闔家歡投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽歲歲平安定期壽險": {
+   "id": "chubb|安達人壽歲歲平安定期壽險",
+   "company": "chubb",
+   "name": "安達人壽歲歲平安定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽投資型保險投資標的批註條款(五)": {
+   "id": "chubb|安達人壽投資型保險投資標的批註條款(五)",
+   "company": "chubb",
+   "name": "安達人壽投資型保險投資標的批註條款(五)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "chubb|安達人壽好家在定期壽險": {
+   "id": "chubb|安達人壽好家在定期壽險",
+   "company": "chubb",
+   "name": "安達人壽好家在定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽喜悅定期壽險(111)": {
+   "id": "pcalife|保誠人壽喜悅定期壽險(111)",
+   "company": "pcalife",
+   "name": "保誠人壽喜悅定期壽險(111)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽一年定期壽險": {
+   "id": "pcalife|保誠人壽一年定期壽險",
+   "company": "pcalife",
+   "name": "保誠人壽一年定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e無憂定期壽險": {
+   "id": "pcalife|保誠人壽e無憂定期壽險",
+   "company": "pcalife",
+   "name": "保誠人壽e無憂定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e起到老定期壽險": {
+   "id": "pcalife|保誠人壽e起到老定期壽險",
+   "company": "pcalife",
+   "name": "保誠人壽e起到老定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e起健康定期壽險": {
+   "id": "pcalife|保誠人壽e起健康定期壽險",
+   "company": "pcalife",
+   "name": "保誠人壽e起健康定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e生必備小額終身壽險": {
+   "id": "pcalife|保誠人壽e生必備小額終身壽險",
+   "company": "pcalife",
+   "name": "保誠人壽e生必備小額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e生必備定期壽險": {
+   "id": "pcalife|保誠人壽e生必備定期壽險",
+   "company": "pcalife",
+   "name": "保誠人壽e生必備定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽喜樂滿滿終身壽險附約": {
+   "id": "pcalife|保誠人壽喜樂滿滿終身壽險附約",
+   "company": "pcalife",
+   "name": "保誠人壽喜樂滿滿終身壽險附約",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美麗滿滿美元終身壽險附約": {
+   "id": "pcalife|保誠人壽美麗滿滿美元終身壽險附約",
+   "company": "pcalife",
+   "name": "保誠人壽美麗滿滿美元終身壽險附約",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽享利一生終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽享利一生終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽享利一生終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽貸貸平安定期壽險(遞減型)": {
+   "id": "pcalife|保誠人壽貸貸平安定期壽險(遞減型)",
+   "company": "pcalife",
+   "name": "保誠人壽貸貸平安定期壽險(遞減型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽貸貸平安定期壽險(平準型)": {
+   "id": "pcalife|保誠人壽貸貸平安定期壽險(平準型)",
+   "company": "pcalife",
+   "name": "保誠人壽貸貸平安定期壽險(平準型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽微e保倍微型個人定期壽險": {
+   "id": "pcalife|保誠人壽微e保倍微型個人定期壽險",
+   "company": "pcalife",
+   "name": "保誠人壽微e保倍微型個人定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "微型",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫美傳家外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫美傳家外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫美傳家外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美滿傳家外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美滿傳家外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美滿傳家外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美旺雙收外幣終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽美旺雙收外幣終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美旺雙收外幣終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽富貴世代終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽富貴世代終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽富貴世代終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽福安滿利終身壽險(113)(定期給付型)": {
+   "id": "pcalife|保誠人壽福安滿利終身壽險(113)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽福安滿利終身壽險(113)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽享利雙收終身保險(113)(定期給付型)": {
+   "id": "pcalife|保誠人壽享利雙收終身保險(113)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽享利雙收終身保險(113)(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美耀相傳外幣終身壽險(113)(定期給付型)": {
+   "id": "pcalife|保誠人壽美耀相傳外幣終身壽險(113)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美耀相傳外幣終身壽險(113)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽樂利雙收終身保險(113)(定期給付型)": {
+   "id": "pcalife|保誠人壽樂利雙收終身保險(113)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽樂利雙收終身保險(113)(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫滿傳家終身壽險(113)(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫滿傳家終身壽險(113)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫滿傳家終身壽險(113)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽金世代終身壽險(定額給付型)": {
+   "id": "pcalife|保誠人壽金世代終身壽險(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽金世代終身壽險(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫享雙收終身保險(113)(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫享雙收終身保險(113)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫享雙收終身保險(113)(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽富享雙收終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽富享雙收終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽富享雙收終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新紅旺世代外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新紅旺世代外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新紅旺世代外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽超紅運相傳終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽超紅運相傳終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽超紅運相傳終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽超紅運來終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽超紅運來終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽超紅運來終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽金會旺終身保險(113)(定期給付型)": {
+   "id": "pcalife|保誠人壽金會旺終身保險(113)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽金會旺終身保險(113)(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽樂享雙收終身保險(113)(定期給付型)": {
+   "id": "pcalife|保誠人壽樂享雙收終身保險(113)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽樂享雙收終身保險(113)(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫利發終身保險(113)(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫利發終身保險(113)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫利發終身保險(113)(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美利傳承外幣終身壽險(113)(定期給付型)": {
+   "id": "pcalife|保誠人壽美利傳承外幣終身壽險(113)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美利傳承外幣終身壽險(113)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽金利發終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽金利發終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽金利發終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽臻愛相傳終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽臻愛相傳終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽臻愛相傳終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽吉利雙收終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽吉利雙收終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽吉利雙收終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新樂利雙收終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽新樂利雙收終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新樂利雙收終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新美旺一生外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新美旺一生外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新美旺一生外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽民富傳家人民幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽民富傳家人民幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽民富傳家人民幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美富相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美富相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美富相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美享樂退外幣終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽美享樂退外幣終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美享樂退外幣終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美星世代外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美星世代外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美星世代外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美好年年外幣終身保險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽美好年年外幣終身保險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美好年年外幣終身保險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽紅運守富外幣增額終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽紅運守富外幣增額終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽紅運守富外幣增額終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽富享年年終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽富享年年終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽富享年年終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽樂享相傳終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽樂享相傳終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽樂享相傳終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽吉鑫長照終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽吉鑫長照終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽吉鑫長照終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "長照",
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽愛得利外幣終身壽險(定額給付型)": {
+   "id": "pcalife|保誠人壽愛得利外幣終身壽險(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽愛得利外幣終身壽險(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美年鑽外幣終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽美年鑽外幣終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美年鑽外幣終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫發達外幣終身壽險(定額給付型)": {
+   "id": "pcalife|保誠人壽鑫發達外幣終身壽險(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫發達外幣終身壽險(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新美康滿利外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新美康滿利外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新美康滿利外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美承相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美承相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美承相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美承雙收外幣終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽美承雙收外幣終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美承雙收外幣終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美世相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美世相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美世相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美世雙收外幣終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽美世雙收外幣終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美世雙收外幣終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美愛相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美愛相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美愛相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽三年鑽外幣終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽三年鑽外幣終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽三年鑽外幣終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽六年鑽外幣終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽六年鑽外幣終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽六年鑽外幣終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫彩人生外幣終身壽險(定額給付型)": {
+   "id": "pcalife|保誠人壽鑫彩人生外幣終身壽險(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫彩人生外幣終身壽險(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫傳富外幣終身壽險(定額給付型)": {
+   "id": "pcalife|保誠人壽鑫傳富外幣終身壽險(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫傳富外幣終身壽險(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新美滿相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新美滿相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新美滿相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美鑫雙收外幣終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽美鑫雙收外幣終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美鑫雙收外幣終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美利傳鑫外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美利傳鑫外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美利傳鑫外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新美旺傳家外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新美旺傳家外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新美旺傳家外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽榮享富貴外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽榮享富貴外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽榮享富貴外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新富享紅運外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新富享紅運外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新富享紅運外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽福祿滿利終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽福祿滿利終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽福祿滿利終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽享樂一生終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽享樂一生終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽享樂一生終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫滿安康終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫滿安康終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫滿安康終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美盛相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美盛相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美盛相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫傳家外幣終身壽險(定額給付型)": {
+   "id": "pcalife|保誠人壽鑫傳家外幣終身壽險(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫傳家外幣終身壽險(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫福安康終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫福安康終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫福安康終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫享富足終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫享富足終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫享富足終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鴻裕相傳終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽鴻裕相傳終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鴻裕相傳終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫享豐收終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫享豐收終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫享豐收終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美享雙收外幣終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽美享雙收外幣終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美享雙收外幣終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美樂傳富外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美樂傳富外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美樂傳富外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美利豐盛外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美利豐盛外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美利豐盛外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美星守護外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美星守護外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美星守護外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽福康傳富終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽福康傳富終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽福康傳富終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美鑫29外幣終身壽險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽美鑫29外幣終身壽險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美鑫29外幣終身壽險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽星滿相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽星滿相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽星滿相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽榮傳一生外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽榮傳一生外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽榮傳一生外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽星享世誠外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽星享世誠外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽星享世誠外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽金寶貝終身壽險(定額給付型)": {
+   "id": "pcalife|保誠人壽金寶貝終身壽險(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽金寶貝終身壽險(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽星富相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽星富相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽星富相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美保相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美保相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美保相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽富貴得利終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽富貴得利終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽富貴得利終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新超美利傳富外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新超美利傳富外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新超美利傳富外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽超美利外幣終身壽險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽超美利外幣終身壽險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽超美利外幣終身壽險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新超美利29外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新超美利29外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新超美利29外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽紅運永富外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽紅運永富外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽紅運永富外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽享扶利終身壽險(定額給付型)": {
+   "id": "pcalife|保誠人壽享扶利終身壽險(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽享扶利終身壽險(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫意加倍養老保險(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫意加倍養老保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫意加倍養老保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美旺相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美旺相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美旺相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美傳一生外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美傳一生外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美傳一生外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽榮世一生外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽榮世一生外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽榮世一生外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽豐利雙收終身保險(定期給付型)": {
+   "id": "pcalife|保誠人壽豐利雙收終身保險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽豐利雙收終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫頂峰外幣終身保險(定額給付型)": {
+   "id": "pcalife|保誠人壽鑫頂峰外幣終身保險(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫頂峰外幣終身保險(定額給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫永鑽外幣終身保險(定額給付型)": {
+   "id": "pcalife|保誠人壽鑫永鑽外幣終身保險(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫永鑽外幣終身保險(定額給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽世代尊享外幣終身壽險": {
+   "id": "pcalife|保誠人壽世代尊享外幣終身壽險",
+   "company": "pcalife",
+   "name": "保誠人壽世代尊享外幣終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫富安康終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫富安康終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫富安康終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽星耀世代終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽星耀世代終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽星耀世代終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新美保相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新美保相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新美保相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫發達外幣終身壽險(115)(定額給付型)": {
+   "id": "pcalife|保誠人壽鑫發達外幣終身壽險(115)(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫發達外幣終身壽險(115)(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽星富相傳外幣終身壽險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽星富相傳外幣終身壽險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽星富相傳外幣終身壽險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫傳富外幣終身壽險(115)(定額給付型)": {
+   "id": "pcalife|保誠人壽鑫傳富外幣終身壽險(115)(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫傳富外幣終身壽險(115)(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美年鑽外幣終身保險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽美年鑽外幣終身保險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美年鑽外幣終身保險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新榮世一生外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新榮世一生外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新榮世一生外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新榮滿一生外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新榮滿一生外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新榮滿一生外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新榮傳一生外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新榮傳一生外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新榮傳一生外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新榮享富貴外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新榮享富貴外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新榮享富貴外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美盛滿利外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美盛滿利外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美盛滿利外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美利豐盛外幣終身壽險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽美利豐盛外幣終身壽險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美利豐盛外幣終身壽險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽星滿相傳外幣終身壽險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽星滿相傳外幣終身壽險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽星滿相傳外幣終身壽險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫傳家外幣終身壽險(115)(定額給付型)": {
+   "id": "pcalife|保誠人壽鑫傳家外幣終身壽險(115)(定額給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫傳家外幣終身壽險(115)(定額給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽三年鑽外幣終身保險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽三年鑽外幣終身保險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽三年鑽外幣終身保險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美鑫雙收外幣終身保險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽美鑫雙收外幣終身保險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美鑫雙收外幣終身保險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽鑫美達外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽鑫美達外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽鑫美達外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽華美智富外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽華美智富外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽華美智富外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新美旺相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽新美旺相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新美旺相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽紅旺世代外幣終身壽險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽紅旺世代外幣終身壽險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽紅旺世代外幣終身壽險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽六年鑽外幣終身保險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽六年鑽外幣終身保險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽六年鑽外幣終身保險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新超美利外幣終身壽險(115)(定期給付型)": {
+   "id": "pcalife|保誠人壽新超美利外幣終身壽險(115)(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽新超美利外幣終身壽險(115)(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美好相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美好相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美好相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美享相傳外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美享相傳外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美享相傳外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽喜樂定期壽險附約": {
+   "id": "pcalife|保誠人壽喜樂定期壽險附約",
+   "company": "pcalife",
+   "name": "保誠人壽喜樂定期壽險附約",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美滿人生美元定期壽險附約": {
+   "id": "pcalife|保誠人壽美滿人生美元定期壽險附約",
+   "company": "pcalife",
+   "name": "保誠人壽美滿人生美元定期壽險附約",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "定期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|壽險-附加條款": {
+   "id": "pcalife|壽險-附加條款",
+   "company": "pcalife",
+   "name": "壽險-附加條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽主契約遭強制執行附約效力延續附加條款": {
+   "id": "pcalife|保誠人壽主契約遭強制執行附約效力延續附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽主契約遭強制執行附約效力延續附加條款",
+   "code": "",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|壽險-批註條款": {
+   "id": "pcalife|壽險-批註條款",
+   "company": "pcalife",
+   "name": "壽險-批註條款",
+   "code": "",
+   "tags": [
+    "壽險",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽長年期附約效力延續批註條款": {
+   "id": "pcalife|保誠人壽長年期附約效力延續批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽長年期附約效力延續批註條款",
+   "code": "",
+   "tags": [
+    "附約",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽債權債務範圍內受益人指定及其處分權批註條款": {
+   "id": "pcalife|保誠人壽債權債務範圍內受益人指定及其處分權批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽債權債務範圍內受益人指定及其處分權批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽債權債務範圍內受益人指定及其處分權批註條款(二)": {
+   "id": "pcalife|保誠人壽債權債務範圍內受益人指定及其處分權批註條款(二)",
+   "company": "pcalife",
+   "name": "保誠人壽債權債務範圍內受益人指定及其處分權批註條款(二)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽債權債務範圍內受益人指定及其處分權批註條款(五)": {
+   "id": "pcalife|保誠人壽債權債務範圍內受益人指定及其處分權批註條款(五)",
+   "company": "pcalife",
+   "name": "保誠人壽債權債務範圍內受益人指定及其處分權批註條款(五)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽增值回饋分享金給付批註條款": {
+   "id": "pcalife|保誠人壽增值回饋分享金給付批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽增值回饋分享金給付批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保險金分期給付(定期給付型)批註條款": {
+   "id": "pcalife|保誠人壽保險金分期給付(定期給付型)批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽保險金分期給付(定期給付型)批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保單紅利給付批註條款": {
+   "id": "pcalife|保誠人壽保單紅利給付批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽保單紅利給付批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽傳統型保險單借款額度批註條款": {
+   "id": "pcalife|保誠人壽傳統型保險單借款額度批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽傳統型保險單借款額度批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽對被保險人之通知義務批註條款": {
+   "id": "pcalife|保誠人壽對被保險人之通知義務批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽對被保險人之通知義務批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保費融資批註條款": {
+   "id": "pcalife|保誠人壽保費融資批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽保費融資批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保險費墊繳批註條款": {
+   "id": "pcalife|保誠人壽保險費墊繳批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽保險費墊繳批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽英式分紅保單定期減少基本保險金額批註條款": {
+   "id": "pcalife|保誠人壽英式分紅保單定期減少基本保險金額批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽英式分紅保單定期減少基本保險金額批註條款",
+   "code": "",
+   "tags": [
+    "定期",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽重大疾病提前給付批註條款": {
+   "id": "pcalife|保誠人壽重大疾病提前給付批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽重大疾病提前給付批註條款",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保費融資批註條款(一)": {
+   "id": "pcalife|保誠人壽保費融資批註條款(一)",
+   "company": "pcalife",
+   "name": "保誠人壽保費融資批註條款(一)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保費融資批註條款(二)": {
+   "id": "pcalife|保誠人壽保費融資批註條款(二)",
+   "company": "pcalife",
+   "name": "保誠人壽保費融資批註條款(二)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽分紅保險契約用詞異動批註條款": {
+   "id": "pcalife|保誠人壽分紅保險契約用詞異動批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽分紅保險契約用詞異動批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保單融資批註條款": {
+   "id": "pcalife|保誠人壽保單融資批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽保單融資批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保單融資批註條款(一)": {
+   "id": "pcalife|保誠人壽保單融資批註條款(一)",
+   "company": "pcalife",
+   "name": "保誠人壽保單融資批註條款(一)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保單融資批註條款(二)": {
+   "id": "pcalife|保誠人壽保單融資批註條款(二)",
+   "company": "pcalife",
+   "name": "保誠人壽保單融資批註條款(二)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保單融資批註條款(三)": {
+   "id": "pcalife|保誠人壽保單融資批註條款(三)",
+   "company": "pcalife",
+   "name": "保誠人壽保單融資批註條款(三)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保費融資批註條款(三)": {
+   "id": "pcalife|保誠人壽保費融資批註條款(三)",
+   "company": "pcalife",
+   "name": "保誠人壽保費融資批註條款(三)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保費融資批註條款(四)": {
+   "id": "pcalife|保誠人壽保費融資批註條款(四)",
+   "company": "pcalife",
+   "name": "保誠人壽保費融資批註條款(四)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保費融資批註條款(五)": {
+   "id": "pcalife|保誠人壽保費融資批註條款(五)",
+   "company": "pcalife",
+   "name": "保誠人壽保費融資批註條款(五)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保費融資批註條款(六)": {
+   "id": "pcalife|保誠人壽保費融資批註條款(六)",
+   "company": "pcalife",
+   "name": "保誠人壽保費融資批註條款(六)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保費融資批註條款(七)": {
+   "id": "pcalife|保誠人壽保費融資批註條款(七)",
+   "company": "pcalife",
+   "name": "保誠人壽保費融資批註條款(七)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保費融資批註條款(八)": {
+   "id": "pcalife|保誠人壽保費融資批註條款(八)",
+   "company": "pcalife",
+   "name": "保誠人壽保費融資批註條款(八)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽倍感安心終身醫療健康保險": {
+   "id": "pcalife|保誠人壽倍感安心終身醫療健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽倍感安心終身醫療健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽安康保終身健康保險": {
+   "id": "pcalife|保誠人壽安康保終身健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽安康保終身健康保險",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e保庇健康保險": {
+   "id": "pcalife|保誠人壽e保庇健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽e保庇健康保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e生必備重大疾病定期健康保險(甲型)": {
+   "id": "pcalife|保誠人壽e生必備重大疾病定期健康保險(甲型)",
+   "company": "pcalife",
+   "name": "保誠人壽e生必備重大疾病定期健康保險(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e生必備一年期重大疾病健康保險(甲型)": {
+   "id": "pcalife|保誠人壽e生必備一年期重大疾病健康保險(甲型)",
+   "company": "pcalife",
+   "name": "保誠人壽e生必備一年期重大疾病健康保險(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e把照一年期長期照顧健康保險": {
+   "id": "pcalife|保誠人壽e把照一年期長期照顧健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽e把照一年期長期照顧健康保險",
+   "code": "",
+   "tags": [
+    "長照",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽樂齡安康手術醫療終身健康保險": {
+   "id": "pcalife|保誠人壽樂齡安康手術醫療終身健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽樂齡安康手術醫療終身健康保險",
+   "code": "",
+   "tags": [
+    "手術",
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽照護有術定期健康保險": {
+   "id": "pcalife|保誠人壽照護有術定期健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽照護有術定期健康保險",
+   "code": "",
+   "tags": [
+    "長照",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽樂齡長青手術醫療終身健康保險": {
+   "id": "pcalife|保誠人壽樂齡長青手術醫療終身健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽樂齡長青手術醫療終身健康保險",
+   "code": "",
+   "tags": [
+    "手術",
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e保天天一年定期住院日額醫療健康保險": {
+   "id": "pcalife|保誠人壽e保天天一年定期住院日額醫療健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽e保天天一年定期住院日額醫療健康保險",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽富御守護醫療終身健康保險": {
+   "id": "pcalife|保誠人壽富御守護醫療終身健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽富御守護醫療終身健康保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽富御安康醫療終身保險": {
+   "id": "pcalife|保誠人壽富御安康醫療終身保險",
+   "company": "pcalife",
+   "name": "保誠人壽富御安康醫療終身保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽睛彩守護終身健康保險": {
+   "id": "pcalife|保誠人壽睛彩守護終身健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽睛彩守護終身健康保險",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽一保五享健康保險": {
+   "id": "pcalife|保誠人壽一保五享健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽一保五享健康保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e視健康定期健康保險": {
+   "id": "pcalife|保誠人壽e視健康定期健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽e視健康定期健康保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保心肝重大傷病終身健康保險": {
+   "id": "pcalife|保誠人壽保心肝重大傷病終身健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽保心肝重大傷病終身健康保險",
+   "code": "",
+   "tags": [
+    "重大傷病",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽心肝保倍重大傷病終身健康保險": {
+   "id": "pcalife|保誠人壽心肝保倍重大傷病終身健康保險",
+   "company": "pcalife",
+   "name": "保誠人壽心肝保倍重大傷病終身健康保險",
+   "code": "",
+   "tags": [
+    "重大傷病",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新住院醫療限額給付保險附約": {
+   "id": "pcalife|保誠人壽新住院醫療限額給付保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽新住院醫療限額給付保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽一年定期重大疾病健康保險附約(乙型)": {
+   "id": "pcalife|保誠人壽一年定期重大疾病健康保險附約(乙型)",
+   "company": "pcalife",
+   "name": "保誠人壽一年定期重大疾病健康保險附約(乙型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽宜家保醫療健康保險附約": {
+   "id": "pcalife|保誠人壽宜家保醫療健康保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽宜家保醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽安家豁免保險費附約(96)": {
+   "id": "pcalife|保誠人壽安家豁免保險費附約(96)",
+   "company": "pcalife",
+   "name": "保誠人壽安家豁免保險費附約(96)",
+   "code": "",
+   "tags": [
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽關心豁免保險費附約(96)": {
+   "id": "pcalife|保誠人壽關心豁免保險費附約(96)",
+   "company": "pcalife",
+   "name": "保誠人壽關心豁免保險費附約(96)",
+   "code": "",
+   "tags": [
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽豁元甲美元豁免保險費保險附約": {
+   "id": "pcalife|保誠人壽豁元甲美元豁免保險費保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽豁元甲美元豁免保險費保險附約",
+   "code": "",
+   "tags": [
+    "外幣",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽豁元乙美元豁免保險費健康保險附約": {
+   "id": "pcalife|保誠人壽豁元乙美元豁免保險費健康保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽豁元乙美元豁免保險費健康保險附約",
+   "code": "",
+   "tags": [
+    "外幣",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美滿美元豁免保險費保險附約甲型": {
+   "id": "pcalife|保誠人壽美滿美元豁免保險費保險附約甲型",
+   "company": "pcalife",
+   "name": "保誠人壽美滿美元豁免保險費保險附約甲型",
+   "code": "",
+   "tags": [
+    "外幣",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美滿美元豁免保險費健康保險附約乙型": {
+   "id": "pcalife|保誠人壽美滿美元豁免保險費健康保險附約乙型",
+   "company": "pcalife",
+   "name": "保誠人壽美滿美元豁免保險費健康保險附約乙型",
+   "code": "",
+   "tags": [
+    "外幣",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新住院醫療限額給付健康保險附約(108)": {
+   "id": "pcalife|保誠人壽新住院醫療限額給付健康保險附約(108)",
+   "company": "pcalife",
+   "name": "保誠人壽新住院醫療限額給付健康保險附約(108)",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽安康保住院醫療日額健康保險附約": {
+   "id": "pcalife|保誠人壽安康保住院醫療日額健康保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽安康保住院醫療日額健康保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽愛寶貝定期癌症健康保險附約": {
+   "id": "pcalife|保誠人壽愛寶貝定期癌症健康保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽愛寶貝定期癌症健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽標靶守護防癌健康保險附約": {
+   "id": "pcalife|保誠人壽標靶守護防癌健康保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽標靶守護防癌健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽一年期失能豁免保險費保險附約甲型": {
+   "id": "pcalife|保誠人壽一年期失能豁免保險費保險附約甲型",
+   "company": "pcalife",
+   "name": "保誠人壽一年期失能豁免保險費保險附約甲型",
+   "code": "",
+   "tags": [
+    "失能",
+    "一年期",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽一年期失能豁免保險費健康保險附約乙型": {
+   "id": "pcalife|保誠人壽一年期失能豁免保險費健康保險附約乙型",
+   "company": "pcalife",
+   "name": "保誠人壽一年期失能豁免保險費健康保險附約乙型",
+   "code": "",
+   "tags": [
+    "失能",
+    "一年期",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽特安心一年期特定傷病美元健康保險附約": {
+   "id": "pcalife|保誠人壽特安心一年期特定傷病美元健康保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽特安心一年期特定傷病美元健康保險附約",
+   "code": "",
+   "tags": [
+    "特定傷病",
+    "外幣",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽愛要守護防癌健康保險附約": {
+   "id": "pcalife|保誠人壽愛要守護防癌健康保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽愛要守護防癌健康保險附約",
+   "code": "",
+   "tags": [
+    "癌症",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽保心肝重大傷病健康保險附約": {
+   "id": "pcalife|保誠人壽保心肝重大傷病健康保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽保心肝重大傷病健康保險附約",
+   "code": "",
+   "tags": [
+    "重大傷病",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽心肝保倍重大傷病健康保險附約": {
+   "id": "pcalife|保誠人壽心肝保倍重大傷病健康保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽心肝保倍重大傷病健康保險附約",
+   "code": "",
+   "tags": [
+    "重大傷病",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|健康險-批註條款": {
+   "id": "pcalife|健康險-批註條款",
+   "company": "pcalife",
+   "name": "健康險-批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽實支實付醫療定額給付年齡錯誤溢繳保險費處理批註條款": {
+   "id": "pcalife|保誠人壽實支實付醫療定額給付年齡錯誤溢繳保險費處理批註條款",
+   "company": "pcalife",
+   "name": "保誠人壽實支實付醫療定額給付年齡錯誤溢繳保險費處理批註條款",
+   "code": "",
+   "tags": [
+    "實支實付",
+    "醫療",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽一三五人身傷害保險": {
+   "id": "pcalife|保誠人壽一三五人身傷害保險",
+   "company": "pcalife",
+   "name": "保誠人壽一三五人身傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽人身意外傷害保險(111)": {
+   "id": "pcalife|保誠人壽人身意外傷害保險(111)",
+   "company": "pcalife",
+   "name": "保誠人壽人身意外傷害保險(111)",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽金滿意保險": {
+   "id": "pcalife|保誠人壽金滿意保險",
+   "company": "pcalife",
+   "name": "保誠人壽金滿意保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽誠鑫滿意保險": {
+   "id": "pcalife|保誠人壽誠鑫滿意保險",
+   "company": "pcalife",
+   "name": "保誠人壽誠鑫滿意保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽無微不至集體投保微型傷害保險": {
+   "id": "pcalife|保誠人壽無微不至集體投保微型傷害保險",
+   "company": "pcalife",
+   "name": "保誠人壽無微不至集體投保微型傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽旅行平安保險": {
+   "id": "pcalife|保誠人壽旅行平安保險",
+   "company": "pcalife",
+   "name": "保誠人壽旅行平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e騎幸福意外傷害保險": {
+   "id": "pcalife|保誠人壽e騎幸福意外傷害保險",
+   "company": "pcalife",
+   "name": "保誠人壽e騎幸福意外傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽阿里叭叭意外傷害保險": {
+   "id": "pcalife|保誠人壽阿里叭叭意外傷害保險",
+   "company": "pcalife",
+   "name": "保誠人壽阿里叭叭意外傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽平安護守意外傷害保險": {
+   "id": "pcalife|保誠人壽平安護守意外傷害保險",
+   "company": "pcalife",
+   "name": "保誠人壽平安護守意外傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽易遊保旅行平安保險": {
+   "id": "pcalife|保誠人壽易遊保旅行平安保險",
+   "company": "pcalife",
+   "name": "保誠人壽易遊保旅行平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽微e保倍微型個人傷害保險": {
+   "id": "pcalife|保誠人壽微e保倍微型個人傷害保險",
+   "company": "pcalife",
+   "name": "保誠人壽微e保倍微型個人傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新嗶嗶守護意外傷害保險": {
+   "id": "pcalife|保誠人壽新嗶嗶守護意外傷害保險",
+   "company": "pcalife",
+   "name": "保誠人壽新嗶嗶守護意外傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新平安御守意外傷害保險": {
+   "id": "pcalife|保誠人壽新平安御守意外傷害保險",
+   "company": "pcalife",
+   "name": "保誠人壽新平安御守意外傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽乘車守護意外傷害保險": {
+   "id": "pcalife|保誠人壽乘車守護意外傷害保險",
+   "company": "pcalife",
+   "name": "保誠人壽乘車守護意外傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽意鑫平安保險": {
+   "id": "pcalife|保誠人壽意鑫平安保險",
+   "company": "pcalife",
+   "name": "保誠人壽意鑫平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽行車保護傘意外傷害保險": {
+   "id": "pcalife|保誠人壽行車保護傘意外傷害保險",
+   "company": "pcalife",
+   "name": "保誠人壽行車保護傘意外傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽人身意外傷害保險附約(111)": {
+   "id": "pcalife|保誠人壽人身意外傷害保險附約(111)",
+   "company": "pcalife",
+   "name": "保誠人壽人身意外傷害保險附約(111)",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽金滿意住院醫療傷害保險附約": {
+   "id": "pcalife|保誠人壽金滿意住院醫療傷害保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽金滿意住院醫療傷害保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e騎幸福意外傷害保險附約": {
+   "id": "pcalife|保誠人壽e騎幸福意外傷害保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽e騎幸福意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽阿里叭叭意外傷害保險附約": {
+   "id": "pcalife|保誠人壽阿里叭叭意外傷害保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽阿里叭叭意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽卡達安心意外傷害保險附約": {
+   "id": "pcalife|保誠人壽卡達安心意外傷害保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽卡達安心意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽金心安人身意外傷害保險附約": {
+   "id": "pcalife|保誠人壽金心安人身意外傷害保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽金心安人身意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽e生必備小額傷害保險附約": {
+   "id": "pcalife|保誠人壽e生必備小額傷害保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽e生必備小額傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "小額終老",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽微e保倍微型個人傷害醫療保險附約": {
+   "id": "pcalife|保誠人壽微e保倍微型個人傷害醫療保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽微e保倍微型個人傷害醫療保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "微型",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新嗶嗶守護意外傷害保險附約": {
+   "id": "pcalife|保誠人壽新嗶嗶守護意外傷害保險附約",
+   "company": "pcalife",
+   "name": "保誠人壽新嗶嗶守護意外傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|意外險-附加條款": {
+   "id": "pcalife|意外險-附加條款",
+   "company": "pcalife",
+   "name": "意外險-附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽人身意外傷害住院醫療定額給付附加條款": {
+   "id": "pcalife|保誠人壽人身意外傷害住院醫療定額給付附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽人身意外傷害住院醫療定額給付附加條款",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽傷害醫療保險給付附加條款": {
+   "id": "pcalife|保誠人壽傷害醫療保險給付附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽傷害醫療保險給付附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽旅行傷害醫療保險給付附加條款": {
+   "id": "pcalife|保誠人壽旅行傷害醫療保險給付附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽旅行傷害醫療保險給付附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽易遊保傷害醫療保險金給付附加條款": {
+   "id": "pcalife|保誠人壽易遊保傷害醫療保險金給付附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽易遊保傷害醫療保險金給付附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽易遊保大眾運輸意外傷害保險附加條款": {
+   "id": "pcalife|保誠人壽易遊保大眾運輸意外傷害保險附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽易遊保大眾運輸意外傷害保險附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽易遊保自駕汽車意外傷害保險附加條款": {
+   "id": "pcalife|保誠人壽易遊保自駕汽車意外傷害保險附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽易遊保自駕汽車意外傷害保險附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽易遊保自駕機車意外傷害保險附加條款": {
+   "id": "pcalife|保誠人壽易遊保自駕機車意外傷害保險附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽易遊保自駕機車意外傷害保險附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽易遊保自行車意外傷害保險附加條款": {
+   "id": "pcalife|保誠人壽易遊保自行車意外傷害保險附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽易遊保自行車意外傷害保險附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽新易遊保海外突發疾病健康保險附加條款": {
+   "id": "pcalife|保誠人壽新易遊保海外突發疾病健康保險附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽新易遊保海外突發疾病健康保險附加條款",
+   "code": "",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽一路行團體旅行平安保險保誠人壽一路行團體傷害醫療保險金給付附加條款": {
+   "id": "pcalife|保誠人壽一路行團體旅行平安保險保誠人壽一路行團體傷害醫療保險金給付附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽一路行團體旅行平安保險保誠人壽一路行團體傷害醫療保險金給付附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽一路行團體海外突發疾病健康保險附加條款": {
+   "id": "pcalife|保誠人壽一路行團體海外突發疾病健康保險附加條款",
+   "company": "pcalife",
+   "name": "保誠人壽一路行團體海外突發疾病健康保險附加條款",
+   "code": "",
+   "tags": [
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽美星富裕外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽美星富裕外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽美星富裕外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽榮滿一生外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽榮滿一生外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽榮滿一生外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "pcalife|保誠人壽翔安滿利終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽翔安滿利終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽翔安滿利終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽珍愛小額終身壽險": {
+   "id": "firstlife|第一金人壽珍愛小額終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽珍愛小額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽珍愛e起小額終身壽險": {
+   "id": "firstlife|第一金人壽珍愛e起小額終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽珍愛e起小額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽第e珍愛小額終身壽險": {
+   "id": "firstlife|第一金人壽第e珍愛小額終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽第e珍愛小額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽好安家定期壽險": {
+   "id": "firstlife|第一金人壽好安家定期壽險",
+   "company": "firstlife",
+   "name": "第一金人壽好安家定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽幸福安家定期壽險": {
+   "id": "firstlife|第一金人壽幸福安家定期壽險",
+   "company": "firstlife",
+   "name": "第一金人壽幸福安家定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e定好定期壽險": {
+   "id": "firstlife|第一金人壽e定好定期壽險",
+   "company": "firstlife",
+   "name": "第一金人壽e定好定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e微型個人定期壽險": {
+   "id": "firstlife|第一金人壽e微型個人定期壽險",
+   "company": "firstlife",
+   "name": "第一金人壽e微型個人定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "微型",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽臻還本終身保險": {
+   "id": "firstlife|第一金人壽臻還本終身保險",
+   "company": "firstlife",
+   "name": "第一金人壽臻還本終身保險",
+   "code": "",
+   "tags": [
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽好鑫意定期保險": {
+   "id": "firstlife|第一金人壽好鑫意定期保險",
+   "company": "firstlife",
+   "name": "第一金人壽好鑫意定期保險",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽好安心終身保險": {
+   "id": "firstlife|第一金人壽好安心終身保險",
+   "company": "firstlife",
+   "name": "第一金人壽好安心終身保險",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽第一美富美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽第一美富美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽第一美富美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽美金發發美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽美金發發美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽美金發發美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽金豪旺利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽金豪旺利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽金豪旺利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽第一傳富利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽第一傳富利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽第一傳富利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽美樂鑫美元利率變動型還本終身保險": {
+   "id": "firstlife|第一金人壽美樂鑫美元利率變動型還本終身保險",
+   "company": "firstlife",
+   "name": "第一金人壽美樂鑫美元利率變動型還本終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽第一美盛美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽第一美盛美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽第一美盛美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽美金樂樂美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽美金樂樂美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽美金樂樂美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽第一豐盛利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽第一豐盛利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽第一豐盛利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽金多樂利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽金多樂利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽金多樂利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽美勝傳家美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽美勝傳家美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽美勝傳家美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽享樂盈家美元利率變動型還本終身保險": {
+   "id": "firstlife|第一金人壽享樂盈家美元利率變動型還本終身保險",
+   "company": "firstlife",
+   "name": "第一金人壽享樂盈家美元利率變動型還本終身保險",
+   "code": "",
+   "tags": [
+    "利變",
+    "外幣",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽美利贏家美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽美利贏家美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽美利贏家美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽美緻光亮美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽美緻光亮美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽美緻光亮美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽第一喜樂美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽第一喜樂美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽第一喜樂美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽愛傳家利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽愛傳家利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽愛傳家利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽金旺旺利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽金旺旺利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽金旺旺利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽豪傳家美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽豪傳家美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽豪傳家美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽美旺旺美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽美旺旺美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽美旺旺美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽第一金讚利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽第一金讚利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽第一金讚利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽第一賓利利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽第一賓利利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽第一賓利利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽美金美傳家美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽美金美傳家美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽美金美傳家美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽美金多多美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽美金多多美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽美金多多美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽信福贏家美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽信福贏家美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽信福贏家美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽國鑫傳承美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽國鑫傳承美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽國鑫傳承美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽美金真豪美元養老保險": {
+   "id": "firstlife|第一金人壽美金真豪美元養老保險",
+   "company": "firstlife",
+   "name": "第一金人壽美金真豪美元養老保險",
+   "code": "",
+   "tags": [
+    "外幣",
+    "養老"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽全心加倍防癌定期保險": {
+   "id": "firstlife|第一金人壽全心加倍防癌定期保險",
+   "company": "firstlife",
+   "name": "第一金人壽全心加倍防癌定期保險",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽全馨防癌保險": {
+   "id": "firstlife|第一金人壽全馨防癌保險",
+   "company": "firstlife",
+   "name": "第一金人壽全馨防癌保險",
+   "code": "",
+   "tags": [
+    "癌症"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽鑫守護保險": {
+   "id": "firstlife|第一金人壽鑫守護保險",
+   "company": "firstlife",
+   "name": "第一金人壽鑫守護保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽享健康終身醫療保險": {
+   "id": "firstlife|第一金人壽享健康終身醫療保險",
+   "company": "firstlife",
+   "name": "第一金人壽享健康終身醫療保險",
+   "code": "",
+   "tags": [
+    "醫療",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽醫老永逸定期健康保險(108)": {
+   "id": "firstlife|第一金人壽醫老永逸定期健康保險(108)",
+   "company": "firstlife",
+   "name": "第一金人壽醫老永逸定期健康保險(108)",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽安心重大特定傷病保險": {
+   "id": "firstlife|第一金人壽安心重大特定傷病保險",
+   "company": "firstlife",
+   "name": "第一金人壽安心重大特定傷病保險",
+   "code": "",
+   "tags": [
+    "特定傷病"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽微型傷害保險": {
+   "id": "firstlife|第一金人壽微型傷害保險",
+   "company": "firstlife",
+   "name": "第一金人壽微型傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽集體投保型微型傷害保險": {
+   "id": "firstlife|第一金人壽集體投保型微型傷害保險",
+   "company": "firstlife",
+   "name": "第一金人壽集體投保型微型傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e微型個人傷害保險": {
+   "id": "firstlife|第一金人壽e微型個人傷害保險",
+   "company": "firstlife",
+   "name": "第一金人壽e微型個人傷害保險",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e安行傷害保險": {
+   "id": "firstlife|第一金人壽e安行傷害保險",
+   "company": "firstlife",
+   "name": "第一金人壽e安行傷害保險",
+   "code": "",
+   "tags": [
+    "傷害"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽旅行平安保險": {
+   "id": "firstlife|第一金人壽旅行平安保險",
+   "company": "firstlife",
+   "name": "第一金人壽旅行平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽EasyGo旅行平安保險": {
+   "id": "firstlife|第一金人壽EasyGo旅行平安保險",
+   "company": "firstlife",
+   "name": "第一金人壽EasyGo旅行平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e遊保旅行平安保險": {
+   "id": "firstlife|第一金人壽e遊保旅行平安保險",
+   "company": "firstlife",
+   "name": "第一金人壽e遊保旅行平安保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽新照護九九長期照顧終身保險": {
+   "id": "firstlife|第一金人壽新照護九九長期照顧終身保險",
+   "company": "firstlife",
+   "name": "第一金人壽新照護九九長期照顧終身保險",
+   "code": "",
+   "tags": [
+    "長照",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽醫定安心定期健康保險(108)": {
+   "id": "firstlife|第一金人壽醫定安心定期健康保險(108)",
+   "company": "firstlife",
+   "name": "第一金人壽醫定安心定期健康保險(108)",
+   "code": "",
+   "tags": [
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽真守護防癌定期保險": {
+   "id": "firstlife|第一金人壽真守護防癌定期保險",
+   "company": "firstlife",
+   "name": "第一金人壽真守護防癌定期保險",
+   "code": "",
+   "tags": [
+    "癌症",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e把罩重大疾病定期健康保險(甲型)(1年期)": {
+   "id": "firstlife|第一金人壽e把罩重大疾病定期健康保險(甲型)(1年期)",
+   "company": "firstlife",
+   "name": "第一金人壽e把罩重大疾病定期健康保險(甲型)(1年期)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e把罩重大疾病定期健康保險(甲型)(20年期)": {
+   "id": "firstlife|第一金人壽e把罩重大疾病定期健康保險(甲型)(20年期)",
+   "company": "firstlife",
+   "name": "第一金人壽e把罩重大疾病定期健康保險(甲型)(20年期)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽E享利利率變動型年金保險甲型": {
+   "id": "firstlife|第一金人壽E享利利率變動型年金保險甲型",
+   "company": "firstlife",
+   "name": "第一金人壽E享利利率變動型年金保險甲型",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽E刷得利利率變動型年金保險甲型": {
+   "id": "firstlife|第一金人壽E刷得利利率變動型年金保險甲型",
+   "company": "firstlife",
+   "name": "第一金人壽E刷得利利率變動型年金保險甲型",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e保得利利率變動型年金保險甲型": {
+   "id": "firstlife|第一金人壽e保得利利率變動型年金保險甲型",
+   "company": "firstlife",
+   "name": "第一金人壽e保得利利率變動型年金保險甲型",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽一年期傷害醫療住院日額保險附約": {
+   "id": "firstlife|第一金人壽一年期傷害醫療住院日額保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽一年期傷害醫療住院日額保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "傷害",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽一年期傷害保險附約": {
+   "id": "firstlife|第一金人壽一年期傷害保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽一年期傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽珍愛e起小額傷害保險附約": {
+   "id": "firstlife|第一金人壽珍愛e起小額傷害保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽珍愛e起小額傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "小額終老",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽第e珍愛小額傷害保險附約": {
+   "id": "firstlife|第一金人壽第e珍愛小額傷害保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽第e珍愛小額傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "小額終老",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e微型個人傷害醫療保險附約": {
+   "id": "firstlife|第一金人壽e微型個人傷害醫療保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽e微型個人傷害醫療保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "微型",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽一年期加倍保傷害保險附約": {
+   "id": "firstlife|第一金人壽一年期加倍保傷害保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽一年期加倍保傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽一年期住院醫療日額保險附約": {
+   "id": "firstlife|第一金人壽一年期住院醫療日額保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽一年期住院醫療日額保險附約",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽一年期重大疾病健康保險附約(乙型)": {
+   "id": "firstlife|第一金人壽一年期重大疾病健康保險附約(乙型)",
+   "company": "firstlife",
+   "name": "第一金人壽一年期重大疾病健康保險附約(乙型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽新旅行平安保險海外突發疾病醫療健康保險附約": {
+   "id": "firstlife|第一金人壽新旅行平安保險海外突發疾病醫療健康保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽新旅行平安保險海外突發疾病醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽新EasyGo旅行平安保險海外突發疾病醫療健康保險附約": {
+   "id": "firstlife|第一金人壽新EasyGo旅行平安保險海外突發疾病醫療健康保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽新EasyGo旅行平安保險海外突發疾病醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e遊保旅行平安保險新海外突發疾病醫療健康保險附約": {
+   "id": "firstlife|第一金人壽e遊保旅行平安保險新海外突發疾病醫療健康保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽e遊保旅行平安保險新海外突發疾病醫療健康保險附約",
+   "code": "",
+   "tags": [
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽一年期重大疾病健康保險附約(甲型)": {
+   "id": "firstlife|第一金人壽一年期重大疾病健康保險附約(甲型)",
+   "company": "firstlife",
+   "name": "第一金人壽一年期重大疾病健康保險附約(甲型)",
+   "code": "",
+   "tags": [
+    "重大疾病",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e日安一年定期住院醫療健康保險": {
+   "id": "firstlife|第一金人壽e日安一年定期住院醫療健康保險",
+   "company": "firstlife",
+   "name": "第一金人壽e日安一年定期住院醫療健康保險",
+   "code": "",
+   "tags": [
+    "住院",
+    "醫療",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽順利豁免保險費保險附約": {
+   "id": "firstlife|第一金人壽順利豁免保險費保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽順利豁免保險費保險附約",
+   "code": "",
+   "tags": [
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽大吉豁免保險費健康保險附約": {
+   "id": "firstlife|第一金人壽大吉豁免保險費健康保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽大吉豁免保險費健康保險附約",
+   "code": "",
+   "tags": [
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽順利美元豁免保險費保險附約": {
+   "id": "firstlife|第一金人壽順利美元豁免保險費保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽順利美元豁免保險費保險附約",
+   "code": "",
+   "tags": [
+    "外幣",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽大吉美元豁免保險費健康保險附約": {
+   "id": "firstlife|第一金人壽大吉美元豁免保險費健康保險附約",
+   "company": "firstlife",
+   "name": "第一金人壽大吉美元豁免保險費健康保險附約",
+   "code": "",
+   "tags": [
+    "外幣",
+    "豁免",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽首年度增額給付傷害保險附加條款": {
+   "id": "firstlife|第一金人壽首年度增額給付傷害保險附加條款",
+   "company": "firstlife",
+   "name": "第一金人壽首年度增額給付傷害保險附加條款",
+   "code": "",
+   "tags": [
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽旅行平安保險傷害醫療保險金附加條款": {
+   "id": "firstlife|第一金人壽旅行平安保險傷害醫療保險金附加條款",
+   "company": "firstlife",
+   "name": "第一金人壽旅行平安保險傷害醫療保險金附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽EasyGo旅行平安保險傷害醫療保險金附加條款": {
+   "id": "firstlife|第一金人壽EasyGo旅行平安保險傷害醫療保險金附加條款",
+   "company": "firstlife",
+   "name": "第一金人壽EasyGo旅行平安保險傷害醫療保險金附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽e遊保旅行平安保險傷害醫療保險金附加條款": {
+   "id": "firstlife|第一金人壽e遊保旅行平安保險傷害醫療保險金附加條款",
+   "company": "firstlife",
+   "name": "第一金人壽e遊保旅行平安保險傷害醫療保險金附加條款",
+   "code": "",
+   "tags": [
+    "醫療",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽保費融資批註條款": {
+   "id": "firstlife|第一金人壽保費融資批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽保費融資批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽新債權債務範圍內受益人指定及其處分權批註條款": {
+   "id": "firstlife|第一金人壽新債權債務範圍內受益人指定及其處分權批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽新債權債務範圍內受益人指定及其處分權批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款": {
+   "id": "firstlife|第一金人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款(一)": {
+   "id": "firstlife|第一金人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款(一)",
+   "company": "firstlife",
+   "name": "第一金人壽房屋貸款債權債務範圍內受益人指定及其處分權批註條款(一)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽提前給付批註條款": {
+   "id": "firstlife|第一金人壽提前給付批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽提前給付批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽法定傳染病排除等待期間批註條款": {
+   "id": "firstlife|第一金人壽法定傳染病排除等待期間批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽法定傳染病排除等待期間批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽對被保險人之通知義務批註條款": {
+   "id": "firstlife|第一金人壽對被保險人之通知義務批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽對被保險人之通知義務批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽被保險人職業或職務變更批註條款": {
+   "id": "firstlife|第一金人壽被保險人職業或職務變更批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽被保險人職業或職務變更批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽增加基本保險金額選擇權批註條款": {
+   "id": "firstlife|第一金人壽增加基本保險金額選擇權批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽增加基本保險金額選擇權批註條款",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽活利沛團體利率變動型年金保險": {
+   "id": "firstlife|第一金人壽活利沛團體利率變動型年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽活利沛團體利率變動型年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽鑫享福團體利率變動型年金保險": {
+   "id": "firstlife|第一金人壽鑫享福團體利率變動型年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽鑫享福團體利率變動型年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "利變"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富悅一生變額萬能壽險": {
+   "id": "firstlife|第一金人壽富悅一生變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽富悅一生變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富悅人生變額萬能壽險": {
+   "id": "firstlife|第一金人壽富悅人生變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽富悅人生變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富悅人生外幣變額萬能壽險": {
+   "id": "firstlife|第一金人壽富悅人生外幣變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽富悅人生外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富悅100變額萬能壽險": {
+   "id": "firstlife|第一金人壽富悅100變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽富悅100變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富悅100外幣變額萬能壽險": {
+   "id": "firstlife|第一金人壽富悅100外幣變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽富悅100外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽悠活退變額萬能壽險": {
+   "id": "firstlife|第一金人壽悠活退變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽悠活退變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽悠活退外幣變額萬能壽險": {
+   "id": "firstlife|第一金人壽悠活退外幣變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽悠活退外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽新領航人生變額萬能壽險": {
+   "id": "firstlife|第一金人壽新領航人生變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽新領航人生變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽新領航人生外幣變額萬能壽險": {
+   "id": "firstlife|第一金人壽新領航人生外幣變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽新領航人生外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽鴻利100變額萬能壽險": {
+   "id": "firstlife|第一金人壽鴻利100變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽鴻利100變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽鴻利100外幣變額萬能壽險": {
+   "id": "firstlife|第一金人壽鴻利100外幣變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽鴻利100外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富活人生變額萬能壽險": {
+   "id": "firstlife|第一金人壽富活人生變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽富活人生變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富活人生外幣變額萬能壽險": {
+   "id": "firstlife|第一金人壽富活人生外幣變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽富活人生外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富活100變額萬能壽險": {
+   "id": "firstlife|第一金人壽富活100變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽富活100變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富活100外幣變額萬能壽險": {
+   "id": "firstlife|第一金人壽富活100外幣變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽富活100外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽長青富足變額萬能壽險": {
+   "id": "firstlife|第一金人壽長青富足變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽長青富足變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽長青富足外幣變額萬能壽險": {
+   "id": "firstlife|第一金人壽長青富足外幣變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽長青富足外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽環球領航變額萬能壽險": {
+   "id": "firstlife|第一金人壽環球領航變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽環球領航變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽環球領航外幣變額萬能壽險": {
+   "id": "firstlife|第一金人壽環球領航外幣變額萬能壽險",
+   "company": "firstlife",
+   "name": "第一金人壽環球領航外幣變額萬能壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富悅人生變額年金保險": {
+   "id": "firstlife|第一金人壽富悅人生變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽富悅人生變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富悅人生外幣變額年金保險": {
+   "id": "firstlife|第一金人壽富悅人生外幣變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽富悅人生外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富悅100變額年金保險": {
+   "id": "firstlife|第一金人壽富悅100變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽富悅100變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富悅100外幣變額年金保險": {
+   "id": "firstlife|第一金人壽富悅100外幣變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽富悅100外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽悠活退變額年金保險": {
+   "id": "firstlife|第一金人壽悠活退變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽悠活退變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽悠活退外幣變額年金保險": {
+   "id": "firstlife|第一金人壽悠活退外幣變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽悠活退外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富利得利變額年金保險": {
+   "id": "firstlife|第一金人壽富利得利變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽富利得利變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富利得利外幣變額年金保險": {
+   "id": "firstlife|第一金人壽富利得利外幣變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽富利得利外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽新領航人生變額年金保險": {
+   "id": "firstlife|第一金人壽新領航人生變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽新領航人生變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽新領航人生外幣變額年金保險": {
+   "id": "firstlife|第一金人壽新領航人生外幣變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽新領航人生外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽鴻利100變額年金保險": {
+   "id": "firstlife|第一金人壽鴻利100變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽鴻利100變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽鴻利100外幣變額年金保險": {
+   "id": "firstlife|第一金人壽鴻利100外幣變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽鴻利100外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富活人生變額年金保險": {
+   "id": "firstlife|第一金人壽富活人生變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽富活人生變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富活人生外幣變額年金保險": {
+   "id": "firstlife|第一金人壽富活人生外幣變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽富活人生外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富活100變額年金保險": {
+   "id": "firstlife|第一金人壽富活100變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽富活100變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽富活100外幣變額年金保險": {
+   "id": "firstlife|第一金人壽富活100外幣變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽富活100外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽環球領航變額年金保險": {
+   "id": "firstlife|第一金人壽環球領航變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽環球領航變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽環球領航外幣變額年金保險": {
+   "id": "firstlife|第一金人壽環球領航外幣變額年金保險",
+   "company": "firstlife",
+   "name": "第一金人壽環球領航外幣變額年金保險",
+   "code": "",
+   "tags": [
+    "年金",
+    "外幣",
+    "投資型"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽一年期壽險附約": {
+   "id": "firstlife|第一金人壽一年期壽險附約",
+   "company": "firstlife",
+   "name": "第一金人壽一年期壽險附約",
+   "code": "",
+   "tags": [
+    "壽險",
+    "一年期",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽金美傳家美元利率變動型終身壽險": {
+   "id": "firstlife|第一金人壽金美傳家美元利率變動型終身壽險",
+   "company": "firstlife",
+   "name": "第一金人壽金美傳家美元利率變動型終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽投資標的批註條款(一)": {
+   "id": "firstlife|第一金人壽投資標的批註條款(一)",
+   "company": "firstlife",
+   "name": "第一金人壽投資標的批註條款(一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽投資標的批註條款(九)": {
+   "id": "firstlife|第一金人壽投資標的批註條款(九)",
+   "company": "firstlife",
+   "name": "第一金人壽投資標的批註條款(九)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽投資標的批註條款(十)": {
+   "id": "firstlife|第一金人壽投資標的批註條款(十)",
+   "company": "firstlife",
+   "name": "第一金人壽投資標的批註條款(十)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽投資標的批註條款(十一)": {
+   "id": "firstlife|第一金人壽投資標的批註條款(十一)",
+   "company": "firstlife",
+   "name": "第一金人壽投資標的批註條款(十一)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽投資標的批註條款(十二)": {
+   "id": "firstlife|第一金人壽投資標的批註條款(十二)",
+   "company": "firstlife",
+   "name": "第一金人壽投資標的批註條款(十二)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽投資標的批註條款(十三)": {
+   "id": "firstlife|第一金人壽投資標的批註條款(十三)",
+   "company": "firstlife",
+   "name": "第一金人壽投資標的批註條款(十三)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽環球領航投資標的批註條款": {
+   "id": "firstlife|第一金人壽環球領航投資標的批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽環球領航投資標的批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽全權委託投資帳戶投資標的批註條款(A)": {
+   "id": "firstlife|第一金人壽全權委託投資帳戶投資標的批註條款(A)",
+   "company": "firstlife",
+   "name": "第一金人壽全權委託投資帳戶投資標的批註條款(A)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽全權委託投資帳戶投資標的批註條款(B)": {
+   "id": "firstlife|第一金人壽全權委託投資帳戶投資標的批註條款(B)",
+   "company": "firstlife",
+   "name": "第一金人壽全權委託投資帳戶投資標的批註條款(B)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽全權委託投資帳戶投資標的批註條款(C)": {
+   "id": "firstlife|第一金人壽全權委託投資帳戶投資標的批註條款(C)",
+   "company": "firstlife",
+   "name": "第一金人壽全權委託投資帳戶投資標的批註條款(C)",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽投資型保險投資標的定期定額轉換批註條款": {
+   "id": "firstlife|第一金人壽投資型保險投資標的定期定額轉換批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽投資型保險投資標的定期定額轉換批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "定期",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽投資型保險投資標的收益分配再投入批註條款": {
+   "id": "firstlife|第一金人壽投資型保險投資標的收益分配再投入批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽投資型保險投資標的收益分配再投入批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽投資型保險投資標的交易批註條款": {
+   "id": "firstlife|第一金人壽投資型保險投資標的交易批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽投資型保險投資標的交易批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "firstlife|第一金人壽投資型保險投資標的收益分配方式批註條款": {
+   "id": "firstlife|第一金人壽投資型保險投資標的收益分配方式批註條款",
+   "company": "firstlife",
+   "name": "第一金人壽投資型保險投資標的收益分配方式批註條款",
+   "code": "",
+   "tags": [
+    "投資型",
+    "批註"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽吉安傷害暨兒童傷害失能保險附約": {
+   "id": "post|郵政簡易人壽吉安傷害暨兒童傷害失能保險附約",
+   "company": "post",
+   "name": "郵政簡易人壽吉安傷害暨兒童傷害失能保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽金平安傷害暨兒童傷害失能保險附約": {
+   "id": "post|郵政簡易人壽金平安傷害暨兒童傷害失能保險附約",
+   "company": "post",
+   "name": "郵政簡易人壽金平安傷害暨兒童傷害失能保險附約",
+   "code": "",
+   "tags": [
+    "失能",
+    "傷害",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽日額型住院醫療費用保險附約": {
+   "id": "post|郵政簡易人壽日額型住院醫療費用保險附約",
+   "company": "post",
+   "name": "郵政簡易人壽日額型住院醫療費用保險附約",
+   "code": "",
+   "tags": [
+    "實支實付",
+    "住院",
+    "醫療",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽一年期定期壽險": {
+   "id": "post|郵政簡易人壽一年期定期壽險",
+   "company": "post",
+   "name": "郵政簡易人壽一年期定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期",
+    "一年期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽微型傷害保險附約": {
+   "id": "post|郵政簡易人壽微型傷害保險附約",
+   "company": "post",
+   "name": "郵政簡易人壽微型傷害保險附約",
+   "code": "",
+   "tags": [
+    "傷害",
+    "微型",
+    "附約"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽郵幸福保險": {
+   "id": "post|郵政簡易人壽郵幸福保險",
+   "company": "post",
+   "name": "郵政簡易人壽郵幸福保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽常樂增額保險": {
+   "id": "post|郵政簡易人壽常樂增額保險",
+   "company": "post",
+   "name": "郵政簡易人壽常樂增額保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽金幸福保險": {
+   "id": "post|郵政簡易人壽金幸福保險",
+   "company": "post",
+   "name": "郵政簡易人壽金幸福保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽常鴻增額保險": {
+   "id": "post|郵政簡易人壽常鴻增額保險",
+   "company": "post",
+   "name": "郵政簡易人壽常鴻增額保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽郵e靠保險": {
+   "id": "post|郵政簡易人壽郵e靠保險",
+   "company": "post",
+   "name": "郵政簡易人壽郵e靠保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽年年常春增額保險": {
+   "id": "post|郵政簡易人壽年年常春增額保險",
+   "company": "post",
+   "name": "郵政簡易人壽年年常春增額保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽珍愛015保險": {
+   "id": "post|郵政簡易人壽珍愛015保險",
+   "company": "post",
+   "name": "郵政簡易人壽珍愛015保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽心e88定期壽險": {
+   "id": "post|郵政簡易人壽心e88定期壽險",
+   "company": "post",
+   "name": "郵政簡易人壽心e88定期壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "定期"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽好吉利保險": {
+   "id": "post|郵政簡易人壽好吉利保險",
+   "company": "post",
+   "name": "郵政簡易人壽好吉利保險",
+   "code": "",
+   "tags": [],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽守護小額終身壽險": {
+   "id": "post|郵政簡易人壽守護小額終身壽險",
+   "company": "post",
+   "name": "郵政簡易人壽守護小額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "小額終老",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽金郵利增額終身壽險": {
+   "id": "post|郵政簡易人壽金郵利增額終身壽險",
+   "company": "post",
+   "name": "郵政簡易人壽金郵利增額終身壽險",
+   "code": "",
+   "tags": [
+    "壽險",
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  },
+  "post|郵政簡易人壽金采人生終身保險": {
+   "id": "post|郵政簡易人壽金采人生終身保險",
+   "company": "post",
+   "name": "郵政簡易人壽金采人生終身保險",
+   "code": "",
+   "tags": [
+    "終身"
+   ],
+   "firstSeen": "2026-12-06",
+   "isBaseline": true,
+   "stoppedAt": null
+  }
+ },
+ "companies": {
+  "cardif": {
+   "updated": "2026-12-06",
+   "count": 132
+  },
+  "chubb": {
+   "updated": "2026-12-06",
+   "count": 54
+  },
+  "pcalife": {
+   "updated": "2026-12-06",
+   "count": 234
+  },
+  "firstlife": {
+   "updated": "2026-12-06",
+   "count": 141
+  },
+  "post": {
+   "updated": "2026-12-06",
+   "count": 17
+  }
+ }
+}
