@@ -4,5 +4,186 @@
     "url": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/944",
     "file": "data/raw/nanshan-0.pdf",
     "status": 200
+  },
+  "cathay": {
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.cathaylife.com.tw/cathaylife/laws-policies/public-info/info-insurance",
+        "status": 200,
+        "title": "保險商品｜資訊公開｜法令政策 | 國泰人壽",
+        "links": 466,
+        "hubs": [
+          "資訊公開",
+          "保險商品權益公告",
+          "資訊公開",
+          "保險商品",
+          "國泰人壽樂齡守護長期照顧定期健康保險(外"
+        ]
+      },
+      {
+        "url": "https://www.cathaylife.com.tw/official/content/cathaylife-official/zh-tw/cathaylife/laws-policies/public-info/company-profile.html",
+        "status": 200,
+        "title": "公司概況｜資訊公開｜法令政策 | 國泰人壽",
+        "links": 76,
+        "hubs": [
+          "資訊公開",
+          "保險商品權益公告",
+          "資訊公開",
+          "保險商品"
+        ]
+      },
+      {
+        "url": "https://www.cathaylife.com.tw/cathaylife/laws-policies/interests-insurance",
+        "status": 200,
+        "title": "保險商品權益公告 | 國泰人壽",
+        "links": 67,
+        "hubs": [
+          "資訊公開",
+          "保險商品權益公告",
+          "國泰人壽因應保險法第116條修正之一年期",
+          "高齡化保險商品統計"
+        ]
+      },
+      {
+        "url": "https://www.cathaylife.com.tw/official/content/cathaylife-official/zh-tw/cathaylife/laws-policies/public-info.html",
+        "status": 200,
+        "title": "公司概況｜資訊公開｜法令政策 | 國泰人壽",
+        "links": 76,
+        "hubs": [
+          "資訊公開",
+          "保險商品權益公告",
+          "資訊公開",
+          "保險商品"
+        ]
+      },
+      {
+        "url": "https://www.cathaylife.com.tw/official/content/cathaylife-official/zh-tw/cathaylife/laws-policies/public-info/info-business.html",
+        "status": 200,
+        "title": "業務概況｜資訊公開｜法令政策 | 國泰人壽",
+        "links": 65,
+        "hubs": [
+          "資訊公開",
+          "保險商品權益公告",
+          "資訊公開",
+          "保險商品"
+        ]
+      },
+      {
+        "url": "https://www.cathaylife.com.tw/official/content/cathaylife-official/zh-tw/cathaylife/laws-policies/public-info/info-insurance.html",
+        "status": 200,
+        "title": "保險商品｜資訊公開｜法令政策 | 國泰人壽",
+        "links": 466,
+        "hubs": [
+          "資訊公開",
+          "保險商品權益公告",
+          "資訊公開",
+          "保險商品",
+          "國泰人壽樂齡守護長期照顧定期健康保險(外"
+        ]
+      },
+      {
+        "url": "https://www.cathaylife.com.tw/official/content/cathaylife-official/zh-tw/cathaylife/laws-policies/public-info/info-public-interests.html",
+        "status": 200,
+        "title": "攸關消費大眾權益之重大訊息｜資訊公開｜法令政策 | 國泰人壽",
+        "links": 82,
+        "hubs": [
+          "資訊公開",
+          "保險商品權益公告",
+          "資訊公開",
+          "保險商品",
+          "國泰人壽保險股份有限公司資訊公開說明文件"
+        ]
+      },
+      {
+        "url": "https://www.cathaylife.com.tw/official/content/cathaylife-official/zh-tw/cathaylife/laws-policies/public-info/info-other.html",
+        "status": 200,
+        "title": "其他記載事項｜資訊公開｜法令政策 | 國泰人壽",
+        "links": 78,
+        "hubs": [
+          "資訊公開",
+          "保險商品權益公告",
+          "資訊公開",
+          "保險商品"
+        ]
+      },
+      {
+        "url": "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/laws-policies/public-info/company/agent-broker/20260901update.docx",
+        "err": "Error: page.goto: net::ERR_ABORTED at https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/laws-"
+      },
+      {
+        "url": "https://www.cathaylife.com.tw/cathaylife/laws-policies/public-info/company-profile",
+        "status": 200,
+        "title": "公司概況｜資訊公開｜法令政策 | 國泰人壽",
+        "links": 76,
+        "hubs": [
+          "資訊公開",
+          "保險商品權益公告",
+          "資訊公開",
+          "保險商品"
+        ]
+      }
+    ]
+  },
+  "taiwanlife": {
+    "ok": true,
+    "url": "https://www.taiwanlife.com/portal-api/File/10907",
+    "file": "data/raw/taiwanlife-0.pdf",
+    "status": 200
+  },
+  "kgi": {
+    "ok": true,
+    "url": "https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/footer/corp/publicinfo/piinsurance-products/loading.pdf",
+    "file": "data/raw/kgi-0.pdf",
+    "status": 200
+  },
+  "fglife": {
+    "ok": true,
+    "url": "https://www.fglife.com.tw/Ftp_findSpecial.action?JWFI26=7",
+    "file": "data/raw/fglife-0.pdf",
+    "status": 200
+  },
+  "yuanta": {
+    "ok": true,
+    "url": "https://www.yuantalife.com.tw/api/api/resource/pdf/12. 預定附加費用率.pdf",
+    "file": "data/raw/yuanta-0.pdf",
+    "status": 200
+  },
+  "cardif": {
+    "ok": true,
+    "url": "https://life.cardif.com.tw/documents/418719/461728/VIE_Info_11.pdf/8249d82a-c3c4-4fd3-9a1b-c28492bc90fa?t=1790739110949",
+    "file": "data/raw/cardif-0.pdf",
+    "status": 200
+  },
+  "chubb": {
+    "ok": true,
+    "url": "https://life.chubb.com/content/dam/chubb-sites/life-chubb-com/tw-zh/documents/5.12預定附加費用率.pdf",
+    "file": "data/raw/chubb-0.pdf",
+    "status": 200
+  },
+  "pcalife": {
+    "ok": true,
+    "url": "https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/public-info/pdd_info5-11.pdf",
+    "file": "data/raw/pcalife-0.pdf",
+    "status": 200
+  },
+  "twfhc": {
+    "ok": true,
+    "url": "https://www.twfhclife.com.tw/wp-content/uploads/5-12.pdf",
+    "file": "data/raw/twfhc-0.pdf",
+    "status": 200
+  },
+  "firstlife": {
+    "ok": true,
+    "url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/11293",
+    "file": "data/raw/firstlife-0.pdf",
+    "status": 200
+  },
+  "post": {
+    "ok": true,
+    "url": "https://www.post.gov.tw/post/FileCenter/post_ww2/Insurance_STRU/file_name/5-12%E9%A0%90%E5%AE%9A%E9%99%84%E5%8A%A0%E8%B2%BB%E7%94%A8%E7%8E%87(%E9%87%91%E9%87%87%E4%BA%BA%E7%94%9F)1151125.pdf",
+    "file": "data/raw/post-0.pdf",
+    "status": 200
   }
 }
