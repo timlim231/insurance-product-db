@@ -296,7 +296,7 @@
    ],
    "firstSeen": "2026-12-06",
    "isBaseline": true,
-   "stoppedAt": null
+   "stoppedAt": "2026-12-10"
   },
   "nanshan|南山人壽銀行保險保費融資批註條款(B7)": {
    "id": "nanshan|南山人壽銀行保險保費融資批註條款(B7)",
@@ -1432,7 +1432,7 @@
    ],
    "firstSeen": "2026-12-06",
    "isBaseline": true,
-   "stoppedAt": null
+   "stoppedAt": "2026-12-10"
   },
   "nanshan|南山人壽保滿溢醫療終身保險": {
    "id": "nanshan|南山人壽保滿溢醫療終身保險",
@@ -2321,7 +2321,7 @@
    ],
    "firstSeen": "2026-12-06",
    "isBaseline": true,
-   "stoppedAt": null
+   "stoppedAt": "2026-12-10"
   },
   "nanshan|南山人壽保險金分期給付(定期給付型)批註條款": {
    "id": "nanshan|南山人壽保險金分期給付(定期給付型)批註條款",
@@ -2333,7 +2333,7 @@
    ],
    "firstSeen": "2026-12-06",
    "isBaseline": true,
-   "stoppedAt": null
+   "stoppedAt": "2026-12-10"
   },
   "nanshan|南山人壽生命末期提前給付附加條款": {
    "id": "nanshan|南山人壽生命末期提前給付附加條款",
@@ -28932,43 +28932,196 @@
    "firstSeen": "2026-12-06",
    "isBaseline": true,
    "stoppedAt": null
+  },
+  "nanshan|南山人壽臻鑫鑽利率變動型終身保險(定期給付型)": {
+   "id": "nanshan|南山人壽臻鑫鑽利率變動型終身保險(定期給付型)",
+   "company": "nanshan",
+   "name": "南山人壽臻鑫鑽利率變動型終身保險(定期給付型)",
+   "code": "STTL9",
+   "tags": [
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽銀行保險保費融資批註條款(B12)": {
+   "id": "nanshan|南山人壽銀行保險保費融資批註條款(B12)",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B12)",
+   "code": "BPFEB12",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽臻傳保倍利率變動型終身壽險(定期給付型)": {
+   "id": "nanshan|南山人壽臻傳保倍利率變動型終身壽險(定期給付型)",
+   "company": "nanshan",
+   "name": "南山人壽臻傳保倍利率變動型終身壽險(定期給付型)",
+   "code": "BTPL4",
+   "tags": [
+    "壽險",
+    "利變",
+    "終身"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽銀行保險保費融資批註條款(B16)": {
+   "id": "nanshan|南山人壽銀行保險保費融資批註條款(B16)",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B16)",
+   "code": "BPFEB16",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽銀行保險保費融資批註條款(B17)": {
+   "id": "nanshan|南山人壽銀行保險保費融資批註條款(B17)",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B17)",
+   "code": "BPFEB17",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽鑫福保美元利率變動型終身壽險(定期給付型)": {
+   "id": "nanshan|南山人壽鑫福保美元利率變動型終身壽險(定期給付型)",
+   "company": "nanshan",
+   "name": "南山人壽鑫福保美元利率變動型終身壽險(定期給付型)",
+   "code": "BYUPL21",
+   "tags": [
+    "壽險",
+    "利變",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽銀行保險保單融資批註條款(B9)": {
+   "id": "nanshan|南山人壽銀行保險保單融資批註條款(B9)",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保單融資批註條款(B9)",
+   "code": "BPLEB9",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽銀行保險保費融資批註條款(B18)": {
+   "id": "nanshan|南山人壽銀行保險保費融資批註條款(B18)",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B18)",
+   "code": "BPFEB18",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽銀行保險保費融資批註條款(B19)": {
+   "id": "nanshan|南山人壽銀行保險保費融資批註條款(B19)",
+   "company": "nanshan",
+   "name": "南山人壽銀行保險保費融資批註條款(B19)",
+   "code": "BPFEB19",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|利率變動型還本終身保險(定期給付型)": {
+   "id": "nanshan|利率變動型還本終身保險(定期給付型)",
+   "company": "nanshan",
+   "name": "利率變動型還本終身保險(定期給付型)",
+   "code": "",
+   "tags": [
+    "利變",
+    "終身",
+    "養老"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|單融資批註條款(B5)": {
+   "id": "nanshan|單融資批註條款(B5)",
+   "company": "nanshan",
+   "name": "單融資批註條款(B5)",
+   "code": "",
+   "tags": [
+    "批註"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
+  },
+  "nanshan|南山人壽外幣保險商品保險單借款批註條款": {
+   "id": "nanshan|南山人壽外幣保險商品保險單借款批註條款",
+   "company": "nanshan",
+   "name": "南山人壽外幣保險商品保險單借款批註條款",
+   "code": "",
+   "tags": [
+    "外幣",
+    "批註"
+   ],
+   "firstSeen": "2026-12-10",
+   "isBaseline": false,
+   "stoppedAt": null
   }
  },
  "companies": {
   "nanshan": {
-   "updated": "2026-12-08",
-   "count": 213
+   "updated": "2026-12-10",
+   "count": 221
   },
   "cathay": {
    "updated": "2026-12-06",
    "count": 374
   },
   "kgi": {
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "count": 160
   },
   "fglife": {
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "count": 253
   },
   "cardif": {
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "count": 132
   },
   "chubb": {
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "count": 54
   },
   "pcalife": {
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "count": 230
   },
   "firstlife": {
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "count": 141
   },
   "post": {
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "count": 17
   },
   "taiwanlife": {
@@ -28976,11 +29129,11 @@
    "count": 402
   },
   "yuanta": {
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "count": 120
   },
   "twfhc": {
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "count": 75
   }
  }

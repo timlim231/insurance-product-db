@@ -13,7 +13,7 @@
         "url": "https://www.cathaylife.com.tw/cathaylife/laws-policies/public-info/info-insurance",
         "status": 200,
         "title": "保險商品｜資訊公開｜法令政策 | 國泰人壽",
-        "links": 466,
+        "links": 465,
         "hubs": [
           "資訊公開",
           "保險商品權益公告",
@@ -74,7 +74,7 @@
         "url": "https://www.cathaylife.com.tw/official/content/cathaylife-official/zh-tw/cathaylife/laws-policies/public-info/info-insurance.html",
         "status": 200,
         "title": "保險商品｜資訊公開｜法令政策 | 國泰人壽",
-        "links": 466,
+        "links": 465,
         "hubs": [
           "資訊公開",
           "保險商品權益公告",
@@ -100,7 +100,7 @@
         "url": "https://www.cathaylife.com.tw/official/content/cathaylife-official/zh-tw/cathaylife/laws-policies/public-info/info-other.html",
         "status": 200,
         "title": "其他記載事項｜資訊公開｜法令政策 | 國泰人壽",
-        "links": 78,
+        "links": 79,
         "hubs": [
           "資訊公開",
           "保險商品權益公告",
@@ -127,10 +127,14 @@
     ]
   },
   "taiwanlife": {
-    "ok": true,
-    "url": "https://www.taiwanlife.com/portal-api/File/10907",
-    "file": "data/raw/taiwanlife-0.pdf",
-    "status": 200
+    "ok": false,
+    "reason": "找不到預定附加費用率連結",
+    "trace": [
+      {
+        "url": "https://www.taiwanlife.com/AboutUs-public-info-info-insurance",
+        "err": "Error: page.goto: net::ERR_CONNECTION_REFUSED at https://www.taiwanlife.com/AboutUs-public-info-info-insurance\nCall log:"
+      }
+    ]
   },
   "kgi": {
     "ok": true,
