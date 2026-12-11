@@ -4,8 +4,8 @@ fglife: 253 筆現售
 yuanta: 120 筆現售
 cardif: 132 筆現售
 chubb: 54 筆現售
-pcalife: 230 筆現售
+pcalife: 231 筆現售
 twfhc: 75 筆現售
 firstlife: 141 筆現售
 post: 17 筆現售
-總計現售 2179 筆，12 家
+總計現售 2180 筆，12 家

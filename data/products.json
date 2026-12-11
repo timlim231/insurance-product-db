@@ -29085,11 +29085,25 @@
    "firstSeen": "2026-12-10",
    "isBaseline": false,
    "stoppedAt": null
+  },
+  "pcalife|保誠人壽麗享圓滿外幣終身壽險(定期給付型)": {
+   "id": "pcalife|保誠人壽麗享圓滿外幣終身壽險(定期給付型)",
+   "company": "pcalife",
+   "name": "保誠人壽麗享圓滿外幣終身壽險(定期給付型)",
+   "code": "",
+   "tags": [
+    "壽險",
+    "外幣",
+    "終身"
+   ],
+   "firstSeen": "2026-12-11",
+   "isBaseline": false,
+   "stoppedAt": null
   }
  },
  "companies": {
   "nanshan": {
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "count": 221
   },
   "cathay": {
@@ -29097,31 +29111,31 @@
    "count": 374
   },
   "kgi": {
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "count": 160
   },
   "fglife": {
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "count": 253
   },
   "cardif": {
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "count": 132
   },
   "chubb": {
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "count": 54
   },
   "pcalife": {
-   "updated": "2026-12-10",
-   "count": 230
+   "updated": "2026-12-11",
+   "count": 231
   },
   "firstlife": {
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "count": 141
   },
   "post": {
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "count": 17
   },
   "taiwanlife": {
@@ -29129,11 +29143,11 @@
    "count": 402
   },
   "yuanta": {
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "count": 120
   },
   "twfhc": {
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "count": 75
   }
  }
